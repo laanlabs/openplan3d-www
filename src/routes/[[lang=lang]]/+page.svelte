@@ -1,147 +1,146 @@
-<script>
+<script lang="ts">
 	import imgFloorplan from '$lib/assets/2d-floorplan.webp';
 	import imgSplatIcon from '$lib/assets/3dsplatapp-icon.webp';
 	import imgSplatThumb from '$lib/assets/splat-video-thumb.webp';
 	import { trackOutbound } from '$lib/analytics';
 	import { LAST_REVIEWED, otherAlternatives } from '$lib/competitors';
-	import { OPENPLAN_APP_STORE, SIBLING_APPS } from '$lib/apps';
+	import { OPENPLAN_APP_STORE, localizedFamily } from '$lib/apps';
 	import ComparisonTable from '$lib/ComparisonTable.svelte';
+	import Seo from '$lib/Seo.svelte';
+	import T from '$lib/i18n/T.svelte';
+	import { LOCALES, absoluteUrl, formatMonth } from '$lib/i18n/config';
+
+	let { data } = $props();
+	const m = $derived(data.m);
+	const t = $derived(data.m.home);
 
 	// 3D Splat App has its own cross-promo section above, so the grid covers the rest.
-	const OTHER_APPS = SIBLING_APPS.filter((a) => a.slug !== '3dsplatapp');
+	const otherApps = $derived(localizedFamily(data.m).siblings.filter((a) => a.slug !== '3dsplatapp'));
 
 	const GITHUB = 'https://github.com/theLodgeBots/open3dFloorplan';
 	const EDITOR = 'https://app.openplan3d.com';
 	const SPLAT = 'https://3dsplatapp.com/';
 	const SPLAT_VIDEO = 'https://www.youtube.com/watch?v=ZOOvxmW-CJ8';
 
-	const useCases = [
-		{ title: 'Real estate listings', body: 'Create accurate floor plans for property listings — scan with iPhone, export a clean PNG or PDF in minutes.' },
-		{ title: 'Remodels & renovations', body: 'Capture the existing space, then test wall changes, furniture layouts, and room configurations in 3D.' },
-		{ title: 'Interior design', body: 'Furnish plans with 140+ models or your own GLB meshes, and present clients a walkable 3D view.' },
-		{ title: 'Moving & furniture planning', body: 'Check whether the sofa fits before moving day — plan room layouts with real measurements.' },
-		{ title: 'Landlords & rentals', body: 'Document unit layouts and square footage with a scan instead of a tape measure.' },
-		{ title: 'CAD workflows', body: 'Export DXF and continue in AutoCAD or other CAD software — OpenPlan3D is the fast first draft.' }
-	];
+	// The phone mock-ups below imitate the iPhone app's screens. Like the screenshots they stay in
+	// English, so on translated pages they are marked as English for screen readers.
+	const mockLang = $derived(data.lang === 'en' ? undefined : 'en');
 
-	const faqs = [
-		{ q: 'Is OpenPlan3D really free?', a: 'Yes. OpenPlan3D is 100% free and open source — no premium tier, no watermarks, no signup. The full source code is on GitHub.' },
-		{ q: 'Can I create a floor plan by scanning a room with my iPhone?', a: 'Yes. The free OpenPlan3D Capture app uses iPhone LiDAR and Apple RoomPlan to turn a one-minute walkthrough into an editable floor plan.' },
-		{ q: 'What formats can I export?', a: 'PNG and PDF for sharing, SVG for vector graphics, DXF for AutoCAD and CAD software, and JSON for re-editing.' },
-		{ q: 'Can OpenPlan3D model a house with several floors and stairs?', a: 'Yes. Scan each floor on the iPhone, then combine the scans as floors of one plan in the web editor, set each floor\'s height (basements and split-levels included), and connect them with stairs and stairwell openings. Step-by-step answers are on the Help page at openplan3d.com/help.' },
-		{ q: 'Do I need an account?', a: 'No. The editor runs in your browser and plans stay on your device. No account, login, or cloud required.' },
-		{ q: 'How does OpenPlan3D compare to RoomSketcher or Floorplanner?', a: 'OpenPlan3D covers 2D drawing, 3D visualization, furniture, and export without subscriptions, and is fully open source with native Apple RoomPlan import.' },
-		{ q: 'Is there a free alternative to magicplan, RoomSketcher, or Floorplanner?', a: 'Yes. OpenPlan3D is a free, open-source alternative to paid floor plan apps like magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp — with no subscription, no watermarks, and no account. It covers 2D drawing, 3D visualization, iPhone LiDAR scanning, and DXF export for free.' },
-		{ q: 'Does OpenPlan3D work with OpenKitchen3D, OpenLandscape3D, and OpenCatio3D?', a: 'Yes. They are free web planners from the same makers that share the OpenPlan3D JSON format. Each exports OpenPlan3D JSON that you open in the OpenPlan3D editor with Import JSON, and OpenLandscape3D and OpenCatio3D can also send a design straight to the editor with "Open in OpenPlan3D". The other way round, an OpenPlan3D plan opens in each of them: its walls become the room for a kitchen, the house footprint for a garden, or the host walls for a catio.' }
-	];
+	// Order of the use-case cards and FAQ entries; the texts are in the message files.
+	const USE_CASES = ['realEstate', 'remodels', 'interior', 'moving', 'landlords', 'cad'] as const;
+	const FAQS = ['free', 'scan', 'formats', 'floors', 'account', 'compare', 'alternative', 'family'] as const;
 
-	const jsonLd = `<script type="application/ld+json">${JSON.stringify({
-		'@context': 'https://schema.org',
-		'@graph': [
-			{
-				'@type': 'SoftwareApplication',
-				name: 'OpenPlan3D',
-				applicationCategory: 'DesignApplication',
-				operatingSystem: 'Web',
-				url: 'https://openplan3d.com/',
-				offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-				description: 'Free open-source floor plan editor with 2D drawing, 3D visualization, 140+ furniture models, Apple RoomPlan LiDAR import, and PNG/SVG/DXF/PDF export.',
-				featureList: '2D floor plan drawing, 3D visualization, 140+ furniture models, Apple RoomPlan import, GLB/glTF import, DXF export, PDF export',
-				isAccessibleForFree: true,
-				sameAs: ['https://github.com/theLodgeBots/open3dFloorplan']
-			},
-			{
-				'@type': 'MobileApplication',
-				name: 'OpenPlan3D',
-				url: 'https://openplan3d.com/capture',
-				downloadUrl: OPENPLAN_APP_STORE,
-				applicationCategory: 'UtilitiesApplication',
-				operatingSystem: 'iOS',
-				offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-				description: 'Scan rooms with iPhone LiDAR and Apple RoomPlan to create editable floor plans. Free, no account.'
-			},
-			{
-				'@type': 'SoftwareApplication',
-				name: '3D Splat App',
-				applicationCategory: 'MultimediaApplication',
-				operatingSystem: 'macOS',
-				offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-				description: 'Turn photos and videos into photorealistic 3D scenes with Gaussian Splatting on your Mac. No LiDAR required.',
-				sameAs: ['https://3dsplatapp.com/']
-			},
-			{
-				'@type': 'MobileApplication',
-				name: 'Open Survey 3D',
-				applicationCategory: 'UtilitiesApplication',
-				operatingSystem: 'iOS',
-				url: 'https://opensurvey3d.com/',
-				offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-				description:
-					'Free, open-source land surveying app that turns an iPhone or iPad into a survey instrument using built-in GPS or an RTK receiver.',
-				isAccessibleForFree: true,
-				sameAs: ['https://opensurvey3d.com/']
-			},
-			{
-				'@type': 'MobileApplication',
-				name: 'OpenShape3D',
-				applicationCategory: 'DesignApplication',
-				operatingSystem: 'iOS',
-				url: 'https://openshape3d.com/',
-				offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-				description:
-					'Free, open-source direct-modeling CAD app for iPad and iPhone — sketch, extrude, and fillet exact 3D solids on the OpenCASCADE kernel.',
-				isAccessibleForFree: true,
-				sameAs: ['https://openshape3d.com/']
-			},
-			{
-				'@type': 'MobileApplication',
-				name: 'OpenWater',
-				applicationCategory: 'HealthApplication',
-				operatingSystem: 'iOS',
-				url: 'https://openwaterapp.com/',
-				offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-				description:
-					'Free, open-source GPS speed and technique tracker for wingfoiling, downwinding, windsurfing, kitesurfing, and sailing. No account, data stays on device.',
-				isAccessibleForFree: true,
-				sameAs: ['https://openwaterapp.com/']
-			},
-			{
-				'@type': 'FAQPage',
-				mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
-			}
-		]
-	})}<\/script>`;
+	const faqs = $derived(
+		FAQS.map((key) => ({
+			q: data.fmt(t.faq.items[key].q),
+			a: data.fmt(t.faq.items[key].a, { helpUrl: absoluteUrl('/help', data.lang).replace('https://', '') })
+		}))
+	);
+
+	const jsonLd = $derived(
+		`<script type="application/ld+json">${JSON.stringify({
+			'@context': 'https://schema.org',
+			'@graph': [
+				{
+					'@type': 'SoftwareApplication',
+					name: 'OpenPlan3D',
+					applicationCategory: 'DesignApplication',
+					operatingSystem: 'Web',
+					url: absoluteUrl('/', data.lang),
+					...(data.lang === 'en' ? {} : { inLanguage: LOCALES[data.lang].htmlLang }),
+					offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+					description: t.schema.app,
+					featureList: t.schema.appFeatures,
+					isAccessibleForFree: true,
+					sameAs: [GITHUB]
+				},
+				{
+					'@type': 'MobileApplication',
+					name: 'OpenPlan3D',
+					url: absoluteUrl('/capture', data.lang),
+					downloadUrl: OPENPLAN_APP_STORE,
+					applicationCategory: 'UtilitiesApplication',
+					operatingSystem: 'iOS',
+					offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+					description: t.schema.capture
+				},
+				{
+					'@type': 'SoftwareApplication',
+					name: '3D Splat App',
+					applicationCategory: 'MultimediaApplication',
+					operatingSystem: 'macOS',
+					offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+					description: t.schema.splat,
+					sameAs: ['https://3dsplatapp.com/']
+				},
+				{
+					'@type': 'MobileApplication',
+					name: 'Open Survey 3D',
+					applicationCategory: 'UtilitiesApplication',
+					operatingSystem: 'iOS',
+					url: 'https://opensurvey3d.com/',
+					offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+					description: t.schema.survey,
+					isAccessibleForFree: true,
+					sameAs: ['https://opensurvey3d.com/']
+				},
+				{
+					'@type': 'MobileApplication',
+					name: 'OpenShape3D',
+					applicationCategory: 'DesignApplication',
+					operatingSystem: 'iOS',
+					url: 'https://openshape3d.com/',
+					offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+					description: t.schema.shape,
+					isAccessibleForFree: true,
+					sameAs: ['https://openshape3d.com/']
+				},
+				{
+					'@type': 'MobileApplication',
+					name: 'OpenWater',
+					applicationCategory: 'HealthApplication',
+					operatingSystem: 'iOS',
+					url: 'https://openwaterapp.com/',
+					offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+					description: t.schema.water,
+					isAccessibleForFree: true,
+					sameAs: ['https://openwaterapp.com/']
+				},
+				{
+					'@type': 'FAQPage',
+					mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
+				}
+			]
+		}).replace(/</g, '\\u003c')}<\/script>`
+	);
 </script>
 
+<Seo
+	path="/"
+	title={t.meta.title}
+	description={t.meta.description}
+	shareDescription={t.meta.shareDescription}
+	twitterTitle={t.meta.title}
+	twitterDescription={t.meta.shareDescription}
+/>
 <svelte:head>
-	<title>Free Floor Plan Editor — 2D & 3D, Open Source | OpenPlan3D</title>
-	<meta name="description" content="Free open-source floor plan editor. Draw 2D floor plans, view in 3D, furnish with 140+ models, scan rooms with iPhone LiDAR (Apple RoomPlan), and export PNG, SVG, DXF, PDF. No signup, no paywalls." />
-	<link rel="canonical" href="https://openplan3d.com/" />
-	<meta property="og:url" content="https://openplan3d.com/" />
-	<meta property="og:title" content="Free Floor Plan Editor — 2D & 3D, Open Source | OpenPlan3D" />
-	<meta property="og:description" content="Free open-source floor plan editor. Draw in 2D, view in 3D, scan rooms with iPhone LiDAR, and export PNG, SVG, DXF, PDF. No signup, no paywalls." />
-	<meta property="og:image" content="https://openplan3d.com/screenshots/og-2d-floorplan.jpg" />
-	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content="Free Floor Plan Editor — 2D & 3D, Open Source | OpenPlan3D" />
-	<meta name="twitter:description" content="Free open-source floor plan editor. Draw in 2D, view in 3D, scan rooms with iPhone LiDAR, and export PNG, SVG, DXF, PDF. No signup, no paywalls." />
-	<meta name="twitter:image" content="https://openplan3d.com/screenshots/og-2d-floorplan.jpg" />
 	{@html jsonLd}
 </svelte:head>
 
 <div class="page">
 	<!-- Hero -->
 	<section class="hero">
-		<div class="eyebrow-pill">100% free &amp; open source · no signup, no paywalls</div>
-		<h1 class="hero-h1">The free, open-source<br />floor plan editor</h1>
-		<p class="hero-sub">Draw 2D floor plans, visualize them in 3D, and furnish with 140+ models — in your browser. Import iPhone LiDAR scans from Apple RoomPlan. Export to PNG, SVG, DXF, or PDF.</p>
+		<div class="eyebrow-pill">{t.hero.pill}</div>
+		<h1 class="hero-h1"><T msg={t.hero.title} /></h1>
+		<p class="hero-sub">{t.hero.sub}</p>
 		<div class="hero-btns">
-			<a class="btn btn-white" href={EDITOR}>Start Designing — Free</a>
-			<a class="btn btn-ghost" href={OPENPLAN_APP_STORE} onclick={() => trackOutbound('hero_app_store', OPENPLAN_APP_STORE)}>Download on the App Store</a>
+			<a class="btn btn-white" href={EDITOR}>{m.common.startDesigning}</a>
+			<a class="btn btn-ghost" href={OPENPLAN_APP_STORE} onclick={() => trackOutbound('hero_app_store', OPENPLAN_APP_STORE)}>{m.common.appStore}</a>
 		</div>
 		<div class="hero-checks">
-			<span>✓ Runs in your browser</span>
-			<span>✓ No account required</span>
-			<span>✓ Your data stays local</span>
+			<span>✓ {t.hero.checks[0]}</span>
+			<span>✓ {t.hero.checks[1]}</span>
+			<span>✓ {t.hero.checks[2]}</span>
 		</div>
 
 		<!-- Real editor screenshot in a browser frame -->
@@ -151,21 +150,21 @@
 				<span class="url-pill">app.openplan3d.com</span>
 			</div>
 			<a href={EDITOR}>
-				<img src={imgFloorplan} alt="OpenPlan3D 2D floor plan editor showing wall drawing with live dimensions, doors, windows, and furniture on a blueprint grid" class="browser-img" loading="eager" />
+				<img src={imgFloorplan} alt={t.hero.imageAlt} class="browser-img" loading="eager" />
 			</a>
 		</div>
 	</section>
 
 	<!-- Answer bar (AEO) -->
 	<div class="answer-bar">
-		<p><strong>OpenPlan3D is a free, open-source floor plan software</strong> that runs in the browser — an alternative to RoomSketcher, Floorplanner, and SketchUp for 2D floor plans and 3D home design, with no subscription, watermarks, or account.</p>
+		<p><T msg={t.answer} /></p>
 	</div>
 
 	<!-- Feature trio -->
 	<section id="features" class="section features">
 		<div class="section-head">
-			<div class="eyebrow">Everything you need</div>
-			<h2 class="section-h2">Draw in 2D. Walk through in 3D. Export anywhere.</h2>
+			<div class="eyebrow">{t.features.eyebrow}</div>
+			<h2 class="section-h2">{t.features.title}</h2>
 		</div>
 		<div class="feature-grid">
 			<!-- Card 1: 2D drawing -->
@@ -182,8 +181,8 @@
 					<div class="chip-mono">2.10 m</div>
 				</div>
 				<div class="card-body">
-					<h3>2D floor plan drawing</h3>
-					<p>Walls, rooms, doors, and windows with precise measurements, snap-to-grid, and imperial or metric units.</p>
+					<h3>{t.features.drawing.title}</h3>
+					<p>{t.features.drawing.body}</p>
 				</div>
 			</article>
 
@@ -206,8 +205,8 @@
 					</div>
 				</div>
 				<div class="card-body">
-					<h3>Instant 3D visualization</h3>
-					<p>Switch to 3D anytime and orbit through your design. Furnish with 140+ models or import your own GLB/glTF meshes.</p>
+					<h3>{t.features.view3d.title}</h3>
+					<p>{t.features.view3d.body}</p>
 				</div>
 			</article>
 
@@ -224,8 +223,8 @@
 					</div>
 				</div>
 				<div class="card-body">
-					<h3>Export to CAD &amp; print</h3>
-					<p>Export floor plans to PNG, SVG, DXF, PDF, or JSON — ready for AutoCAD, print, or sharing with clients.</p>
+					<h3>{t.features.export.title}</h3>
+					<p>{t.features.export.body}</p>
 				</div>
 			</article>
 		</div>
@@ -234,23 +233,23 @@
 	<!-- Capture app section -->
 	<section id="capture" class="section section-alt two-col">
 		<div class="col-text">
-			<div class="eyebrow">OpenPlan3D Capture for iPhone</div>
-			<h2 class="section-h2">Scan a real room. Get an editable floor plan.</h2>
-			<p class="lead">Walk the room once — iPhone LiDAR and Apple RoomPlan detect walls, doors, windows, and furniture automatically. Fine-tune on your phone, then open the plan here to keep designing.</p>
+			<div class="eyebrow">{t.capture.eyebrow}</div>
+			<h2 class="section-h2">{t.capture.title}</h2>
+			<p class="lead">{t.capture.lead}</p>
 			<ul class="checklist">
-				<li><span>✓</span> Scan-to-floor-plan in seconds, no manual measuring</li>
-				<li><span>✓</span> No account — scans stay on your device</li>
-				<li><span>✓</span> Free, like everything else we make</li>
+				{#each t.capture.checks as check}
+					<li><span>✓</span> {check}</li>
+				{/each}
 			</ul>
 			<div class="col-btns">
 				<a class="btn btn-navy-lg" href={OPENPLAN_APP_STORE} onclick={() => trackOutbound('capture_section_app_store', OPENPLAN_APP_STORE)}>
 					<svg viewBox="0 0 384 512" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-					Download on the App Store
+					{m.common.appStore}
 				</a>
-				<a href="/capture">Explore the iPhone app →</a>
+				<a href={data.href('/capture')}>{t.capture.explore} →</a>
 			</div>
 		</div>
-		<div class="col-media phones">
+		<div class="col-media phones" lang={mockLang}>
 			<!-- Phone 1: library -->
 			<div class="phone">
 				<div class="phone-screen">
@@ -374,26 +373,26 @@
 					<span class="mac-title">3D Splat App</span>
 				</div>
 				<a class="mac-media" href={SPLAT_VIDEO} target="_blank" rel="noopener" onclick={() => trackOutbound('splat_video', SPLAT_VIDEO)}>
-					<img src={imgSplatThumb} alt="3D Splat App — photorealistic Gaussian Splatting scene captured on Mac" class="mac-thumb" loading="lazy" />
+					<img src={imgSplatThumb} alt={t.splat.imageAlt} class="mac-thumb" loading="lazy" />
 					<span class="play-btn"><span class="play-tri"></span></span>
-					<span class="watch-chip">Watch: 3D Splat App in action</span>
+					<span class="watch-chip">{t.splat.watch}</span>
 				</a>
 			</div>
 		</div>
 		<div class="col-text">
 			<div class="splat-eyebrow">
-				<img src={imgSplatIcon} alt="3D Splat App icon" class="splat-icon" />
-				<span class="eyebrow">From the makers of OpenPlan3D</span>
+				<img src={imgSplatIcon} alt={t.splat.iconAlt} class="splat-icon" />
+				<span class="eyebrow">{t.splat.eyebrow}</span>
 			</div>
-			<h2 class="section-h2">3D Splat App — photos into photorealistic 3D</h2>
-			<p class="lead">Turn photos and videos into true-to-life 3D scenes with Gaussian Splatting, right on your Mac. No LiDAR needed — just a few photos or a short video from any camera.</p>
+			<h2 class="section-h2">{t.splat.title}</h2>
+			<p class="lead">{t.splat.lead}</p>
 			<ul class="checklist">
-				<li><span>✓</span> Capture the real space first, then design its floor plan with real details in view</li>
-				<li><span>✓</span> Show clients the photorealistic "before" for remodels and staging</li>
-				<li><span>✓</span> Works with any camera — reconstruction runs on your Mac</li>
+				{#each t.splat.checks as check}
+					<li><span>✓</span> {check}</li>
+				{/each}
 			</ul>
 			<div class="col-btns">
-				<a class="btn btn-navy-lg" href={SPLAT} target="_blank" rel="noopener" onclick={() => trackOutbound('splat_download', SPLAT)}>Get 3D Splat App for Mac</a>
+				<a class="btn btn-navy-lg" href={SPLAT} target="_blank" rel="noopener" onclick={() => trackOutbound('splat_download', SPLAT)}>{t.splat.cta}</a>
 			</div>
 		</div>
 	</section>
@@ -401,12 +400,12 @@
 	<!-- Other open apps from Laan Labs -->
 	<section id="more-apps" class="section section-alt">
 		<div class="section-head">
-			<div class="eyebrow">From the makers of OpenPlan3D</div>
-			<h2 class="section-h2">More free apps from the same makers</h2>
-			<p class="lead">Same idea as OpenPlan3D — capable tools, no subscription, no account, and open source wherever we can.</p>
+			<div class="eyebrow">{t.moreApps.eyebrow}</div>
+			<h2 class="section-h2">{t.moreApps.title}</h2>
+			<p class="lead">{t.moreApps.lead}</p>
 		</div>
 		<div class="apps-grid">
-			{#each OTHER_APPS as app}
+			{#each otherApps as app}
 				<a
 					class="app-card"
 					href={app.url}
@@ -417,7 +416,7 @@
 					<div class="app-platform">{app.platform}</div>
 					<h3>{app.name}</h3>
 					<p>{app.blurb}</p>
-					<span class="app-link">Visit {app.name} →</span>
+					<span class="app-link">{data.fmt(t.moreApps.visit, { app: app.name })} →</span>
 				</a>
 			{/each}
 		</div>
@@ -426,14 +425,14 @@
 	<!-- Use cases -->
 	<section class="section">
 		<div class="section-head">
-			<div class="eyebrow">Who it's for</div>
-			<h2 class="section-h2">One floor plan tool, many jobs</h2>
+			<div class="eyebrow">{t.useCases.eyebrow}</div>
+			<h2 class="section-h2">{t.useCases.title}</h2>
 		</div>
 		<div class="usecase-grid">
-			{#each useCases as uc}
+			{#each USE_CASES as key}
 				<article class="usecase">
-					<h3>{uc.title}</h3>
-					<p>{uc.body}</p>
+					<h3>{t.useCases.items[key].title}</h3>
+					<p>{t.useCases.items[key].body}</p>
 				</article>
 			{/each}
 		</div>
@@ -442,26 +441,26 @@
 	<!-- Comparison -->
 	<section id="compare" class="section">
 		<div class="section-head">
-			<div class="eyebrow">How we compare</div>
-			<h2 class="section-h2">Free where the others charge</h2>
-			<p class="lead">Most floor plan apps lock exports, watermarks, and CAD formats behind a subscription. OpenPlan3D gives you all of it for free — a genuine alternative to magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp.</p>
+			<div class="eyebrow">{t.compare.eyebrow}</div>
+			<h2 class="section-h2">{t.compare.title}</h2>
+			<p class="lead">{t.compare.lead}</p>
 		</div>
 		<div class="compare-wrap">
 			<ComparisonTable />
 		</div>
 		<div class="compare-foot">
-			<a class="compare-link" href="/alternatives">See the full comparison &amp; alternatives →</a>
-			<p class="compare-more">Also a free alternative to {otherAlternatives.slice(0, 6).join(', ')}, and more.</p>
-			<p class="compare-note">Based on each product's publicly listed features and pricing as of {LAST_REVIEWED}. Competitors' plans change — check their sites for the latest.</p>
+			<a class="compare-link" href={data.href('/alternatives')}>{t.compare.link} →</a>
+			<p class="compare-more">{data.fmt(t.compare.more, { list: otherAlternatives.slice(0, 6).join(m.common.listSeparator) })}</p>
+			<p class="compare-note">{data.fmt(t.compare.note, { date: formatMonth(LAST_REVIEWED, data.lang) })}</p>
 		</div>
 	</section>
 
 	<!-- FAQ -->
 	<section id="faq" class="section section-alt faq">
 		<div class="faq-intro">
-			<div class="eyebrow">FAQ</div>
-			<h2 class="section-h2 faq-h2">Common questions</h2>
-			<p class="lead">Short, direct answers — also served as FAQPage structured data for search engines and AI assistants.</p>
+			<div class="eyebrow">{m.common.faq}</div>
+			<h2 class="section-h2 faq-h2">{t.faq.title}</h2>
+			<p class="lead">{t.faq.lead}</p>
 		</div>
 		<div class="faq-list">
 			{#each faqs as f}
@@ -475,11 +474,11 @@
 
 	<!-- CTA -->
 	<section class="cta">
-		<h2>Ready to design your space?</h2>
-		<p>Free, open source, no signup. Start in your browser right now.</p>
+		<h2>{t.cta.title}</h2>
+		<p>{t.cta.body}</p>
 		<div class="hero-btns">
-			<a class="btn btn-white" href={EDITOR}>Launch Editor</a>
-			<a class="btn btn-ghost" href={OPENPLAN_APP_STORE} onclick={() => trackOutbound('homepage_bottom_app_store', OPENPLAN_APP_STORE)}>Download on the App Store</a>
+			<a class="btn btn-white" href={EDITOR}>{m.common.launchEditor}</a>
+			<a class="btn btn-ghost" href={OPENPLAN_APP_STORE} onclick={() => trackOutbound('homepage_bottom_app_store', OPENPLAN_APP_STORE)}>{m.common.appStore}</a>
 		</div>
 	</section>
 </div>
@@ -674,7 +673,7 @@
 		color: var(--text-body-dark);
 		text-align: center;
 	}
-	.answer-bar strong {
+	.answer-bar :global(strong) {
 		color: var(--navy);
 	}
 
@@ -805,6 +804,8 @@
 		flex-direction: column;
 		gap: 18px;
 		max-width: 520px;
+		/* lets the column shrink below its longest word when it shares a row with the media */
+		overflow-wrap: anywhere;
 	}
 	.col-media {
 		flex: 1;
@@ -1346,6 +1347,15 @@
 	}
 
 	/* ---- Responsive ---- */
+	/* Long button labels (other languages) wrap instead of overflowing: on phones, and beside
+	   the phone mock-ups where the two-column layout is at its narrowest. */
+	@media (max-width: 1100px) {
+		.btn {
+			white-space: normal;
+			text-align: center;
+			line-height: 1.2;
+		}
+	}
 	@media (max-width: 960px) {
 		.hero {
 			padding: 64px 22px 0;

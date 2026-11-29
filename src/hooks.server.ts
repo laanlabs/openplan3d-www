@@ -1,4 +1,5 @@
 import type { Handle } from '@sveltejs/kit';
+import { DEFAULT_LOCALE, LOCALES, isLocale } from '$lib/i18n/config';
 
 /**
  * Cache headers so Firebase App Hosting's CDN serves static assets and marketing pages
@@ -12,7 +13,12 @@ import type { Handle } from '@sveltejs/kit';
 const STATIC_ASSET = /\.(webp|png|jpe?g|gif|svg|ico|mp4|webm|woff2?|txt|xml|json)$/i;
 
 export const handle: Handle = async ({ event, resolve }) => {
-	const response = await resolve(event);
+	// <html lang> comes from the URL's language prefix (/de/… → de, no prefix → en), so it is
+	// right in the server-rendered HTML. Pages without a language (404s) are English.
+	const lang = isLocale(event.params.lang) ? event.params.lang : DEFAULT_LOCALE;
+	const response = await resolve(event, {
+		transformPageChunk: ({ html }) => html.replace('%lang%', LOCALES[lang].htmlLang)
+	});
 	if (event.request.method !== 'GET' || response.headers.has('cache-control')) return response;
 
 	const { pathname } = event.url;

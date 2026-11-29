@@ -1,5 +1,8 @@
-<script>
+<script lang="ts">
+	import { page } from '$app/state';
 	import { apps, rows } from '$lib/competitors';
+
+	const text = $derived(page.data.m.compare);
 </script>
 
 <div class="table-scroll">
@@ -15,15 +18,15 @@
 		<tbody>
 			{#each rows as row}
 				<tr>
-					<th scope="row" class="row-label">{row.label}</th>
+					<th scope="row" class="row-label">{text.rows[row.row]}</th>
 					{#each row.cells as cell, i}
 						<td class:col-own={i === 0}>
 							{#if cell === 'yes'}
-								<span class="c-yes" title="Yes">✓</span>
+								<span class="c-yes" title={text.yes}>✓</span>
 							{:else if cell === 'no'}
-								<span class="c-no" title="No">—</span>
+								<span class="c-no" title={text.no}>—</span>
 							{:else}
-								<span class="c-txt">{cell}</span>
+								<span class="c-txt">{text.cells[cell]}</span>
 							{/if}
 						</td>
 					{/each}
