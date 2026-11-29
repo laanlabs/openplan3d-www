@@ -86,7 +86,7 @@ const de: Messages = {
 		solid: `Deckend`,
 		translucent: `Durchscheinend`,
 		// Floor selector at the top of the editor
-		groundFloor: `Ground Floor`,
+		groundFloor: `Erdgeschoss`,
 		emptyFloor: `Leeres Geschoss`,
 		addTopFloor: `Geschoss oben hinzufügen`,
 		addFloorBelow: `Geschoss unten hinzufügen`,

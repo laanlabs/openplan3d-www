@@ -86,7 +86,7 @@ const ko: Messages = {
 		solid: `불투명`,
 		translucent: `반투명`,
 		// Floor selector at the top of the editor
-		groundFloor: `Ground Floor`,
+		groundFloor: `1층`,
 		emptyFloor: `빈 층`,
 		addTopFloor: `맨 위에 층 추가`,
 		addFloorBelow: `아래층 추가`,

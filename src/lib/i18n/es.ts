@@ -86,7 +86,7 @@ const es: Messages = {
 		solid: `Opacas`,
 		translucent: `Translúcidas`,
 		// Floor selector at the top of the editor
-		groundFloor: `Ground Floor`,
+		groundFloor: `Planta baja`,
 		emptyFloor: `Planta vacía`,
 		addTopFloor: `Añadir planta superior`,
 		addFloorBelow: `Añadir planta inferior`,

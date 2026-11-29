@@ -86,7 +86,7 @@ const zh: Messages = {
 		solid: `实体`,
 		translucent: `半透明`,
 		// Floor selector at the top of the editor
-		groundFloor: `Ground Floor`,
+		groundFloor: `1层`,
 		emptyFloor: `空楼层`,
 		addTopFloor: `在最上方添加楼层`,
 		addFloorBelow: `在最下方添加楼层`,

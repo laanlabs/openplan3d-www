@@ -86,7 +86,7 @@ const ja: Messages = {
 		solid: `不透明`,
 		translucent: `半透明`,
 		// Floor selector at the top of the editor
-		groundFloor: `Ground Floor`,
+		groundFloor: `1階`,
 		emptyFloor: `空の階`,
 		addTopFloor: `最上階に追加`,
 		addFloorBelow: `下に階を追加`,
