@@ -8,7 +8,8 @@
 		"build": "NODE_ENV=production vite build",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
-		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"i18n:check": "node scripts/check-locale.mjs"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-node": "^5.5.3",
