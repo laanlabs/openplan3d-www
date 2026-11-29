@@ -182,7 +182,8 @@ for (const [key, source] of E) {
 	if (!equal(a.tags, b.tags)) errors.push(`${key}: markup tags differ: ${describe(b.tags)}; English has ${describe(a.tags)}`);
 	if (!b.balanced) errors.push(`${key}: tags are not properly opened and closed`);
 	if (b.stray) errors.push(`${key}: stray character(s) ${b.stray} (only tags and placeholders may use them)`);
-	if (/^\s|\s$/.test(text) !== /^\s|\s$/.test(source)) errors.push(`${key}: leading or trailing space differs from English`);
+	// A list separator is all punctuation and spacing: Japanese and Chinese use 、 with no space.
+	if (key !== 'common.listSeparator' && /^\s|\s$/.test(text) !== /^\s|\s$/.test(source)) errors.push(`${key}: leading or trailing space differs from English`);
 
 	const mustTranslate = translatable(source) && !key.startsWith('ui.') && !key.startsWith('ios.');
 	if (mustTranslate) needed++;

@@ -16,57 +16,57 @@ import type { Messages } from './en';
 const zh: Messages = {
 	site: {
 		// Search keywords (meta keywords), comma-separated. Use the terms people search for in your language.
-		keywords: `free floor plan editor, open source floor plan software, 3D home design tool, 2D floor plan maker, Apple RoomPlan import, LiDAR room scanner, furniture floor plan, export floor plan DXF SVG, online home designer, free house design software, room planner, interior design tool`
+		keywords: `免费平面图软件, 户型图制作, 户型图设计软件, 在线画户型图, 平面图编辑器, 开源户型设计, 3D家装设计, 免费装修设计软件, 房屋设计软件, 室内设计工具, 家具布置, 手机扫描户型图, LiDAR房间扫描, Apple RoomPlan导入, 平面图导出DXF SVG, CAD平面图`
 	},
 
 	// Language switcher. In `suggest` and `suggestAction`, {language} is the name of YOUR language
 	// in itself ("Deutsch", "日本語"): the sentence is shown to visitors whose browser is set to it.
 	language: {
 		// SHORT. Accessible name of the switcher button.
-		label: `Language`,
-		suggest: `This page is also available in {language}.`,
+		label: `语言`,
+		suggest: `本页面也提供{language}版本。`,
 		// SHORT
-		suggestAction: `View in {language}`,
+		suggestAction: `查看{language}版`,
 		// SHORT. Accessible name of the close button.
-		dismiss: `Dismiss`
+		dismiss: `关闭`
 	},
 
 	// Used on several pages. All SHORT: these are buttons and navigation items.
 	common: {
 		// Apple's official badge wording. Use Apple's own phrase for your language.
-		appStore: `Download on the App Store`,
-		openEditor: `Open Editor`,
-		launchEditor: `Launch Editor`,
-		startDesigning: `Start Designing — Free`,
-		tryFreeEditor: `Try Free Editor`,
-		getIphoneApp: `Get the iPhone App`,
-		iphoneApp: `iPhone App`,
-		features: `Features`,
-		help: `Help`,
-		faq: `FAQ`,
-		privacyPolicy: `Privacy Policy`,
+		appStore: `在 App Store 下载`,
+		openEditor: `打开编辑器`,
+		launchEditor: `启动编辑器`,
+		startDesigning: `免费开始设计`,
+		tryFreeEditor: `免费试用编辑器`,
+		getIphoneApp: `获取iPhone应用`,
+		iphoneApp: `iPhone应用`,
+		features: `功能`,
+		help: `帮助`,
+		faq: `常见问题`,
+		privacyPolicy: `隐私政策`,
 		// Put between the names in a list of products: "Cedreo, Coohom, HomeByMe".
-		listSeparator: `, `
+		listSeparator: `、`
 	},
 
 	// Header navigation. All SHORT: the items share one row.
 	nav: {
-		getApp: `Get the App`,
-		moreApps: `More Apps`,
-		allApps: `All apps`,
-		allAppsTag: `Icons, platforms and details`,
-		moreOpenApps: `More Open Apps`,
-		toggleMenu: `Toggle menu`
+		getApp: `获取应用`,
+		moreApps: `更多应用`,
+		allApps: `全部应用`,
+		allAppsTag: `图标、平台和详细信息`,
+		moreOpenApps: `更多开源应用`,
+		toggleMenu: `展开或收起菜单`
 	},
 
 	footer: {
-		blurb: `Free open-source floor plan editor with 2D drawing, 3D visualization, and iPhone LiDAR room scanning. No signup required.`,
+		blurb: `免费开源的平面图编辑器，支持2D绘制、3D可视化和iPhone LiDAR房间扫描。无需注册。`,
 		// SHORT (column headings and links)
-		product: `Product`,
-		alternatives: `Alternatives`,
-		openSource: `Open Source`,
-		contributing: `Contributing`,
-		license: `License`
+		product: `产品`,
+		alternatives: `替代方案`,
+		openSource: `开源`,
+		contributing: `参与贡献`,
+		license: `许可证`
 	},
 
 	// ---------------------------------------------------------------------------------------
@@ -77,59 +77,59 @@ const zh: Messages = {
 	// ---------------------------------------------------------------------------------------
 	ui: {
 		// 3D view toolbar (top right of the 3D view)
-		topDownView: `Top-Down View`,
-		wallsTransparent: `Make Walls Transparent`,
+		topDownView: `俯视图`,
+		wallsTransparent: `使墙体透明`,
 		// 3D view, layers menu
-		allFloorsStacked: `Show All Floors Stacked`,
-		activeFloorOnly: `Active Floor Only`,
-		otherFloors: `Other floors`,
-		solid: `Solid`,
-		translucent: `Translucent`,
+		allFloorsStacked: `叠放显示所有楼层`,
+		activeFloorOnly: `仅当前楼层`,
+		otherFloors: `其他楼层`,
+		solid: `实体`,
+		translucent: `半透明`,
 		// Floor selector at the top of the editor
 		groundFloor: `Ground Floor`,
-		emptyFloor: `Empty floor`,
-		addTopFloor: `Add Top Floor`,
-		addFloorBelow: `Add Floor Below`,
+		emptyFloor: `空楼层`,
+		addTopFloor: `在最上方添加楼层`,
+		addFloorBelow: `在最下方添加楼层`,
 		// Name of the left-hand panel, used as "the Build panel"
-		build: `Build`,
+		build: `建造`,
 		// Build panel and its import dialog
-		importRoomPlan: `Import RoomPlan`,
-		importJson: `Import JSON`,
-		addToThisPlan: `Add to this plan`,
-		floor: `Floor`,
-		import: `Import`,
-		addStairs: `Add Stairs`,
+		importRoomPlan: `导入RoomPlan`,
+		importJson: `导入JSON`,
+		addToThisPlan: `添加到此平面图`,
+		floor: `楼层`,
+		import: `导入`,
+		addStairs: `添加楼梯`,
 		// Layers menu at the bottom of the 2D plan
-		layers: `Layers`,
-		floorBelow: `Floor Below`,
+		layers: `图层`,
+		floorBelow: `下层`,
 		// Selection toolbar
-		moveTo: `Move to`,
+		moveTo: `移至`,
 		// Settings dialog
-		settings: `Settings`,
-		project: `Project`,
-		floorElevations: `Floor elevations`,
+		settings: `设置`,
+		project: `项目`,
+		floorElevations: `楼层标高`,
 		// Properties panels
-		stairProperties: `Stair Properties`,
-		wallProperties: `Wall Properties`,
-		straight: `Straight`,
-		lShaped: `L-Shaped`,
-		uShaped: `U-Shaped`,
-		spiral: `Spiral`,
-		risers: `Risers`,
-		up: `Up`,
-		down: `Down`,
-		openToFloorBelow: `Open to floor below`
+		stairProperties: `楼梯属性`,
+		wallProperties: `墙体属性`,
+		straight: `直跑`,
+		lShaped: `L形`,
+		uShaped: `U形`,
+		spiral: `螺旋`,
+		risers: `踏步数`,
+		up: `上行`,
+		down: `下行`,
+		openToFloorBelow: `与下层贯通`
 	},
 
 	// UI labels of the OpenPlan3D iPhone app, quoted as {ios.key}. Same rule: they must match what
 	// the app shows in your language; if the app is not translated into it, keep the English label.
 	ios: {
-		startScanning: `Start Scanning`,
-		finish: `Finish`,
-		sendToOpenPlan3D: `Send to OpenPlan3D`,
-		export: `Export`,
-		exportEditablePlan: `Export Editable Plan (JSON)`,
-		openToFloorBelow: `Open to floor below`
+		startScanning: `开始扫描`,
+		finish: `完成`,
+		sendToOpenPlan3D: `发送到OpenPlan3D`,
+		export: `导出`,
+		exportEditablePlan: `导出可编辑平面图（JSON）`,
+		openToFloorBelow: `与下层贯通`
 	},
 
 	// ---------------------------------------------------------------------------------------
@@ -140,79 +140,79 @@ const zh: Messages = {
 	family: {
 		apps: {
 			stockpilescan: {
-				tagline: `Measure stockpile volumes`,
-				blurb: `Walk around gravel, sand, mulch or soil with your iPhone and get a 3D model, a measured volume and a shareable report. Free, with no ads, subscriptions or account.`,
+				tagline: `测量料堆体积`,
+				blurb: `拿着iPhone绕砾石、沙子、园林覆盖物或土堆走一圈，就能得到3D模型、体积测量结果和可分享的报告。免费，无广告、无订阅，也无需账户。`,
 				platform: `iPhone`
 			},
 			'3dsplatapp': {
-				tagline: `Gaussian Splatting on Mac`,
-				blurb: `Train Gaussian Splatting scenes locally on your Mac. Import photos, COLMAP or Nerfstudio projects and export PLY, SPZ, SOG and more. Free on the Mac App Store.`,
+				tagline: `Mac上的Gaussian Splatting`,
+				blurb: `在Mac上本地训练Gaussian Splatting场景。可导入照片、COLMAP或Nerfstudio项目，并导出PLY、SPZ、SOG等格式。可在Mac App Store免费下载。`,
 				platform: `macOS`
 			},
 			openplan3d: {
-				tagline: `Floor plans in 2D & 3D`,
-				blurb: `Free, open-source floor plan editor: draw in 2D, walk through in 3D and scan rooms with iPhone LiDAR. No signup required. The engine and file format behind the other open planners.`,
-				platform: `Web · iPhone, iPad & Mac`
+				tagline: `2D与3D平面图`,
+				blurb: `免费开源的平面图编辑器：用2D绘制，在3D中漫游，还能用iPhone LiDAR扫描房间。无需注册。其他开源规划工具都建立在它的引擎和文件格式之上。`,
+				platform: `网页 · iPhone、iPad和Mac`
 			},
 			openshape3d: {
-				tagline: `Direct-modeling CAD`,
-				blurb: `Sketch, extrude and fillet real 3D solids with your fingertip — direct-modeling CAD built on the OpenCASCADE kernel, with STEP export for printing and machining.`,
-				platform: `iPad, iPhone & Mac · Web`
+				tagline: `直接建模CAD`,
+				blurb: `用指尖草绘、拉伸、倒圆角，打造真正的3D实体——基于OpenCASCADE内核的直接建模CAD，支持导出STEP，用于3D打印和机械加工。`,
+				platform: `iPad、iPhone和Mac · 网页`
 			},
 			openkitchen3d: {
-				tagline: `Kitchen & cabinet planning`,
-				blurb: `Plan cabinet runs in 2D, elevation and real-time 3D with clearance checks and a bill of materials. Opens OpenPlan3D rooms and exports kitchens back as OpenPlan3D JSON.`,
-				platform: `Web · iPhone, iPad & Mac`
+				tagline: `厨房与橱柜规划`,
+				blurb: `在2D、立面图和实时3D中规划橱柜排布，自带间距检查和物料清单。可打开OpenPlan3D房间，并把厨房导出回OpenPlan3D JSON。`,
+				platform: `网页 · iPhone、iPad和Mac`
 			},
 			opencatio3d: {
-				tagline: `Catio design & build plans`,
-				blurb: `Design a safe, buildable catio around your home in 3D, run safety and welfare checks, and get a materials list, cut list and PDF. Reads OpenPlan3D house walls.`,
-				platform: `Web · iPhone, iPad & Mac`
+				tagline: `猫咪阳光房设计与搭建方案`,
+				blurb: `在3D中围绕你的住宅设计安全、可动手搭建的猫咪阳光房，进行安全与猫咪福利检查，并获得材料清单、下料清单和PDF。可读取OpenPlan3D的房屋墙体。`,
+				platform: `网页 · iPhone、iPad和Mac`
 			},
 			opensurvey3d: {
-				tagline: `Surveying on iPhone & iPad`,
-				blurb: `Scan sites as LiDAR point clouds or photogrammetry, anchor captures to surveyed coordinates, find project assets through AR and share a project as a web map. Free, open-source GNSS fieldwork.`,
-				platform: `iPhone & iPad`
+				tagline: `iPhone和iPad上的测绘`,
+				blurb: `以LiDAR点云或摄影测量方式扫描现场，将采集数据锚定到测量坐标，借助AR查找项目资产，并以网页地图的形式共享项目。免费开源的GNSS外业工具。`,
+				platform: `iPhone和iPad`
 			},
 			openlandscape3d: {
-				tagline: `Gardens that grow in 3D`,
-				blurb: `Plan the yard around your house — regional plants, every season and ten years of growth in 3D. Imports OpenPlan3D plans as the house footprint.`,
-				platform: `Web · iPhone, iPad & Mac`
+				tagline: `在3D中生长的花园`,
+				blurb: `围绕你的房子规划庭院——本地植物、四季变化和十年生长，全部以3D呈现。可导入OpenPlan3D平面图作为房屋占地轮廓。`,
+				platform: `网页 · iPhone、iPad和Mac`
 			},
 			openwater: {
-				tagline: `GPS speed & foil tracker`,
-				blurb: `Open-source GPS speed and technique tracker for wingfoiling, downwinding, windsurfing, kitesurfing and sailing. Every speed category, time on foil and session replay — no account, nothing leaves your device.`,
-				platform: `iPhone & Apple Watch`
+				tagline: `GPS速度与水翼记录`,
+				blurb: `开源的GPS速度与技术记录工具，适用于翼板水翼、顺风冲浪、帆板、风筝冲浪和帆船。涵盖各类速度统计、水翼滑行时间和训练回放——无需账户，数据不会离开你的设备。`,
+				platform: `iPhone和Apple Watch`
 			},
 			laanlabs: {
-				tagline: `The studio behind the apps`,
-				blurb: `Laan Labs builds real-world intelligence through computer vision, spatial computing and AI — working prototypes in weeks, production in months. Every app on this page comes from the studio.`,
-				platform: `Studio`
+				tagline: `这些应用背后的工作室`,
+				blurb: `Laan Labs借助计算机视觉、空间计算和AI打造面向真实世界的智能——几周内做出可用的原型，几个月内投入生产。本页的每款应用都出自这家工作室。`,
+				platform: `工作室`
 			}
 		},
 		// Footer bar. Headings are SHORT.
 		bar: {
-			labs: `More apps from Laan Labs`,
-			open: `Open apps`,
-			madeBy: `Made by`,
-			here: `You're here`
+			labs: `Laan Labs的更多应用`,
+			open: `开源应用`,
+			madeBy: `出品方`,
+			here: `当前所在`
 		},
 		// The /apps page
 		page: {
-			metaTitle: `More apps from Laan Labs | OpenPlan3D`,
-			metaDescription: `Every app from Laan Labs in one place: free, open-source 3D planners for homes, kitchens, gardens and catios, direct-modeling CAD on iPad, land surveying, Gaussian Splatting on Mac, stockpile measurement and a GPS tracker for watersports.`,
-			eyebrow: `From Laan Labs`,
-			title: `One studio, a family of apps`,
+			metaTitle: `Laan Labs的更多应用 | OpenPlan3D`,
+			metaDescription: `Laan Labs的全部应用汇集于此：免费开源的住宅、厨房、花园和猫咪阳光房3D规划工具，iPad上的直接建模CAD，土地测绘，Mac上的Gaussian Splatting，料堆测量，以及水上运动GPS记录工具。`,
+			eyebrow: `来自Laan Labs`,
+			title: `一家工作室，一系列应用`,
 			// {app} is "OpenPlan3D"
-			lede: `{app} is one of the apps built by Laan Labs. The open apps are free and open source and share file formats, so a house plan, a kitchen, a garden or a catio moves between them. Every link below opens the app's own site in a new window.`,
-			openTitle: `Open apps`,
-			openSub: `Free, open source, no account. Built on a shared 3D engine and open file formats.`,
-			labsTitle: `More from Laan Labs`,
-			labsSub: `Computer vision and 3D capture tools from the same studio.`,
-			studioTitle: `The studio`,
+			lede: `{app}是Laan Labs打造的应用之一。其中的开源应用免费、开放源代码，并共用文件格式，因此住宅平面图、厨房、花园或猫咪阳光房都能在它们之间流转。下方每个链接都会在新窗口中打开对应应用的官网。`,
+			openTitle: `开源应用`,
+			openSub: `免费、开源、无需账户。基于共享的3D引擎和开放的文件格式打造。`,
+			labsTitle: `Laan Labs的更多作品`,
+			labsSub: `同一工作室出品的计算机视觉与3D采集工具。`,
+			studioTitle: `工作室`,
 			// {site} is a domain name such as "openkitchen3d.com"
-			visit: `Visit {site}`,
-			here: `You're here`
+			visit: `访问{site}`,
+			here: `当前所在`
 		}
 	},
 
@@ -222,25 +222,25 @@ const zh: Messages = {
 	// ---------------------------------------------------------------------------------------
 	compare: {
 		rows: {
-			free: `Free to use`,
-			noAccount: `No account required`,
-			noWatermark: `Watermark-free exports`,
-			drawing2d: `2D floor plan drawing`,
-			view3d: `3D visualization`,
-			lidar: `iPhone LiDAR room scan`,
-			dxf: `DXF / CAD export`,
-			openSource: `Open source`
+			free: `免费使用`,
+			noAccount: `无需账户`,
+			noWatermark: `导出无水印`,
+			drawing2d: `2D平面图绘制`,
+			view3d: `3D可视化`,
+			lidar: `iPhone LiDAR房间扫描`,
+			dxf: `DXF / CAD导出`,
+			openSource: `开源`
 		},
 		cells: {
-			trial: `Trial only`,
-			limited: `Limited`,
-			paid: `Paid`,
-			webOnly: `Web only`,
-			proOnly: `Pro only`
+			trial: `仅限试用`,
+			limited: `有限制`,
+			paid: `付费`,
+			webOnly: `仅限网页版`,
+			proOnly: `仅限Pro版`
 		},
 		// Tooltips of the ✓ and — cells
-		yes: `Yes`,
-		no: `No`
+		yes: `是`,
+		no: `否`
 	},
 
 	// ---------------------------------------------------------------------------------------
@@ -248,165 +248,165 @@ const zh: Messages = {
 	// ---------------------------------------------------------------------------------------
 	home: {
 		meta: {
-			title: `Free Floor Plan Editor — 2D & 3D, Open Source | OpenPlan3D`,
-			description: `Free open-source floor plan editor. Draw 2D floor plans, view in 3D, furnish with 140+ models, scan rooms with iPhone LiDAR (Apple RoomPlan), and export PNG, SVG, DXF, PDF. No signup, no paywalls.`,
+			title: `免费开源平面图编辑器：2D与3D设计 | OpenPlan3D`,
+			description: `免费开源的平面图（户型图）编辑器。绘制2D平面图，以3D查看，用140多款模型布置家具，用iPhone LiDAR（Apple RoomPlan）扫描房间，并导出PNG、SVG、DXF、PDF。无需注册，没有付费墙。`,
 			// Shown when the page is shared in social media and chat apps
-			shareDescription: `Free open-source floor plan editor. Draw in 2D, view in 3D, scan rooms with iPhone LiDAR, and export PNG, SVG, DXF, PDF. No signup, no paywalls.`
+			shareDescription: `免费开源的平面图编辑器。用2D绘制、以3D查看，用iPhone LiDAR扫描房间，并导出PNG、SVG、DXF、PDF。无需注册，没有付费墙。`
 		},
 		// Descriptions for search engines (structured data); not visible on the page.
 		schema: {
-			app: `Free open-source floor plan editor with 2D drawing, 3D visualization, 140+ furniture models, Apple RoomPlan LiDAR import, and PNG/SVG/DXF/PDF export.`,
-			appFeatures: `2D floor plan drawing, 3D visualization, 140+ furniture models, Apple RoomPlan import, GLB/glTF import, DXF export, PDF export`,
-			capture: `Scan rooms with iPhone LiDAR and Apple RoomPlan to create editable floor plans. Free, no account.`,
-			splat: `Turn photos and videos into photorealistic 3D scenes with Gaussian Splatting on your Mac. No LiDAR required.`,
-			survey: `Free, open-source land surveying app that turns an iPhone or iPad into a survey instrument using built-in GPS or an RTK receiver.`,
-			shape: `Free, open-source direct-modeling CAD app for iPad and iPhone — sketch, extrude, and fillet exact 3D solids on the OpenCASCADE kernel.`,
-			water: `Free, open-source GPS speed and technique tracker for wingfoiling, downwinding, windsurfing, kitesurfing, and sailing. No account, data stays on device.`
+			app: `免费开源的平面图编辑器，支持2D绘制、3D可视化、140多款家具模型、Apple RoomPlan LiDAR导入，以及PNG/SVG/DXF/PDF导出。`,
+			appFeatures: `2D平面图绘制, 3D可视化, 140多款家具模型, Apple RoomPlan导入, GLB/glTF导入, DXF导出, PDF导出`,
+			capture: `用iPhone LiDAR和Apple RoomPlan扫描房间，生成可编辑的平面图。免费，无需账户。`,
+			splat: `在Mac上用Gaussian Splatting把照片和视频变成照片级真实感的3D场景。无需LiDAR。`,
+			survey: `免费开源的土地测绘应用，借助内置GPS或RTK接收机，把iPhone或iPad变成测量仪器。`,
+			shape: `免费开源的iPad和iPhone直接建模CAD应用——基于OpenCASCADE内核，草绘、拉伸、倒圆角，打造精确的3D实体。`,
+			water: `免费开源的GPS速度与技术记录工具，适用于翼板水翼、顺风冲浪、帆板、风筝冲浪和帆船。无需账户，数据保留在设备上。`
 		},
 		hero: {
-			pill: `100% free & open source · no signup, no paywalls`,
+			pill: `100%免费开源 · 无需注册，没有付费墙`,
 			// Main headline, very large type. <br> is the preferred line break.
-			title: `The free, open-source<br>floor plan editor`,
-			sub: `Draw 2D floor plans, visualize them in 3D, and furnish with 140+ models — in your browser. Import iPhone LiDAR scans from Apple RoomPlan. Export to PNG, SVG, DXF, or PDF.`,
+			title: `免费开源的<br>平面图编辑器`,
+			sub: `在浏览器中绘制2D平面图，以3D查看效果，并用140多款模型布置家具。可导入Apple RoomPlan生成的iPhone LiDAR扫描，并导出为PNG、SVG、DXF或PDF。`,
 			// SHORT: three items on one row, each after a ✓
-			checks: [`Runs in your browser`, `No account required`, `Your data stays local`],
-			imageAlt: `OpenPlan3D 2D floor plan editor showing wall drawing with live dimensions, doors, windows, and furniture on a blueprint grid`
+			checks: [`在浏览器中运行`, `无需账户`, `数据保存在本地`],
+			imageAlt: `OpenPlan3D 2D平面图编辑器：在蓝图网格上绘制墙体并实时显示尺寸，图中还有门、窗和家具`
 		},
-		answer: `<b>OpenPlan3D is a free, open-source floor plan software</b> that runs in the browser — an alternative to RoomSketcher, Floorplanner, and SketchUp for 2D floor plans and 3D home design, with no subscription, watermarks, or account.`,
+		answer: `<b>OpenPlan3D是一款免费开源的平面图软件</b>，直接在浏览器中运行。无论是画2D平面图还是做3D家装设计，它都能替代RoomSketcher、Floorplanner和SketchUp，而且没有订阅、没有水印，也无需账户。`,
 		features: {
-			eyebrow: `Everything you need`,
-			title: `Draw in 2D. Walk through in 3D. Export anywhere.`,
+			eyebrow: `所需功能，一应俱全`,
+			title: `2D绘制，3D漫游，随心导出。`,
 			drawing: {
-				title: `2D floor plan drawing`,
-				body: `Walls, rooms, doors, and windows with precise measurements, snap-to-grid, and imperial or metric units.`
+				title: `2D平面图绘制`,
+				body: `墙体、房间、门和窗都有精确尺寸，支持吸附到网格，可选英制或公制单位。`
 			},
 			view3d: {
-				title: `Instant 3D visualization`,
-				body: `Switch to 3D anytime and orbit through your design. Furnish with 140+ models or import your own GLB/glTF meshes.`
+				title: `即时3D可视化`,
+				body: `随时切换到3D，环绕查看你的设计。可用140多款模型布置家具，也可导入自己的GLB/glTF模型。`
 			},
 			export: {
-				title: `Export to CAD & print`,
-				body: `Export floor plans to PNG, SVG, DXF, PDF, or JSON — ready for AutoCAD, print, or sharing with clients.`
+				title: `导出CAD与打印`,
+				body: `将平面图导出为PNG、SVG、DXF、PDF或JSON——可直接用于AutoCAD、打印，或分享给客户。`
 			}
 		},
 		capture: {
-			eyebrow: `OpenPlan3D Capture for iPhone`,
-			title: `Scan a real room. Get an editable floor plan.`,
-			lead: `Walk the room once — iPhone LiDAR and Apple RoomPlan detect walls, doors, windows, and furniture automatically. Fine-tune on your phone, then open the plan here to keep designing.`,
+			eyebrow: `iPhone版OpenPlan3D Capture`,
+			title: `扫描真实房间，得到可编辑的平面图。`,
+			lead: `在房间里走一圈，iPhone LiDAR和Apple RoomPlan就会自动识别墙体、门、窗和家具。先在手机上微调，再到这里打开平面图继续设计。`,
 			checks: [
-				`Scan-to-floor-plan in seconds, no manual measuring`,
-				`No account — scans stay on your device`,
-				`Free, like everything else we make`
+				`几秒钟从扫描到平面图，无需手动测量`,
+				`无需账户——扫描数据保留在你的设备上`,
+				`免费，和我们的其他产品一样`
 			],
-			explore: `Explore the iPhone app`
+			explore: `了解iPhone应用`
 		},
 		splat: {
-			imageAlt: `3D Splat App — photorealistic Gaussian Splatting scene captured on Mac`,
+			imageAlt: `3D Splat App——在Mac上生成的照片级真实感Gaussian Splatting场景`,
 			// SHORT: label on the video thumbnail
-			watch: `Watch: 3D Splat App in action`,
-			iconAlt: `3D Splat App icon`,
-			eyebrow: `From the makers of OpenPlan3D`,
-			title: `3D Splat App — photos into photorealistic 3D`,
-			lead: `Turn photos and videos into true-to-life 3D scenes with Gaussian Splatting, right on your Mac. No LiDAR needed — just a few photos or a short video from any camera.`,
+			watch: `观看：3D Splat App实际演示`,
+			iconAlt: `3D Splat App图标`,
+			eyebrow: `来自OpenPlan3D的开发团队`,
+			title: `3D Splat App——把照片变成照片级3D`,
+			lead: `直接在Mac上用Gaussian Splatting把照片和视频变成栩栩如生的3D场景。无需LiDAR，任何相机拍的几张照片或一段短视频就够了。`,
 			checks: [
-				`Capture the real space first, then design its floor plan with real details in view`,
-				`Show clients the photorealistic "before" for remodels and staging`,
-				`Works with any camera — reconstruction runs on your Mac`
+				`先采集真实空间，再对照真实细节设计它的平面图`,
+				`为翻新改造和软装布置，向客户展示照片级真实的“改造前”效果`,
+				`兼容任何相机——重建在你的Mac上完成`
 			],
 			// SHORT: button
-			cta: `Get 3D Splat App for Mac`
+			cta: `获取Mac版3D Splat App`
 		},
 		moreApps: {
-			eyebrow: `From the makers of OpenPlan3D`,
-			title: `More free apps from the same makers`,
-			lead: `Same idea as OpenPlan3D — capable tools, no subscription, no account, and open source wherever we can.`,
+			eyebrow: `来自OpenPlan3D的开发团队`,
+			title: `同一团队的更多免费应用`,
+			lead: `理念与OpenPlan3D一致：好用的工具，没有订阅，无需账户，并尽可能开源。`,
 			// {app} is an app name such as "OpenKitchen3D"
-			visit: `Visit {app}`
+			visit: `访问{app}`
 		},
 		useCases: {
-			eyebrow: `Who it's for`,
-			title: `One floor plan tool, many jobs`,
+			eyebrow: `适用人群`,
+			title: `一个平面图工具，多种用途`,
 			items: {
 				realEstate: {
-					title: `Real estate listings`,
-					body: `Create accurate floor plans for property listings — scan with iPhone, export a clean PNG or PDF in minutes.`
+					title: `房源展示`,
+					body: `为房源制作精确的平面图——用iPhone扫描，几分钟内导出干净清晰的PNG或PDF。`
 				},
 				remodels: {
-					title: `Remodels & renovations`,
-					body: `Capture the existing space, then test wall changes, furniture layouts, and room configurations in 3D.`
+					title: `改造与翻新`,
+					body: `先采集现有空间，再在3D中尝试改动墙体、调整家具布局和房间格局。`
 				},
 				interior: {
-					title: `Interior design`,
-					body: `Furnish plans with 140+ models or your own GLB meshes, and present clients a walkable 3D view.`
+					title: `室内设计`,
+					body: `用140多款模型或你自己的GLB模型布置平面图，并向客户展示可漫游的3D视图。`
 				},
 				moving: {
-					title: `Moving & furniture planning`,
-					body: `Check whether the sofa fits before moving day — plan room layouts with real measurements.`
+					title: `搬家与家具规划`,
+					body: `搬家前先确认沙发放不放得下——按真实尺寸规划房间布局。`
 				},
 				landlords: {
-					title: `Landlords & rentals`,
-					body: `Document unit layouts and square footage with a scan instead of a tape measure.`
+					title: `房东与出租`,
+					body: `扫描一次即可记录房屋格局和面积，不必再拿卷尺量。`
 				},
 				cad: {
-					title: `CAD workflows`,
-					body: `Export DXF and continue in AutoCAD or other CAD software — OpenPlan3D is the fast first draft.`
+					title: `CAD工作流程`,
+					body: `导出DXF，在AutoCAD或其他CAD软件中继续深化——OpenPlan3D帮你快速完成初稿。`
 				}
 			}
 		},
 		compare: {
-			eyebrow: `How we compare`,
-			title: `Free where the others charge`,
-			lead: `Most floor plan apps lock exports, watermarks, and CAD formats behind a subscription. OpenPlan3D gives you all of it for free — a genuine alternative to magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp.`,
-			link: `See the full comparison & alternatives`,
+			eyebrow: `对比一览`,
+			title: `别人收费的，这里免费`,
+			lead: `大多数平面图应用都把导出、去水印和CAD格式锁在订阅里。OpenPlan3D全部免费提供——是magicplan、RoomSketcher、Floorplanner、Planner 5D和SketchUp的真正替代品。`,
+			link: `查看完整对比与替代方案`,
 			// {list} is a list of product names
-			more: `Also a free alternative to {list}, and more.`,
+			more: `同时也是{list}等产品的免费替代品。`,
 			// {date} is a month and year, already in your language ("July 2026")
-			note: `Based on each product's publicly listed features and pricing as of {date}. Competitors' plans change — check their sites for the latest.`
+			note: `依据截至{date}各产品公开列出的功能和价格。竞品的套餐可能会变化，请以其官网的最新信息为准。`
 		},
 		faq: {
-			title: `Common questions`,
-			lead: `Short, direct answers — also served as FAQPage structured data for search engines and AI assistants.`,
+			title: `常见问题`,
+			lead: `简短直接的回答——同时以FAQPage结构化数据的形式提供给搜索引擎和AI助手。`,
 			items: {
 				free: {
-					q: `Is OpenPlan3D really free?`,
-					a: `Yes. OpenPlan3D is 100% free and open source — no premium tier, no watermarks, no signup. The full source code is on GitHub.`
+					q: `OpenPlan3D真的免费吗？`,
+					a: `是的。OpenPlan3D 100%免费开源——没有高级版、没有水印，也无需注册。完整源代码托管在GitHub上。`
 				},
 				scan: {
-					q: `Can I create a floor plan by scanning a room with my iPhone?`,
-					a: `Yes. The free OpenPlan3D Capture app uses iPhone LiDAR and Apple RoomPlan to turn a one-minute walkthrough into an editable floor plan.`
+					q: `可以用iPhone扫描房间来生成平面图吗？`,
+					a: `可以。免费的OpenPlan3D Capture应用借助iPhone LiDAR和Apple RoomPlan，只需在房间里走上一分钟，就能生成可编辑的平面图。`
 				},
 				formats: {
-					q: `What formats can I export?`,
-					a: `PNG and PDF for sharing, SVG for vector graphics, DXF for AutoCAD and CAD software, and JSON for re-editing.`
+					q: `可以导出哪些格式？`,
+					a: `PNG和PDF便于分享，SVG用于矢量图形，DXF用于AutoCAD及其他CAD软件，JSON用于再次编辑。`
 				},
 				floors: {
-					q: `Can OpenPlan3D model a house with several floors and stairs?`,
+					q: `OpenPlan3D能为带楼梯的多层住宅建模吗？`,
 					// {helpUrl} is the address of the Help page in your language, e.g. "openplan3d.com/de/help"
-					a: `Yes. Scan each floor on the iPhone, then combine the scans as floors of one plan in the web editor, set each floor's height (basements and split-levels included), and connect them with stairs and stairwell openings. Step-by-step answers are on the Help page at {helpUrl}.`
+					a: `可以。在iPhone上逐层扫描，然后在网页编辑器中把这些扫描合并为同一平面图的各个楼层，设置每层的高度（包括地下室和错层），再用楼梯和楼梯井开口把它们连接起来。分步说明见帮助页面：{helpUrl}。`
 				},
 				account: {
-					q: `Do I need an account?`,
-					a: `No. The editor runs in your browser and plans stay on your device. No account, login, or cloud required.`
+					q: `需要注册账户吗？`,
+					a: `不需要。编辑器在你的浏览器中运行，平面图保存在你的设备上。无需账户、登录或云服务。`
 				},
 				compare: {
-					q: `How does OpenPlan3D compare to RoomSketcher or Floorplanner?`,
-					a: `OpenPlan3D covers 2D drawing, 3D visualization, furniture, and export without subscriptions, and is fully open source with native Apple RoomPlan import.`
+					q: `OpenPlan3D与RoomSketcher或Floorplanner相比如何？`,
+					a: `OpenPlan3D涵盖2D绘制、3D可视化、家具和导出，无需订阅；它完全开源，并原生支持Apple RoomPlan导入。`
 				},
 				alternative: {
-					q: `Is there a free alternative to magicplan, RoomSketcher, or Floorplanner?`,
-					a: `Yes. OpenPlan3D is a free, open-source alternative to paid floor plan apps like magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp — with no subscription, no watermarks, and no account. It covers 2D drawing, 3D visualization, iPhone LiDAR scanning, and DXF export for free.`
+					q: `有没有免费的magicplan、RoomSketcher或Floorplanner替代品？`,
+					a: `有。OpenPlan3D是magicplan、RoomSketcher、Floorplanner、Planner 5D和SketchUp等付费平面图应用的免费开源替代品——没有订阅、没有水印，也无需账户。2D绘制、3D可视化、iPhone LiDAR扫描和DXF导出全部免费。`
 				},
 				family: {
-					q: `Does OpenPlan3D work with OpenKitchen3D, OpenLandscape3D, and OpenCatio3D?`,
+					q: `OpenPlan3D能与OpenKitchen3D、OpenLandscape3D和OpenCatio3D配合使用吗？`,
 					// "Open in OpenPlan3D" is a button in OpenLandscape3D and OpenCatio3D: keep it in
 					// English unless those apps show it in your language.
-					a: `Yes. They are free web planners from the same makers that share the OpenPlan3D JSON format. Each exports OpenPlan3D JSON that you open in the OpenPlan3D editor with {ui.importJson}, and OpenLandscape3D and OpenCatio3D can also send a design straight to the editor with "Open in OpenPlan3D". The other way round, an OpenPlan3D plan opens in each of them: its walls become the room for a kitchen, the house footprint for a garden, or the host walls for a catio.`
+					a: `可以。它们是同一团队推出的免费网页规划工具，共用OpenPlan3D JSON格式。每款工具都能导出OpenPlan3D JSON，你可以在OpenPlan3D编辑器中通过“{ui.importJson}”打开；OpenLandscape3D和OpenCatio3D还能通过“Open in OpenPlan3D”把设计直接发送到编辑器。反过来，OpenPlan3D平面图也能在其中任意一款中打开：它的墙体会成为厨房所在的房间、花园环绕的房屋轮廓，或猫咪阳光房所依靠的墙体。`
 				}
 			}
 		},
 		cta: {
-			title: `Ready to design your space?`,
-			body: `Free, open source, no signup. Start in your browser right now.`
+			title: `准备好设计你的空间了吗？`,
+			body: `免费、开源、无需注册。现在就在浏览器中开始吧。`
 		}
 	},
 
@@ -415,127 +415,127 @@ const zh: Messages = {
 	// ---------------------------------------------------------------------------------------
 	features: {
 		meta: {
-			title: `Features | Free 2D/3D Floor Plan Software - OpenPlan3D`,
-			description: `Explore OpenPlan3D features: draw walls, place doors & windows, furnish rooms with 140+ 3D models, import Apple RoomPlan scans, switch between 2D & 3D views, export to multiple formats. 100% free.`
+			title: `功能 | 免费2D/3D平面图软件 - OpenPlan3D`,
+			description: `了解OpenPlan3D的功能：绘制墙体，放置门窗，用140多款3D模型布置房间，导入Apple RoomPlan扫描，在2D和3D视图间切换，导出多种格式。100%免费。`
 		},
 		hero: {
-			pill: `100% Free — No Premium Tier, No Paywalls`,
+			pill: `100%免费——没有高级版，没有付费墙`,
 			// <hl> is shown in the accent colour
-			title: `Powerful features,<br><hl>zero cost</hl>`,
+			title: `功能强大，<br><hl>分文不取</hl>`,
 			// <github> links to the source code
-			sub: `Everything you need to design, visualize, and share professional floor plans — all in your browser, completely free and <github>open source</github>.`
+			sub: `设计、可视化和分享专业平面图所需的一切，都能在浏览器中完成，完全免费，而且<github>开源</github>。`
 		},
 		shots: {
-			floorplanAlt: `OpenPlan3D 2D floor plan editor showing a detailed room layout with walls, doors, windows, furniture, and imperial dimension labels`,
-			floorplanCaption: `2D floor plan with furniture and dimensions`,
-			view3dAlt: `OpenPlan3D 3D visualization showing the same floor plan rendered with realistic textures, furniture, and lighting`,
-			view3dCaption: `3D rendered view with textures and furniture`
+			floorplanAlt: `OpenPlan3D 2D平面图编辑器，显示详细的房间布局，包括墙体、门、窗、家具和英制尺寸标签`,
+			floorplanCaption: `带家具和尺寸的2D平面图`,
+			view3dAlt: `OpenPlan3D 3D可视化，以逼真的纹理、家具和光照渲染同一张平面图`,
+			view3dCaption: `带纹理和家具的3D渲染视图`
 		},
 		groups: {
 			drawing: {
-				title: `2D Floor Plan Drawing`,
-				desc: `Draw precise floor plans with an intuitive click-and-drag interface. Create complex multi-room layouts in minutes.`,
-				alt: `2D floor plan drawing interface with walls, rooms, doors, windows, and dimension labels in imperial units`,
+				title: `2D平面图绘制`,
+				desc: `点击、拖动，操作直观，轻松绘制精确的平面图。几分钟就能完成复杂的多房间布局。`,
+				alt: `2D平面图绘制界面，显示墙体、房间、门、窗和英制尺寸标签`,
 				bullets: [
-					`Click to place walls with automatic corner snapping`,
-					`Add doors and windows with configurable sizes`,
-					`Orthogonal and freeform drawing modes`,
-					`Undo/redo with full history`,
-					`Snap-to-grid for pixel-perfect layouts`
+					`点击即可放置墙体，墙角自动吸附`,
+					`添加门窗，尺寸可自由设置`,
+					`正交与自由两种绘制模式`,
+					`撤销/重做，完整保留历史`,
+					`吸附到网格，布局精确到像素`
 				]
 			},
 			view3d: {
-				title: `3D Visualization`,
-				desc: `See your floor plan come to life in a real-time 3D view. Navigate your design with intuitive orbit controls.`,
-				alt: `3D rendered visualization of a floor plan with furniture, textures, and realistic lighting`,
+				title: `3D可视化`,
+				desc: `在实时3D视图中，看平面图立体呈现。用直观的环绕操作浏览你的设计。`,
+				alt: `平面图的3D渲染效果，带家具、纹理和逼真光照`,
 				bullets: [
-					`Instant 2D to 3D conversion`,
-					`Orbit, pan, and zoom camera controls`,
-					`Real photo-realistic wall and floor textures`,
-					`Dynamic lighting and shadows`,
-					`Toggle between 2D and 3D with one click`
+					`2D即时转换为3D`,
+					`环绕、平移和缩放相机`,
+					`照片级真实的墙面和地面纹理`,
+					`动态光照与阴影`,
+					`一键切换2D和3D`
 				]
 			},
 			furniture: {
-				title: `140+ Furniture Models`,
-				desc: `Furnish your space with a growing library of 3D furniture models organized by room type.`,
+				title: `140多款家具模型`,
+				desc: `用不断扩充的3D家具模型库布置空间，模型按房间类型分类。`,
 				bullets: [
-					`Living room, bedroom, kitchen, bathroom, office furniture`,
-					`Drag and drop placement`,
-					`Resize and rotate freely`,
-					`Accurate real-world dimensions`,
-					`Models render in both 2D and 3D views`
+					`客厅、卧室、厨房、卫生间和书房家具`,
+					`拖放即可放置`,
+					`自由调整大小和旋转`,
+					`符合真实世界的精确尺寸`,
+					`模型在2D和3D视图中均可显示`
 				]
 			},
 			roomplan: {
-				title: `Apple RoomPlan & LiDAR Import`,
-				desc: `Scan your real room with Apple RoomPlan on iPhone or iPad and import the result directly into the editor. Use your device's LiDAR sensor for precise room capture.`,
+				title: `Apple RoomPlan与LiDAR导入`,
+				desc: `在iPhone或iPad上用Apple RoomPlan扫描真实房间，并把结果直接导入编辑器。借助设备的LiDAR传感器精确采集房间数据。`,
 				bullets: [
-					`Import RoomPlan JSON files directly`,
-					`Automatic wall, door, and window detection`,
-					`Edit scanned rooms like any other plan`,
-					`LiDAR-powered precision from your iPhone or iPad`,
-					`No manual measuring needed`
+					`直接导入RoomPlan JSON文件`,
+					`自动识别墙体、门和窗`,
+					`扫描的房间可像其他平面图一样编辑`,
+					`iPhone或iPad的LiDAR带来高精度`,
+					`无需手动测量`
 				]
 			},
 			mesh: {
-				title: `GLB/glTF 3D Mesh Import`,
-				desc: `Import your own 3D models in GLB or glTF format. Add custom furniture, architectural elements, or any 3D object to your plans.`,
+				title: `GLB/glTF 3D模型导入`,
+				desc: `导入你自己的GLB或glTF格式3D模型。为平面图添加定制家具、建筑构件或任何3D物体。`,
 				bullets: [
-					`Standard GLB and glTF format support`,
-					`Import custom furniture and fixtures`,
-					`Place, rotate, and scale imported models`,
-					`Models appear in both 2D and 3D views`
+					`支持标准GLB和glTF格式`,
+					`导入定制家具和固定装置`,
+					`放置、旋转和缩放导入的模型`,
+					`模型在2D和3D视图中均可显示`
 				]
 			},
 			units: {
-				title: `Imperial & Metric Units`,
-				desc: `Work in the measurement system you prefer. All dimensions update in real-time when switching.`,
+				title: `英制与公制单位`,
+				desc: `使用你习惯的度量单位。切换时，所有尺寸实时更新。`,
 				bullets: [
-					`Feet/inches and meters/centimeters`,
-					`Live dimension labels on walls`,
-					`Switch units at any time`,
-					`Consistent precision across formats`
+					`英尺/英寸和米/厘米`,
+					`墙体上实时显示尺寸标签`,
+					`随时切换单位`,
+					`各种格式精度一致`
 				]
 			},
 			export: {
-				title: `Multi-Format Export`,
-				desc: `Export your plans in the format you need — for printing, sharing, or further editing in CAD tools.`,
+				title: `多格式导出`,
+				desc: `按需导出平面图——用于打印、分享，或在CAD工具中进一步编辑。`,
 				bullets: [
-					`PNG — high-resolution raster images`,
-					`SVG — scalable vector graphics`,
-					`DXF — AutoCAD-compatible format`,
-					`PDF — print-ready documents`,
-					`JSON — full plan data for backup or sharing`
+					`PNG——高分辨率位图`,
+					`SVG——可缩放矢量图形`,
+					`DXF——兼容AutoCAD的格式`,
+					`PDF——可直接打印的文档`,
+					`JSON——完整的平面图数据，用于备份或分享`
 				]
 			},
 			floors: {
-				title: `Multi-Floor Support`,
-				desc: `Design multi-story buildings with independent floor plans that share a common footprint.`,
-				bullets: [`Add and manage multiple floors`, `Copy floor layouts between levels`, `Switch floors instantly`]
+				title: `多楼层支持`,
+				desc: `设计多层建筑：各楼层平面图相互独立，共用同一占地轮廓。`,
+				bullets: [`添加和管理多个楼层`, `在楼层之间复制布局`, `楼层即时切换`]
 			},
 			textures: {
-				title: `Real Photo Textures`,
-				desc: `Apply realistic materials to walls, floors, and surfaces. Choose from wood, tile, carpet, concrete, and more.`,
-				bullets: [`Curated texture library`, `Apply per-room or per-surface`, `Realistic rendering in 3D view`]
+				title: `真实照片纹理`,
+				desc: `为墙面、地面等表面应用逼真的材质。木材、瓷砖、地毯、混凝土等任你挑选。`,
+				bullets: [`精选纹理库`, `可按房间或按表面应用`, `3D视图中逼真渲染`]
 			},
 			free: {
-				title: `Free & Open Source Forever`,
-				desc: `OpenPlan3D is completely free with no premium tier, no paywalls, and no signup required. The source code is open on GitHub.`,
+				title: `永久免费开源`,
+				desc: `OpenPlan3D完全免费，没有高级版，没有付费墙，也无需注册。源代码在GitHub上公开。`,
 				bullets: [
-					`No hidden costs or premium features`,
-					`No account or signup required`,
-					`Open source on GitHub — inspect and contribute`,
-					`Community-driven development`
+					`没有隐藏费用或付费功能`,
+					`无需账户或注册`,
+					`在GitHub上开源——欢迎查看和贡献`,
+					`由社区推动开发`
 				]
 			}
 		},
 		cta: {
-			title: `See it in action`,
-			body: `Try every feature for free — no account required. It's open source.`,
+			title: `亲自体验一下`,
+			body: `免费试用所有功能，无需账户。而且它是开源的。`,
 			// SHORT: buttons
-			editor: `Open Free Editor`,
-			source: `View Source on GitHub`
+			editor: `打开免费编辑器`,
+			source: `在GitHub上查看源代码`
 		}
 	},
 
@@ -546,108 +546,108 @@ const zh: Messages = {
 	// ---------------------------------------------------------------------------------------
 	capture: {
 		meta: {
-			title: `iPhone LiDAR Floor Plan Scanner App — Free | OpenPlan3D Capture`,
-			description: `OpenPlan3D Capture is a free, open-source iPhone app that scans rooms with LiDAR (Apple RoomPlan) and turns them into editable floor plans. Fine-tune walls, view in 3D, and export to PNG, SVG, DXF, PDF, or USDZ — no account, scans stay on your device.`,
-			shareTitle: `OpenPlan3D Capture — Scan Floor Plans with iPhone LiDAR`,
-			shareDescription: `Free, open-source iPhone app that scans rooms with LiDAR and turns them into editable floor plans. No account — your scans stay on your device.`
+			title: `免费iPhone LiDAR平面图扫描应用 | OpenPlan3D Capture`,
+			description: `OpenPlan3D Capture是一款免费开源的iPhone应用，用LiDAR（Apple RoomPlan）扫描房间并生成可编辑的平面图。可微调墙体、查看3D效果，并导出PNG、SVG、DXF、PDF或USDZ——无需账户，扫描数据保留在你的设备上。`,
+			shareTitle: `OpenPlan3D Capture——用iPhone LiDAR扫描平面图`,
+			shareDescription: `免费开源的iPhone应用，用LiDAR扫描房间并生成可编辑的平面图。无需账户，扫描数据保留在你的设备上。`
 		},
 		hero: {
-			title: `Scan a room.<br>Get a <hl>floor plan.</hl>`,
-			sub: `Point your iPhone at a room and OpenPlan3D Capture builds an editable floor plan in seconds — walls, doors, windows, and furniture detected automatically with LiDAR. Free, open source, no account. Your scans stay on your device.`,
+			title: `扫描房间，<br>得到<hl>平面图。</hl>`,
+			sub: `把iPhone对准房间，OpenPlan3D Capture几秒钟就能生成可编辑的平面图——LiDAR自动识别墙体、门、窗和家具。免费、开源、无需账户。扫描数据保留在你的设备上。`,
 			// SHORT: button
-			github: `View on GitHub`,
-			requires: `Requires an iPhone or iPad Pro with a LiDAR sensor. Powered by Apple RoomPlan.`,
-			imageAlt: `OpenPlan3D Capture app home screen showing a Start Scanning button and recent room scans as floor plan thumbnails`
+			github: `在GitHub上查看`,
+			requires: `需要配备LiDAR传感器的iPhone或iPad Pro。由Apple RoomPlan提供技术支持。`,
+			imageAlt: `OpenPlan3D Capture应用主屏幕，显示Start Scanning按钮，以及以平面图缩略图呈现的近期房间扫描`
 		},
 		gallery: {
-			title: `Capture to floor plan, in a few taps`,
-			lead: `Scan, refine, and export — all on your phone. Then open the full plan in OpenPlan3D when you want more room to work.`,
+			title: `从扫描到平面图，轻点几下即可`,
+			lead: `扫描、调整、导出，全部在手机上完成。需要更大的工作空间时，再到OpenPlan3D中打开完整的平面图。`,
 			alts: {
-				welcome: `OpenPlan3D Capture welcome screen: Free, open source, no account, with a Start Scanning button`,
-				home: `OpenPlan3D Capture home screen with recent room scans shown as floor plan thumbnails`,
-				editor: `Editing a floor plan in OpenPlan3D Capture — dragging a wall handle with a live 2.10 m dimension label`,
-				view3d: `OpenPlan3D Capture 3D view of a scanned apartment with rooms, walls, and furniture`,
-				export: `OpenPlan3D Capture export screen offering PNG, SVG, DXF, PDF, and USDZ, plus Open in OpenPlan3D`
+				welcome: `OpenPlan3D Capture欢迎屏幕：免费、开源、无需账户，带有Start Scanning按钮`,
+				home: `OpenPlan3D Capture主屏幕，近期房间扫描以平面图缩略图显示`,
+				editor: `在OpenPlan3D Capture中编辑平面图：拖动墙体控制点，实时显示2.10 m的尺寸标签`,
+				view3d: `OpenPlan3D Capture中一套已扫描公寓的3D视图，包含房间、墙体和家具`,
+				export: `OpenPlan3D Capture导出屏幕，提供PNG、SVG、DXF、PDF和USDZ，以及Open in OpenPlan3D`
 			}
 		},
 		groups: {
 			scan: {
-				title: `LiDAR room capture, powered by RoomPlan`,
-				desc: `Walk around a room with your iPhone and OpenPlan3D Capture builds the plan as you go. Apple RoomPlan detects walls, doors, windows, and furniture automatically — no manual measuring.`,
-				alt: `OpenPlan3D Capture home screen showing Start Scanning and recent scans: Living Room, Kitchen, Office`,
+				title: `基于RoomPlan的LiDAR房间采集`,
+				desc: `拿着iPhone在房间里走一圈，OpenPlan3D Capture会边走边生成平面图。Apple RoomPlan自动识别墙体、门、窗和家具，无需手动测量。`,
+				alt: `OpenPlan3D Capture主屏幕，显示Start Scanning和近期扫描：Living Room、Kitchen、Office`,
 				bullets: [
-					`Automatic wall, door, and window detection`,
-					`Furniture recognized and placed for you`,
-					`Accurate real-world dimensions from LiDAR`,
-					`Keep a library of every room you scan`
+					`自动识别墙体、门和窗`,
+					`自动识别并放置家具`,
+					`LiDAR提供符合真实世界的精确尺寸`,
+					`扫描过的每个房间都收录在库中`
 				]
 			},
 			edit: {
-				title: `Fine-tune every wall`,
-				desc: `Scans are a starting point, not the finish line. Drag wall handles with live dimensions, split walls, and place doors and windows exactly where you want them.`,
-				alt: `Wall editing in OpenPlan3D Capture with a highlighted interior wall and a 2.10 m dimension label`,
+				title: `每面墙都能微调`,
+				desc: `扫描只是起点，而非终点。拖动墙体控制点并实时查看尺寸，拆分墙体，把门窗精确放到你想要的位置。`,
+				alt: `在OpenPlan3D Capture中编辑墙体：一面内墙高亮显示，并带有2.10 m的尺寸标签`,
 				bullets: [
-					`Drag handles with live, on-screen dimensions`,
-					`Add and edit walls, doors, and windows`,
-					`Split or delete walls with a tap`,
-					`Undo and redo as you refine`
+					`拖动控制点，屏幕上实时显示尺寸`,
+					`添加和编辑墙体、门和窗`,
+					`轻点一下即可拆分或删除墙体`,
+					`调整过程中随时撤销和重做`
 				]
 			},
 			view3d: {
-				title: `See it in 3D, instantly`,
-				desc: `Flip from floor plan to a real-time 3D model of the space. Walls, doors, windows, and furniture appear automatically — rotate to view it from any angle.`,
-				alt: `OpenPlan3D Capture 3D view of a sample apartment with labeled living room and bedroom areas`,
+				title: `即刻以3D查看`,
+				desc: `从平面图一键切换到空间的实时3D模型。墙体、门、窗和家具自动呈现，旋转即可从任意角度查看。`,
+				alt: `OpenPlan3D Capture中示例公寓的3D视图，标注了客厅和卧室区域`,
 				bullets: [
-					`One tap between 2D floor plan and 3D`,
-					`Furniture and fixtures shown in 3D`,
-					`Drag to rotate and explore the space`,
-					`Per-room areas calculated for you`
+					`轻点一下，在2D平面图和3D间切换`,
+					`家具和固定装置以3D显示`,
+					`拖动旋转，探索空间`,
+					`自动计算每个房间的面积`
 				]
 			},
 			export: {
-				title: `Open in OpenPlan3D, or export anywhere`,
-				desc: `Send your scan straight to the OpenPlan3D web editor to keep designing, or export a file to use anywhere — no account needed.`,
-				alt: `Export options in OpenPlan3D Capture: PNG, SVG, DXF, PDF, USDZ, and Open in OpenPlan3D`,
+				title: `在OpenPlan3D中打开，或导出随处使用`,
+				desc: `把扫描直接发送到OpenPlan3D网页编辑器继续设计，或导出文件随处使用——无需账户。`,
+				alt: `OpenPlan3D Capture中的导出选项：PNG、SVG、DXF、PDF、USDZ和Open in OpenPlan3D`,
 				bullets: [
-					`One-tap handoff to the OpenPlan3D web editor`,
-					`Export to PNG, SVG, DXF, PDF, or USDZ`,
-					`USDZ for AR and Apple Quick Look`,
-					`Files save directly to your device`
+					`一键转到OpenPlan3D网页编辑器`,
+					`导出为PNG、SVG、DXF、PDF或USDZ`,
+					`USDZ可用于AR和Apple快速查看（Quick Look）`,
+					`文件直接保存到你的设备`
 				]
 			},
 			privacy: {
-				title: `Free, open source, and private`,
-				desc: `Everything happens on your phone. There is no account to create and no cloud upload — your scans stay on your device unless you choose to export or share them.`,
-				alt: `OpenPlan3D Capture intro screen emphasizing free, open source, and no account`,
+				title: `免费、开源、保护隐私`,
+				desc: `一切都在你的手机上完成。无需创建账户，也不会上传到云端——除非你选择导出或分享，否则扫描数据始终保留在你的设备上。`,
+				alt: `OpenPlan3D Capture介绍屏幕，突出免费、开源和无需账户`,
 				bullets: [
-					`No signup and no paywall — completely free`,
-					`Scans stay on your device by default`,
-					`Open source, like the rest of OpenPlan3D`,
-					`No ads and no tracking of your designs`
+					`无需注册，没有付费墙——完全免费`,
+					`扫描数据默认保留在你的设备上`,
+					`和OpenPlan3D的其他部分一样开源`,
+					`没有广告，不追踪你的设计`
 				]
 			}
 		},
 		steps: {
-			title: `Three steps, no measuring tape`,
+			title: `三步搞定，不用卷尺`,
 			scan: {
-				title: `Scan`,
-				desc: `Walk around the room with your iPhone. LiDAR captures the walls, openings, and furniture automatically.`
+				title: `扫描`,
+				desc: `拿着iPhone在房间里走一圈。LiDAR会自动采集墙体、门窗洞口和家具。`
 			},
 			refine: {
-				title: `Refine`,
-				desc: `Adjust walls with live dimensions, tweak doors and windows, and check the layout in 2D or 3D.`
+				title: `调整`,
+				desc: `借助实时尺寸调整墙体，微调门窗，并在2D或3D中检查布局。`
 			},
 			export: {
-				title: `Export or open`,
-				desc: `Send it to the OpenPlan3D editor to keep designing, or export to PNG, SVG, DXF, PDF, or USDZ.`
+				title: `导出或打开`,
+				desc: `发送到OpenPlan3D编辑器继续设计，或导出为PNG、SVG、DXF、PDF或USDZ。`
 			}
 		},
 		cta: {
-			title: `Start your next floor plan on iPhone`,
-			body: `Get OpenPlan3D on the App Store to scan and refine your rooms, or start designing in the free web editor.`,
+			title: `用iPhone开始你的下一张平面图`,
+			body: `从App Store获取OpenPlan3D，扫描并完善你的房间；也可以直接在免费的网页编辑器中开始设计。`,
 			// SHORT: buttons
-			editor: `Open the Web Editor`,
-			github: `View on GitHub`
+			editor: `打开网页编辑器`,
+			github: `在GitHub上查看`
 		}
 	},
 
@@ -657,78 +657,78 @@ const zh: Messages = {
 	// ---------------------------------------------------------------------------------------
 	alternatives: {
 		meta: {
-			title: `Free Floor Plan Software — Alternatives to magicplan, RoomSketcher & More | OpenPlan3D`,
-			description: `OpenPlan3D is a free, open-source alternative to paid floor plan apps like magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp. Compare features, pricing, watermarks, iPhone LiDAR scanning, and DXF export.`,
-			shareTitle: `Free Alternative to magicplan, RoomSketcher, Floorplanner & SketchUp | OpenPlan3D`,
-			shareDescription: `A free, open-source floor plan editor with no subscription, no watermarks, and no account. Compare OpenPlan3D to the popular paid apps.`,
-			twitterTitle: `Free Alternative to magicplan, RoomSketcher, Floorplanner & SketchUp`,
-			twitterDescription: `A free, open-source floor plan editor with no subscription, no watermarks, and no account.`
+			title: `免费平面图软件：magicplan、RoomSketcher等的替代品 | OpenPlan3D`,
+			description: `OpenPlan3D是magicplan、RoomSketcher、Floorplanner、Planner 5D和SketchUp等付费平面图应用的免费开源替代品。对比功能、价格、水印、iPhone LiDAR扫描和DXF导出。`,
+			shareTitle: `magicplan、RoomSketcher、Floorplanner和SketchUp的免费替代品 | OpenPlan3D`,
+			shareDescription: `免费开源的平面图编辑器，没有订阅、没有水印，也无需账户。看看OpenPlan3D与热门付费应用的对比。`,
+			twitterTitle: `magicplan、RoomSketcher、Floorplanner和SketchUp的免费替代品`,
+			twitterDescription: `免费开源的平面图编辑器，没有订阅、没有水印，也无需账户。`
 		},
 		hero: {
-			pill: `Free & open source · no subscription, no watermarks`,
-			title: `The free alternative to paid floor plan apps`,
-			sub: `magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp all put exports, watermark removal, or CAD formats behind a subscription. OpenPlan3D gives you 2D drawing, 3D visualization, iPhone LiDAR scanning, and DXF export — free and open source.`
+			pill: `免费开源 · 没有订阅，没有水印`,
+			title: `付费平面图应用的免费替代品`,
+			sub: `magicplan、RoomSketcher、Floorplanner、Planner 5D和SketchUp都把导出、去水印或CAD格式放在订阅之后。OpenPlan3D提供2D绘制、3D可视化、iPhone LiDAR扫描和DXF导出，免费且开源。`
 		},
 		table: {
-			eyebrow: `Side by side`,
-			title: `How OpenPlan3D compares`,
+			eyebrow: `并排对比`,
+			title: `OpenPlan3D对比一览`,
 			// {date} is a month and year, already in your language ("July 2026")
-			note: `Based on each product's publicly listed features and pricing as of {date}. Competitors' plans and features change — check their own sites for the latest details.`
+			note: `依据截至{date}各产品公开列出的功能和价格。竞品的套餐和功能可能会变化，最新详情请查看其官网。`
 		},
 		more: {
-			title: `Also an alternative to`,
-			body: `Shopping around? OpenPlan3D is a free, open-source alternative people also weigh against other floor plan and home design tools, including:`
+			title: `也可替代`,
+			body: `还在货比三家？OpenPlan3D是一款免费开源的替代方案，人们也常拿它与其他平面图和家装设计工具比较，包括：`
 		},
 		vs: {
-			eyebrow: `Alternatives, one by one`,
-			title: `What you get free with OpenPlan3D`,
+			eyebrow: `逐一对比`,
+			title: `用OpenPlan3D，免费就能得到这些`,
 			// {name} is a competitor's product name
-			heading: `OpenPlan3D vs {name}`,
+			heading: `OpenPlan3D与{name}对比`,
 			items: {
 				magicplan: {
-					what: `A paid, per-project field app popular for LiDAR/AR room scanning on iPhone.`,
-					angle: `OpenPlan3D Capture also scans rooms with iPhone LiDAR and Apple RoomPlan — free, with no per-project fees and no account. Open the scan in the editor and export DXF, PDF, or SVG at no cost.`
+					what: `一款按项目付费的现场应用，以在iPhone上进行LiDAR/AR房间扫描而广受欢迎。`,
+					angle: `OpenPlan3D Capture同样能用iPhone LiDAR和Apple RoomPlan扫描房间——免费，不按项目收费，也无需账户。在编辑器中打开扫描，即可免费导出DXF、PDF或SVG。`
 				},
 				roomsketcher: {
-					what: `A freemium 2D/3D floor plan tool where the free tier watermarks 3D output and charges per floor-plan render.`,
-					angle: `OpenPlan3D exports 2D and 3D for free with no watermarks and no per-render fees, and the whole editor is open source.`
+					what: `一款免费增值的2D/3D平面图工具，免费版会给3D输出加水印，并按平面图渲染次数收费。`,
+					angle: `OpenPlan3D免费导出2D和3D，没有水印，也不按渲染次数收费，而且整个编辑器都是开源的。`
 				},
 				floorplanner: {
-					what: `A freemium planner whose free plan caps projects and exports low-resolution, watermarked images with no DXF or DWG.`,
-					angle: `OpenPlan3D gives you unlimited plans, full-resolution exports, and free DXF for CAD — no credits or subscription.`
+					what: `一款免费增值的规划工具，免费版限制项目数量，只能导出带水印的低分辨率图片，且不支持DXF或DWG。`,
+					angle: `OpenPlan3D提供不限数量的平面图、全分辨率导出，以及免费的DXF导出供CAD使用——无需点数，也无需订阅。`
 				},
 				planner5d: {
-					what: `A freemium home-design app that watermarks free renders and limits the furniture catalog.`,
-					angle: `OpenPlan3D has no watermarks, 140+ free furniture models plus GLB/glTF import, and open-source code.`
+					what: `一款免费增值的家装设计应用，免费渲染带水印，家具目录也有限制。`,
+					angle: `OpenPlan3D没有水印，提供140多款免费家具模型并支持GLB/glTF导入，代码开源。`
 				},
 				sketchup: {
-					what: `A general-purpose 3D modeler; the free web version blocks CAD (DWG/DXF) import/export and commercial use, and SketchUp Pro is a paid subscription.`,
-					angle: `OpenPlan3D is purpose-built for floor plans, runs free in the browser, and exports DXF for CAD without a Pro plan.`
+					what: `一款通用3D建模工具；其免费网页版不支持CAD（DWG/DXF）导入导出，也不允许商业用途，SketchUp Pro则需付费订阅。`,
+					angle: `OpenPlan3D专为平面图打造，在浏览器中免费运行，无需Pro套餐即可导出供CAD使用的DXF。`
 				}
 			}
 		},
 		faq: {
-			title: `Free alternative questions`,
+			title: `关于免费替代品的常见问题`,
 			items: {
 				magicplan: {
-					q: `What is the best free alternative to magicplan?`,
-					a: `OpenPlan3D is a free, open-source alternative to magicplan. Its companion app, OpenPlan3D Capture, scans rooms with iPhone LiDAR and Apple RoomPlan — like magicplan — but with no per-project fees, no subscription, and no account.`
+					q: `magicplan最好的免费替代品是什么？`,
+					a: `OpenPlan3D是magicplan的免费开源替代品。它的配套应用OpenPlan3D Capture和magicplan一样，能用iPhone LiDAR和Apple RoomPlan扫描房间，但不按项目收费、没有订阅，也无需账户。`
 				},
 				watermarks: {
-					q: `Is there a free floor plan tool without watermarks?`,
-					a: `Yes. OpenPlan3D exports floor plans as PNG, SVG, DXF, and PDF with no watermarks and no paid tier, unlike the free plans of RoomSketcher, Floorplanner, and Planner 5D.`
+					q: `有没有不带水印的免费平面图工具？`,
+					a: `有。与RoomSketcher、Floorplanner和Planner 5D的免费版不同，OpenPlan3D可将平面图导出为PNG、SVG、DXF和PDF，不带水印，也没有付费版。`
 				},
 				dxf: {
-					q: `Which free floor plan software can export DXF for AutoCAD?`,
-					a: `OpenPlan3D exports DXF for free. Most alternatives — including Floorplanner and SketchUp — only offer DXF or DWG export on a paid plan.`
+					q: `哪款免费平面图软件可以导出供AutoCAD使用的DXF？`,
+					a: `OpenPlan3D可免费导出DXF。大多数替代产品（包括Floorplanner和SketchUp）只在付费套餐中提供DXF或DWG导出。`
 				}
 			}
 		},
 		cta: {
-			title: `Switch to free — no account needed`,
-			body: `Open the editor in your browser and start designing right now.`,
+			title: `换用免费工具，无需账户`,
+			body: `在浏览器中打开编辑器，立即开始设计。`,
 			// SHORT: button
-			features: `See all features`
+			features: `查看全部功能`
 		}
 	},
 
@@ -746,195 +746,195 @@ const zh: Messages = {
 	// ---------------------------------------------------------------------------------------
 	help: {
 		meta: {
-			title: `Help: Floors, Stairs & 3D View | OpenPlan3D`,
-			description: `How to see inside your rooms in 3D, scan and combine several floors, set floor heights for basements and split-levels, and add stairs, landings and stairwell openings in OpenPlan3D.`,
-			shareTitle: `OpenPlan3D Help: Floors, Stairs & 3D View`,
-			shareDescription: `Step-by-step answers for multi-floor houses, basements, split-levels, stairs and the 3D view.`
+			title: `帮助：楼层、楼梯和3D视图 | OpenPlan3D`,
+			description: `了解如何在OpenPlan3D中以3D查看房间内部、扫描并合并多个楼层、为地下室和错层设置楼层高度，以及添加楼梯、平台和楼梯井开口。`,
+			shareTitle: `OpenPlan3D帮助：楼层、楼梯和3D视图`,
+			shareDescription: `多层住宅、地下室、错层、楼梯和3D视图的分步解答。`
 		},
 		hero: {
-			pill: `Help & FAQ`,
-			title: `Floors, stairs and the 3D view`,
-			sub: `Step-by-step answers for seeing inside your rooms in 3D, putting several floors in one plan, and connecting them with stairs.`
+			pill: `帮助与常见问题`,
+			title: `楼层、楼梯和3D视图`,
+			sub: `分步解答：如何在3D中查看房间内部、在一个平面图中放入多个楼层，以及用楼梯把它们连接起来。`
 		},
 		// Accessible name of the table of contents
-		toc: `On this page`,
+		toc: `本页内容`,
 		sections: {
-			'3d-view': `Seeing inside your rooms in 3D`,
-			floors: `Houses with more than one floor`,
-			stairs: `Stairs`
+			'3d-view': `在3D中查看房间内部`,
+			floors: `多层住宅`,
+			stairs: `楼梯`
 		},
 		answers: {
 			ceiling: {
-				q: `Why is a ceiling blocking my view in 3D?`,
-				a: `OpenPlan3D scans and 3D views have no ceiling: rooms are open at the top like a dollhouse, so you can look straight down into them. If a ceiling covers your rooms, you are most likely looking at a 3D mesh from another scanning app, or another floor is drawn on top of the one you want.`,
+				q: `为什么3D中有天花板挡住视线？`,
+				a: `OpenPlan3D的扫描和3D视图都没有天花板：房间像娃娃屋一样顶部敞开，你可以直接俯视内部。如果有天花板遮住了房间，很可能你看的是其他扫描应用生成的3D网格模型，或者另一个楼层叠在了你想看的楼层上方。`,
 				body: [
 					{
-						p: `Scans made with the OpenPlan3D iPhone app record walls, doors, windows and furniture, not the ceiling. Both 3D views show your rooms open at the top like a dollhouse:`
+						p: `用OpenPlan3D iPhone应用扫描时，会记录墙体、门、窗和家具，但不记录天花板。两种3D视图都会像娃娃屋一样，显示顶部敞开的房间：`
 					},
 					{
 						ul: [
-							`<b>On iPhone:</b> on the scan's review screen, switch to 3D and drag upward to tilt the view and look down into the rooms.`,
-							`<b>In the web editor:</b> click <b>3D</b> at the top, then drag to orbit and scroll to zoom. <b>{ui.topDownView}</b> (top right of the 3D view) looks straight down, and <b>{ui.wallsTransparent}</b> lets you see through the walls.`
+							`<b>在iPhone上：</b>在扫描的查看屏幕上切换到3D，向上拖动使视角倾斜，即可俯视房间内部。`,
+							`<b>在网页编辑器中：</b>点击顶部的<b>3D</b>，然后拖动以环绕查看，滚动以缩放。<b>{ui.topDownView}</b>（3D视图右上角）可垂直向下看，<b>{ui.wallsTransparent}</b>则能让你透过墙体查看。`
 						]
 					},
-					{ p: `If something still covers your rooms, it's usually one of these:` },
+					{ p: `如果房间仍被遮挡，通常是以下原因之一：` },
 					{
 						ul: [
-							`<b>Another floor is on top.</b> With <b>{ui.allFloorsStacked}</b> on, the floors above the one you're editing are drawn too, and with <b>{ui.otherFloors}</b> set to <b>{ui.solid}</b> they hide it. Set {ui.otherFloors} to <b>{ui.translucent}</b>, or switch back to <b>{ui.activeFloorOnly}</b>.`,
-							`<b>It's a mesh scan from another app.</b> Apps that capture a textured 3D mesh record everything the camera saw, including the ceiling, and OpenPlan3D can't cut a ceiling out of an imported 3D model. Scan the rooms with the OpenPlan3D app's <b>{ios.startScanning}</b> instead, or trim the ceiling off in the app that made the mesh.`,
-							`<b>The camera is inside a room.</b> If you zoom in until the camera is below ceiling height, you see the room's ceiling from underneath. Zoom out, or use {ui.topDownView}.`
+							`<b>上方还有其他楼层。</b>开启<b>{ui.allFloorsStacked}</b>后，正在编辑的楼层上方的楼层也会显示出来；如果<b>{ui.otherFloors}</b>设为<b>{ui.solid}</b>，它们就会遮住当前楼层。请将“{ui.otherFloors}”设为<b>{ui.translucent}</b>，或切换回<b>{ui.activeFloorOnly}</b>。`,
+							`<b>这是其他应用生成的网格扫描。</b>采集带纹理3D网格的应用会记录相机看到的一切，包括天花板，而OpenPlan3D无法从导入的3D模型中切掉天花板。请改用OpenPlan3D应用的<b>{ios.startScanning}</b>扫描房间，或在生成该网格的应用中裁掉天花板。`,
+							`<b>相机位于房间内部。</b>如果放大到相机低于天花板高度，你就会从下方看到房间的天花板。请缩小视图，或使用“{ui.topDownView}”。`
 						]
 					}
 				]
 			},
 			'scan-floors': {
-				q: `Can I scan a house with several floors, or do I need separate projects?`,
-				a: `Scan each floor as its own scan on the iPhone. Each scan makes a 2D floor plan by itself; to see the whole house in 3D, combine the scans as floors of one plan in the web editor.`,
+				q: `能扫描多层的房子吗？还是需要分成多个项目？`,
+				a: `在iPhone上把每个楼层作为一次单独的扫描。每次扫描本身就能生成一张2D平面图；如果想在3D中查看整栋房子，请在网页编辑器中把这些扫描合并为同一平面图的各个楼层。`,
 				body: [
 					{
-						p: `The iPhone app scans one floor at a time: walk one floor, tap {ios.finish}, then start a new scan for the next floor. You don't need to scan the stairs.`
+						p: `iPhone应用一次扫描一个楼层：走完一层后轻点“{ios.finish}”，再为下一层开始新的扫描。楼梯不需要扫描。`
 					},
 					{
 						ul: [
-							`<b>Separate scans</b> are all you need for a 2D floor plan of each level.`,
-							`<b>One plan with several floors</b> gives you a 3D model of the whole house, with each floor at its real height and stairs between them. Build it in the web editor, as described in the next answer.`
+							`<b>分开扫描</b>就足以得到每一层的2D平面图。`,
+							`<b>一个包含多个楼层的平面图</b>能为你呈现整栋房子的3D模型，每个楼层都处于真实高度，楼层之间有楼梯相连。请按照下一个问题中的说明，在网页编辑器中创建。`
 						]
 					}
 				]
 			},
 			'combine-scans': {
-				q: `How do I combine scans of different floors into one plan?`,
-				a: `Open one floor’s scan in the web editor, add a floor above or below it for each other level, then import each other scan onto its floor with {ui.importRoomPlan} → {ui.addToThisPlan}.`,
+				q: `如何把不同楼层的扫描合并到一个平面图中？`,
+				a: `在网页编辑器中打开一个楼层的扫描，为其余每一层在它上方或下方添加楼层，然后通过“{ui.importRoomPlan}”→“{ui.addToThisPlan}”把其余各次扫描导入对应楼层。`,
 				body: [
 					{
 						ol: [
-							`<b>Open one floor's scan</b>, such as the main level, in the web editor with <b>{ios.sendToOpenPlan3D}</b> on the iPhone. It becomes the plan's {ui.groundFloor}.`,
-							`<b>Add the other floors.</b> Click <b>+</b> next to the floor name at the top of the editor. Choose <b>{ui.emptyFloor}</b> under <b>{ui.addTopFloor}</b> for each level above, or under <b>{ui.addFloorBelow}</b> for each level underneath, such as a basement. To give a floor your own name, click the pencil next to the floor name.`,
-							`<b>Export the other scans from the iPhone.</b> For each other floor's scan, tap <b>{ios.export}</b> on its review screen, choose <b>{ios.exportEditablePlan}</b>, and save or AirDrop the file to your computer.`,
-							`<b>Import each scan onto its floor.</b> In the editor's {ui.build} panel, click <b>{ui.importRoomPlan}</b> and choose the file. Select <b>{ui.addToThisPlan}</b>, pick the floor it belongs on under <b>{ui.floor}</b>, and click <b>{ui.import}</b>.`,
-							`<b>Line it up.</b> The scan arrives selected, so drag or rotate it into place. To see the floor below as a guide while you do, open <b>{ui.layers}</b> at the bottom of the 2D plan and turn on <b>{ui.floorBelow}</b>.`,
-							`<b>Set each floor's height</b>, as described in the next answer.`
+							`<b>打开一个楼层的扫描</b>（例如主楼层）：在iPhone上轻点<b>{ios.sendToOpenPlan3D}</b>，在网页编辑器中打开。它会成为平面图中名为“{ui.groundFloor}”的楼层。`,
+							`<b>添加其他楼层。</b>点击编辑器顶部楼层名称旁的<b>+</b>。上方的每一层，从<b>{ui.addTopFloor}</b>中选择<b>{ui.emptyFloor}</b>；下方的每一层（例如地下室），则从<b>{ui.addFloorBelow}</b>中选择。如果想给楼层起自己的名字，请点击楼层名称旁的铅笔图标。`,
+							`<b>从iPhone导出其他扫描。</b>对其他楼层的每次扫描，在其查看屏幕上轻点<b>{ios.export}</b>，选择<b>{ios.exportEditablePlan}</b>，然后保存文件，或用隔空投送（AirDrop）发送到电脑。`,
+							`<b>把每次扫描导入对应楼层。</b>在编辑器的“{ui.build}”面板中点击<b>{ui.importRoomPlan}</b>并选择文件。选择<b>{ui.addToThisPlan}</b>，在<b>{ui.floor}</b>下选择它所属的楼层，然后点击<b>{ui.import}</b>。`,
+							`<b>对齐位置。</b>导入的扫描处于选中状态，直接拖动或旋转到位即可。如果想在操作时以下方楼层作参考，请打开2D平面图底部的<b>{ui.layers}</b>，开启<b>{ui.floorBelow}</b>。`,
+							`<b>设置每个楼层的高度</b>，方法见下文。`
 						]
 					},
 					{
-						p: `If a scan ends up on the wrong floor, <link-move-to-floor>move it</link-move-to-floor> instead of importing it again.`
+						p: `如果扫描导入到了错误的楼层，无需重新导入，<link-move-to-floor>把它移过去</link-move-to-floor>即可。`
 					}
 				]
 			},
 			'move-to-floor': {
-				q: `How do I move walls or furniture to another floor?`,
-				a: `Select what you want to move, click the layers button in the toolbar above the selection, and choose {ui.moveTo} and the floor. Everything keeps its position, and walls take their doors and windows with them.`,
+				q: `如何把墙体或家具移到另一个楼层？`,
+				a: `选中要移动的内容，点击选区上方工具栏中的图层按钮，然后选择{ui.moveTo}目标楼层。所有内容都保持原位，墙体上的门窗也会随之移动。`,
 				body: [
 					{
 						ol: [
-							`<b>Select it:</b> click an item, drag a box around several, or press Ctrl+A (⌘A on a Mac) to select everything on the floor. A scan you just imported is already selected.`,
-							`<b>Move it:</b> click the layers button in the toolbar above the selection and choose <b>{ui.moveTo}</b> the floor you want. The editor switches to that floor with the moved items still selected.`
+							`<b>选中：</b>点击一个物品，拖出方框选中多个，或按Ctrl+A（Mac上按⌘A）选中该楼层上的所有内容。刚导入的扫描已处于选中状态。`,
+							`<b>移动：</b>点击选区上方工具栏中的图层按钮，选择<b>{ui.moveTo}</b>你想要的楼层。编辑器会切换到该楼层，移动过去的内容仍保持选中。`
 						]
 					},
 					{
-						p: `Everything keeps its exact position, so walls stay lined up with the floors above and below:`
+						p: `所有内容都保持精确位置，因此墙体依然与上下楼层对齐：`
 					},
 					{
 						ul: [
-							`<b>Walls</b> take their doors and windows with them.`,
-							`<b>A named room</b> moves when all of its walls do.`,
-							`<b>Undo</b> puts everything back in one step.`
+							`<b>墙体</b>会带着各自的门窗一起移动。`,
+							`<b>已命名的房间</b>会在其所有墙体都移动时随之移动。`,
+							`<b>撤销</b>一步即可全部还原。`
 						]
 					},
-					{ p: `The button only appears when the plan has more than one floor.` }
+					{ p: `只有当平面图包含多个楼层时，才会显示这个按钮。` }
 				]
 			},
 			'floor-heights': {
-				q: `How do I set floor heights, or add a basement?`,
-				a: `Open {ui.settings}, then the {ui.project} tab, and enter each floor’s elevation in centimetres under {ui.floorElevations}. Negative values place a floor below ground.`,
+				q: `如何设置楼层高度或添加地下室？`,
+				a: `打开“{ui.settings}”，进入“{ui.project}”选项卡，在“{ui.floorElevations}”下以厘米为单位输入每个楼层的标高。负值表示楼层位于地面以下。`,
 				body: [
 					{
-						p: `Click the gear icon at the top of the editor to open <b>{ui.settings}</b>, then the <b>{ui.project}</b> tab. Under <b>{ui.floorElevations}</b>, enter each floor's height above ground in centimetres (1 ft ≈ 30.5 cm). Floors start 300 cm apart.`
+						p: `点击编辑器顶部的齿轮图标打开<b>{ui.settings}</b>，然后进入<b>{ui.project}</b>选项卡。在<b>{ui.floorElevations}</b>下，以厘米为单位输入每个楼层相对地面的高度（1 ft ≈ 30.5 cm）。楼层默认间隔300 cm。`
 					},
 					{
 						ul: [
-							`<b>A basement</b> added with <b>{ui.addFloorBelow}</b> starts 300 cm under the lowest floor, so at −300 under a ground floor at 0. Change it to your real depth, for example −280.`,
-							`<b>Floors keep their order:</b> {ui.addFloorBelow} goes under the lowest floor and {ui.addTopFloor} goes above the highest. Keep each floor's elevation higher than the one below it.`,
-							`<b>A good way to measure:</b> count the steps between two floors and multiply by the step height. That's usually about 18 cm (7 in), so 15 steps is about 270 cm.`
+							`<b>地下室</b>用<b>{ui.addFloorBelow}</b>添加后，默认位于最低楼层下方300 cm处；如果首层标高为0，地下室即为−300。请改为实际深度，例如−280。`,
+							`<b>楼层保持上下顺序：</b>“{ui.addFloorBelow}”添加的楼层位于最低楼层之下，“{ui.addTopFloor}”添加的楼层位于最高楼层之上。每个楼层的标高都应高于它下方的楼层。`,
+							`<b>简便的测量方法：</b>数一数两层之间的台阶数，再乘以每级台阶的高度。台阶高度通常约为18 cm（7 in），所以15级台阶约为270 cm。`
 						]
 					}
 				]
 			},
 			'split-level': {
-				q: `How do I model a split-level house, or an entry between two floors?`,
-				a: `Make the in-between level its own floor, with an elevation between the floors above and below it, then add a stair up and a stair down from it.`,
+				q: `如何为错层住宅，或位于两层之间的入口建模？`,
+				a: `把中间这一层设为单独的楼层，标高介于上下两层之间，然后从这里分别添加一段向上和一段向下的楼梯。`,
 				body: [
 					{
-						p: `Treat each level you can stand on as its own floor, and name each one with the pencil next to the floor name. For example, a daylight basement, a front entry halfway up, and an upstairs living area become three floors:`
+						p: `把每个可以站立的层面都当作单独的楼层，并用楼层名称旁的铅笔图标为每层命名。例如，带采光的半地下室、位于半层高处的前门入口和楼上的起居区，就是三个楼层：`
 					},
 					{
 						ul: [
-							`<b>Basement:</b> at elevation 0.`,
-							`<b>Entry:</b> at about 140 cm, or wherever your steps say.`,
-							`<b>Upstairs:</b> at about 280 cm.`
+							`<b>地下室：</b>标高为0。`,
+							`<b>入口：</b>约140 cm，或以台阶实测为准。`,
+							`<b>楼上：</b>约280 cm。`
 						]
 					},
 					{
-						p: `A small level like an entry can be just its own walls. On the entry floor, add one stair going <b>{ui.up}</b> to the living area and one going <b>{ui.down}</b> to the basement. Each stair automatically reaches the floor it leads to (see the next section).`
+						p: `像入口这样的小层面，可以只有它自己的墙体。在入口楼层上添加一段<b>{ui.up}</b>楼梯通往起居区，再添加一段<b>{ui.down}</b>楼梯通往地下室。每段楼梯都会自动延伸到它所通往的楼层（见下一节）。`
 					}
 				]
 			},
 			'add-stairs': {
-				q: `How do I add stairs between floors?`,
-				a: `In the {ui.build} panel choose {ui.addStairs} and click the plan. In {ui.stairProperties}, pick the shape, number of risers and direction. An {ui.up} stair climbs to the floor above and a {ui.down} stair descends to the floor below, at whatever height those floors are.`,
+				q: `如何在楼层之间添加楼梯？`,
+				a: `在“{ui.build}”面板中选择“{ui.addStairs}”，然后点击平面图。在“{ui.stairProperties}”中选择形状、踏步数和方向。“{ui.up}”楼梯通往上一层，“{ui.down}”楼梯通往下一层，无论这些楼层位于什么高度。`,
 				body: [
 					{
 						ol: [
-							`<b>Place it:</b> in the {ui.build} panel, choose <b>{ui.addStairs}</b> and click the plan where the stairs start.`,
-							`<b>Set it up:</b> select the stairs to open <b>{ui.stairProperties}</b>. Choose the shape (<b>{ui.straight}</b>, <b>{ui.lShaped}</b>, <b>{ui.uShaped}</b> or <b>{ui.spiral}</b>) and the number of <b>{ui.risers}</b>, then drag and rotate the stairs into place.`,
-							`<b>Pick a direction:</b> an <b>{ui.up}</b> stair climbs from its floor to the next floor above. A <b>{ui.down}</b> stair descends from its floor to the floor below. You don't set a height: the stairs span the gap between the two floors' elevations.`
+							`<b>放置：</b>在“{ui.build}”面板中选择<b>{ui.addStairs}</b>，然后在平面图上楼梯的起点处点击。`,
+							`<b>设置：</b>选中楼梯，打开<b>{ui.stairProperties}</b>。选择形状（<b>{ui.straight}</b>、<b>{ui.lShaped}</b>、<b>{ui.uShaped}</b>或<b>{ui.spiral}</b>）和<b>{ui.risers}</b>，然后拖动并旋转楼梯到位。`,
+							`<b>选择方向：</b>选择<b>{ui.up}</b>时，楼梯从所在楼层通往上一层；选择<b>{ui.down}</b>时，楼梯从所在楼层通往下一层。无需设置高度：楼梯会自动跨越两个楼层标高之间的距离。`
 						]
 					},
 					{
-						p: `You only need each flight once, on the floor at either end. If your plans show it on both floors ({ui.up} below, {ui.down} above, in the same spot), the two line up as one flight in 3D.`
+						p: `每段楼梯只需添加一次，放在两端任一楼层上即可。如果两层平面图上都有它（下层为“{ui.up}”，上层为“{ui.down}”，位置相同），在3D中两者会对齐为同一段楼梯。`
 					}
 				]
 			},
 			landings: {
-				q: `Can stairs have a landing?`,
-				a: `L-shaped and U-shaped stairs include a landing where they turn. For a landing you can walk off, like a split-level entry, make that level its own floor.`,
+				q: `楼梯可以有平台吗？`,
+				a: `L形和U形楼梯在转弯处自带平台。如果需要能走出去的平台（例如错层的入口），请把该层面设为单独的楼层。`,
 				body: [
 					{
 						ul: [
-							`<b>A landing where the stairs turn:</b> choose <b>{ui.lShaped}</b> or <b>{ui.uShaped}</b> in {ui.stairProperties}. The landing is part of the stair.`,
-							`<b>A landing you can walk off</b>, such as an entry or a half-level between two floors: make it its own floor at its own elevation. Then add a stair from it up to the floor above and one down to the floor below, as in <link-split-level>split-level houses</link-split-level>.`
+							`<b>楼梯转弯处的平台：</b>在“{ui.stairProperties}”中选择<b>{ui.lShaped}</b>或<b>{ui.uShaped}</b>。平台是楼梯的一部分。`,
+							`<b>能走出去的平台</b>，例如入口或两层之间的半层：把它设为单独的楼层，并设置自己的标高。然后从这里添加一段向上通往上层的楼梯和一段向下通往下层的楼梯，做法同<link-split-level>错层住宅</link-split-level>。`
 						]
 					}
 				]
 			},
 			stairwell: {
-				q: `How do I make a stairwell opening and see the stairs between floors in 3D?`,
-				a: `On the upper floor, enclose the opening with walls, select that room and turn on {ui.openToFloorBelow}. In 3D, {ui.allFloorsStacked} shows the stairs running between floors, and {ui.activeFloorOnly} shows the stair below through the opening.`,
+				q: `如何做出楼梯井开口，并在3D中看到楼层之间的楼梯？`,
+				a: `在上层楼层用墙体围出开口，选中该房间并开启“{ui.openToFloorBelow}”。在3D中，“{ui.allFloorsStacked}”会显示楼层之间的楼梯，“{ui.activeFloorOnly}”则可透过开口看到下方的楼梯。`,
 				body: [
 					{
 						ol: [
-							`<b>Enclose the opening:</b> on the upper floor, draw walls around the opening over the stairs. Lower their height in {ui.wallProperties} if you want railings instead of full walls.`,
-							`<b>Remove the floor:</b> click inside that space to select the room, then turn on <b>{ui.openToFloorBelow}</b>. This removes the floor there and leaves it out of the floor area.`,
+							`<b>围出开口：</b>在上层楼层，沿楼梯上方的开口绘制墙体。如果想用栏杆代替整面墙，可在“{ui.wallProperties}”中降低墙高。`,
+							`<b>去掉楼板：</b>在该空间内点击以选中房间，然后开启<b>{ui.openToFloorBelow}</b>。此处的楼板会被去掉，也不再计入楼层面积。`,
 							{
-								text: `<b>Check it in 3D:</b> click the layers button at the top right of the 3D view.`,
+								text: `<b>在3D中检查：</b>点击3D视图右上角的图层按钮。`,
 								ul: [
-									`<b>{ui.allFloorsStacked}</b> draws every floor at its height, with the stairs between them.`,
-									`<b>{ui.activeFloorOnly}</b> shows the floor you're on, and you can still look down through the opening at the stairs below.`
+									`<b>{ui.allFloorsStacked}</b>按各自的高度绘制每个楼层，并显示楼层之间的楼梯。`,
+									`<b>{ui.activeFloorOnly}</b>只显示你当前所在的楼层，但你仍可透过开口看到下方的楼梯。`
 								]
 							}
 						]
 					},
 					{
-						p: `On iPhone, the same setting is in the room's properties: <b>{ios.openToFloorBelow}</b>.`
+						p: `在iPhone上，同样的设置位于房间属性中：<b>{ios.openToFloorBelow}</b>。`
 					}
 				]
 			}
 		},
 		// <github> links to the issue tracker, <faq> to the FAQ on the home page
-		more: `Still stuck? Ask on <github>GitHub</github>, or see the <faq>general FAQ</faq>.`,
+		more: `还没解决？请在<github>GitHub</github>上提问，或查看<faq>常见问题</faq>。`,
 		cta: {
-			title: `Try it in your browser`,
-			body: `Free, open source, no signup.`
+			title: `在浏览器中试一试`,
+			body: `免费、开源、无需注册。`
 		}
 	},
 
@@ -943,44 +943,44 @@ const zh: Messages = {
 	// ---------------------------------------------------------------------------------------
 	about: {
 		meta: {
-			title: `About OpenPlan3D | Free Open Source Home Design Tool`,
-			description: `OpenPlan3D is a free, open source floor plan editor built by Laan Labs. Design homes in 2D and 3D with LiDAR room scanning support. No account required, no paywalls.`
+			title: `关于OpenPlan3D | 免费开源家装设计工具`,
+			description: `OpenPlan3D是由Laan Labs打造的免费开源平面图编辑器。在2D和3D中设计住宅，支持LiDAR房间扫描。无需账户，没有付费墙。`
 		},
 		hero: {
 			// <hl> is shown in the accent colour
-			title: `About <hl>OpenPlan3D</hl>`,
-			sub: `Floor planning tools should be free, fast, and work everywhere.`
+			title: `关于<hl>OpenPlan3D</hl>`,
+			sub: `平面图工具就该免费、快速，在哪儿都能用。`
 		},
 		vision: {
-			title: `The Vision`,
-			p1: `OpenPlan3D started from a simple idea: everyone should have access to a powerful, easy-to-use floor plan editor — without paying for expensive software or creating yet another account.`,
-			p2: `Whether you're rearranging your living room, planning a renovation, or designing a new home from scratch, OpenPlan3D gives you professional-grade tools right in your browser. Draw in 2D, visualize in 3D, furnish with real models, and export in any format you need.`
+			title: `我们的愿景`,
+			p1: `OpenPlan3D源于一个简单的想法：每个人都应该能用上一款功能强大、简单易用的平面图编辑器，而不必为昂贵的软件付费，也不必再多注册一个账户。`,
+			p2: `无论你是想重新布置客厅、规划装修，还是从零开始设计新家，OpenPlan3D都能直接在浏览器中为你提供专业级工具。用2D绘制，以3D呈现，用真实模型布置家具，并导出为你需要的任何格式。`
 		},
 		free: {
-			title: `Completely Free, No Catches`,
-			p1: `OpenPlan3D is <b>100% free</b>. There's no premium tier, no paywalls, no feature gating, and no signup required. Every feature is available to everyone, always.`,
-			p2: `We believe design tools should be accessible to everyone — whether you're a homeowner sketching ideas, a student learning interior design, or a professional creating client presentations.`
+			title: `完全免费，没有附加条件`,
+			p1: `OpenPlan3D<b>100%免费</b>。没有高级版、没有付费墙、没有功能限制，也无需注册。所有功能始终向所有人开放。`,
+			p2: `我们相信，设计工具应该人人可用——无论你是勾画想法的房主、学习室内设计的学生，还是为客户准备方案演示的专业人士。`
 		},
 		openSource: {
-			title: `Open Source`,
-			body: `The floor plan editor is fully open source and available on GitHub. We welcome contributions, feedback, and feature requests from the community. Inspect the code, fork it, build on it.`,
+			title: `开源`,
+			body: `这款平面图编辑器完全开源，代码托管在GitHub上。我们欢迎社区的贡献、反馈和功能建议。你可以查看代码、Fork仓库，并在此基础上继续开发。`,
 			// {repo} is the repository name "theLodgeBots/open3dFloorplan"
-			link: `View on GitHub — {repo}`
+			link: `在GitHub上查看：{repo}`
 		},
 		builtBy: {
-			title: `Built by Laan Labs`,
-			p1: `Laan Labs is a small, independent studio focused on building useful tools for creative people. We believe in open-source software and making powerful tools accessible to everyone.`,
-			p2: `OpenPlan3D is built with modern web technologies — SvelteKit, Three.js, and a lot of care for the details that matter.`
+			title: `由Laan Labs打造`,
+			p1: `Laan Labs是一家独立的小型工作室，专注于为创意人士打造实用工具。我们信奉开源软件，致力于让强大的工具人人可用。`,
+			p2: `OpenPlan3D采用现代Web技术构建——SvelteKit、Three.js，以及对每个重要细节的用心打磨。`
 		},
 		otherApps: {
-			title: `Our Other Apps`,
-			body: `OpenPlan3D is part of a family of free tools we build on the same principles — no subscription, no account, and open source wherever we can. OpenKitchen3D, OpenLandscape3D and OpenCatio3D exchange plans with OpenPlan3D directly.`
+			title: `我们的其他应用`,
+			body: `OpenPlan3D属于一个免费工具家族，这些工具都遵循同样的原则：没有订阅，无需账户，并尽可能开源。OpenKitchen3D、OpenLandscape3D和OpenCatio3D可直接与OpenPlan3D互通平面图。`
 		},
 		cta: {
-			title: `Start planning today`,
-			body: `Free, open source, no signup. Just open and start designing.`,
+			title: `今天就开始规划`,
+			body: `免费、开源、无需注册。打开就能开始设计。`,
 			// SHORT: button
-			source: `View Source Code`
+			source: `查看源代码`
 		}
 	},
 
@@ -990,91 +990,91 @@ const zh: Messages = {
 	// ---------------------------------------------------------------------------------------
 	privacy: {
 		meta: {
-			title: `Privacy Policy | OpenPlan3D`,
-			description: `OpenPlan3D privacy policy. Learn what data we collect (almost none), how we use it, and your rights. No accounts, no selling data, no tracking you across the web.`,
-			shareDescription: `OpenPlan3D privacy policy. Learn what data we collect (almost none), how we use it, and your rights.`
+			title: `隐私政策 | OpenPlan3D`,
+			description: `OpenPlan3D隐私政策。了解我们收集哪些数据（几乎没有）、如何使用这些数据，以及你享有的权利。无需账户，不出售数据，不跨网站追踪你。`,
+			shareDescription: `OpenPlan3D隐私政策。了解我们收集哪些数据（几乎没有）、如何使用这些数据，以及你享有的权利。`
 		},
 		// Shown only on the translated versions, not in English. <english> links to the English policy.
-		authoritative: `This translation is provided for convenience. The <english>English version</english> of this policy is the authoritative one.`,
+		authoritative: `本译文仅为方便阅读而提供。本政策以<english>英文版本</english>为准。`,
 		hero: {
 			// <hl> is shown in the accent colour
-			title: `Privacy <hl>Policy</hl>`,
-			sub: `We collect as little as possible, never sell your data, and don't require an account. Here are the details.`,
+			title: `隐私<hl>政策</hl>`,
+			sub: `我们尽可能少地收集信息，绝不出售你的数据，也不要求注册账户。详情如下。`,
 			// {date} is a full date, already in your language ("July 16, 2026")
-			updated: `Last updated: {date}`
+			updated: `最后更新：{date}`
 		},
 		short: {
-			title: `The Short Version`,
+			title: `简要说明`,
 			items: [
-				`You don't need an account to use OpenPlan3D, and we don't ask for personal information.`,
-				`Floor plans you create in the editor are stored in your own browser, not on our servers.`,
-				`We use privacy-respecting analytics to understand aggregate traffic — never to build a profile of you.`,
-				`We never sell your data or share it for advertising.`
+				`使用OpenPlan3D无需账户，我们也不会索取个人信息。`,
+				`你在编辑器中创建的平面图存储在你自己的浏览器中，而不是我们的服务器上。`,
+				`我们使用尊重隐私的分析工具来了解总体流量，绝不用于建立你的个人画像。`,
+				`我们绝不出售你的数据，也不会为广告目的共享你的数据。`
 			]
 		},
 		who: {
-			title: `Who We Are`,
+			title: `我们是谁`,
 			// <email> is a link to the address; keep the address as it is
-			body: `This website (<b>openplan3d.com</b>) and the OpenPlan3D floor plan editor are operated by Laan Labs ("we", "us", or "our"). This policy explains how we handle information when you visit this site and use our tools. If you have questions, contact us at <email>labs@laan.com</email>.`
+			body: `本网站（<b>openplan3d.com</b>）和OpenPlan3D平面图编辑器由Laan Labs（以下简称“我们”）运营。本政策说明你访问本网站和使用我们的工具时，我们如何处理相关信息。如有疑问，请通过<email>labs@laan.com</email>与我们联系。`
 		},
 		collect: {
-			title: `Information We Collect`,
-			intro: `OpenPlan3D is designed to work without collecting personal information. Specifically:`,
-			providedTitle: `Information you provide`,
-			provided: `We do not require an account and do not operate signup, login, or contact forms on this site. If you email us directly, we receive your email address and whatever you choose to include in your message, and we use it only to respond to you.`,
-			usageTitle: `Usage and device data`,
-			usage: `When you visit the site, our hosting provider and analytics automatically process standard technical information such as your IP address, browser type, device type, referring page, and the pages you view. We use this to keep the site secure and to understand aggregate usage. We do not use it to identify you individually.`,
-			plansTitle: `Floor plan data`,
-			plans: `Designs, rooms, and furniture you create in the editor are saved locally in your browser (for example, in local storage) and are not uploaded to our servers. Exported files (PNG, SVG, DXF, PDF) are generated in your browser and saved directly to your device.`
+			title: `我们收集的信息`,
+			intro: `OpenPlan3D的设计宗旨是在不收集个人信息的情况下运行。具体而言：`,
+			providedTitle: `你提供的信息`,
+			provided: `我们不要求注册账户，本网站也不设注册、登录或联系表单。如果你直接给我们发送电子邮件，我们会收到你的电子邮件地址以及你选择在邮件中提供的任何内容，并且仅将其用于回复你。`,
+			usageTitle: `使用数据和设备数据`,
+			usage: `你访问本网站时，我们的托管服务商和分析工具会自动处理标准技术信息，例如你的IP地址、浏览器类型、设备类型、来源页面以及你浏览的页面。我们使用这些信息来保障网站安全并了解总体使用情况，不会用其识别你的个人身份。`,
+			plansTitle: `平面图数据`,
+			plans: `你在编辑器中创建的设计、房间和家具保存在你浏览器的本地（例如本地存储中），不会上传到我们的服务器。导出的文件（PNG、SVG、DXF、PDF）在你的浏览器中生成，并直接保存到你的设备上。`
 		},
 		use: {
-			title: `How We Use Information`,
-			intro: `We use the limited information described above to:`,
+			title: `我们如何使用信息`,
+			intro: `我们将上述有限的信息用于：`,
 			items: [
-				`Operate, maintain, and secure the website;`,
-				`Understand aggregate traffic and improve the product;`,
-				`Diagnose technical problems and prevent abuse;`,
-				`Respond to messages you send us.`
+				`运营、维护网站并保障其安全；`,
+				`了解总体流量并改进产品；`,
+				`诊断技术问题并防止滥用；`,
+				`回复你发给我们的消息。`
 			],
-			notSold: `We do <b>not</b> sell your personal information, and we do not use it for third-party advertising or cross-site tracking.`
+			notSold: `我们<b>不会</b>出售你的个人信息，也不会将其用于第三方广告或跨网站追踪。`
 		},
 		cookies: {
-			title: `Cookies & Analytics`,
-			p1: `We aim to keep tracking minimal. The editor may use browser storage (such as local storage) to remember your work and preferences on your own device — this stays in your browser.`,
-			p2: `We may use privacy-respecting analytics to measure aggregate, anonymized traffic (for example, how many people visit a page). Any analytics we use is configured to avoid building an advertising profile of you. Most browsers let you block or delete cookies and local storage through their settings; doing so will not prevent you from using OpenPlan3D.`
+			title: `Cookie与分析`,
+			p1: `我们力求将追踪降到最低。编辑器可能会使用浏览器存储空间（例如本地存储），在你自己的设备上记住你的作品和偏好设置——这些数据保留在你的浏览器中。`,
+			p2: `我们可能会使用尊重隐私的分析工具来衡量经过汇总和匿名化处理的流量（例如有多少人访问某个页面）。我们使用的任何分析工具都经过配置，以避免建立你的广告画像。大多数浏览器允许你通过设置阻止或删除Cookie和本地存储；这样做不会妨碍你使用OpenPlan3D。`
 		},
 		thirdParty: {
-			title: `Third-Party Services`,
-			intro: `We rely on a small number of trusted providers to run OpenPlan3D:`,
+			title: `第三方服务`,
+			intro: `我们依靠少数值得信赖的服务商来运行OpenPlan3D：`,
 			items: [
-				`<b>Hosting infrastructure</b> (Google Firebase / Google Cloud) to serve this website and process standard server logs.`,
-				`<b>Analytics</b>, where enabled, to measure aggregate site usage.`
+				`<b>托管基础设施</b>（Google Firebase / Google Cloud），用于提供本网站并处理标准服务器日志。`,
+				`<b>分析服务</b>（如已启用），用于衡量网站的总体使用情况。`
 			],
-			outro: `These providers process data on our behalf under their own privacy and security terms. This site may also link to external sites (such as GitHub or 3D Splat App); their privacy practices are governed by their own policies.`
+			outro: `这些服务商根据其自身的隐私和安全条款代表我们处理数据。本网站还可能链接到外部网站（例如GitHub或3D Splat App）；这些网站的隐私做法受其各自政策的约束。`
 		},
 		retention: {
-			title: `Data Retention`,
-			body: `Because your designs live in your own browser, you control them — clearing your browser data removes them. Server logs and aggregate analytics are retained only as long as needed for security and operational purposes, then discarded or anonymized.`
+			title: `数据保留`,
+			body: `由于你的设计保存在你自己的浏览器中，因此由你掌控——清除浏览器数据即会将其删除。服务器日志和汇总分析数据仅在安全和运营目的所需的期限内保留，之后将被丢弃或匿名化。`
 		},
 		rights: {
-			title: `Your Rights`,
-			body: `Depending on where you live (for example, under the EU/UK GDPR or the California CCPA/CPRA), you may have rights to access, correct, delete, or restrict the processing of personal data we hold about you, and to object to certain processing. Since we don't maintain accounts and collect very little personal information, in most cases there is little to no personal data tied to you. To make a request or ask a question, email us at <email>labs@laan.com</email> and we'll respond within a reasonable timeframe.`
+			title: `你的权利`,
+			body: `根据你所在的地区（例如依据欧盟/英国GDPR或加利福尼亚州CCPA/CPRA），你可能有权访问、更正、删除我们所持有的与你相关的个人数据，或限制对其的处理，并有权反对某些处理。由于我们不维护账户，且收集的个人信息极少，在大多数情况下，与你相关的个人数据很少甚至没有。如需提出请求或咨询问题，请发送电子邮件至<email>labs@laan.com</email>，我们将在合理期限内回复。`
 		},
 		children: {
-			title: `Children's Privacy`,
-			body: `OpenPlan3D is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided us with personal information, please contact us and we will delete it.`
+			title: `儿童隐私`,
+			body: `OpenPlan3D并非面向13岁以下儿童，我们也不会在知情的情况下收集他们的个人信息。如果你认为有儿童向我们提供了个人信息，请与我们联系，我们将予以删除。`
 		},
 		changes: {
-			title: `Changes to This Policy`,
-			body: `We may update this policy from time to time. When we do, we'll revise the "Last updated" date above. Significant changes will be reflected on this page, so we encourage you to review it periodically.`
+			title: `本政策的变更`,
+			body: `我们可能会不时更新本政策。届时，我们将修改上方的“最后更新”日期。重大变更将在本页面上体现，因此建议你定期查阅。`
 		},
 		contact: {
-			title: `Contact`,
-			body: `Questions about this privacy policy or your data? Reach us at <email>labs@laan.com</email>.`
+			title: `联系我们`,
+			body: `对本隐私政策或你的数据有疑问？请通过<email>labs@laan.com</email>联系我们。`
 		},
 		cta: {
-			title: `Start planning today`,
-			body: `Free, open source, no signup. Your designs stay in your browser.`
+			title: `今天就开始规划`,
+			body: `免费、开源、无需注册。你的设计保留在你的浏览器中。`
 		}
 	}
 };

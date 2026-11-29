@@ -812,7 +812,7 @@ const en = {
 							`<b>Export the other scans from the iPhone.</b> For each other floor's scan, tap <b>{ios.export}</b> on its review screen, choose <b>{ios.exportEditablePlan}</b>, and save or AirDrop the file to your computer.`,
 							`<b>Import each scan onto its floor.</b> In the editor's {ui.build} panel, click <b>{ui.importRoomPlan}</b> and choose the file. Select <b>{ui.addToThisPlan}</b>, pick the floor it belongs on under <b>{ui.floor}</b>, and click <b>{ui.import}</b>.`,
 							`<b>Line it up.</b> The scan arrives selected, so drag or rotate it into place. To see the floor below as a guide while you do, open <b>{ui.layers}</b> at the bottom of the 2D plan and turn on <b>{ui.floorBelow}</b>.`,
-							`<b>Set each floor's height</b>, as described in the next answer.`
+							`<b>Set each floor's height</b>, as described below.`
 						]
 					},
 					{

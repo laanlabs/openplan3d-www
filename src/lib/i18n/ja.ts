@@ -16,57 +16,57 @@ import type { Messages } from './en';
 const ja: Messages = {
 	site: {
 		// Search keywords (meta keywords), comma-separated. Use the terms people search for in your language.
-		keywords: `free floor plan editor, open source floor plan software, 3D home design tool, 2D floor plan maker, Apple RoomPlan import, LiDAR room scanner, furniture floor plan, export floor plan DXF SVG, online home designer, free house design software, room planner, interior design tool`
+		keywords: `間取り図 作成 無料, 間取り図 ソフト, 間取り 作成 アプリ, 間取り 3D, 間取りシミュレーション, 家具配置 シミュレーション, 部屋 レイアウト, 間取り図 スキャン, LiDAR 間取り, RoomPlan, 間取り図 DXF SVG 書き出し, 間取り図 オープンソース, インテリア シミュレーション, 住宅設計 ソフト 無料`
 	},
 
 	// Language switcher. In `suggest` and `suggestAction`, {language} is the name of YOUR language
 	// in itself ("Deutsch", "日本語"): the sentence is shown to visitors whose browser is set to it.
 	language: {
 		// SHORT. Accessible name of the switcher button.
-		label: `Language`,
-		suggest: `This page is also available in {language}.`,
+		label: `言語`,
+		suggest: `このページは{language}でもご覧いただけます。`,
 		// SHORT
-		suggestAction: `View in {language}`,
+		suggestAction: `{language}で表示`,
 		// SHORT. Accessible name of the close button.
-		dismiss: `Dismiss`
+		dismiss: `閉じる`
 	},
 
 	// Used on several pages. All SHORT: these are buttons and navigation items.
 	common: {
 		// Apple's official badge wording. Use Apple's own phrase for your language.
-		appStore: `Download on the App Store`,
-		openEditor: `Open Editor`,
-		launchEditor: `Launch Editor`,
-		startDesigning: `Start Designing — Free`,
-		tryFreeEditor: `Try Free Editor`,
-		getIphoneApp: `Get the iPhone App`,
-		iphoneApp: `iPhone App`,
-		features: `Features`,
-		help: `Help`,
-		faq: `FAQ`,
-		privacyPolicy: `Privacy Policy`,
+		appStore: `App Storeからダウンロード`,
+		openEditor: `エディターを開く`,
+		launchEditor: `エディターを起動`,
+		startDesigning: `無料で始める`,
+		tryFreeEditor: `無料のエディターを試す`,
+		getIphoneApp: `iPhoneアプリを入手`,
+		iphoneApp: `iPhoneアプリ`,
+		features: `機能`,
+		help: `ヘルプ`,
+		faq: `よくある質問`,
+		privacyPolicy: `プライバシーポリシー`,
 		// Put between the names in a list of products: "Cedreo, Coohom, HomeByMe".
-		listSeparator: `, `
+		listSeparator: `、`
 	},
 
 	// Header navigation. All SHORT: the items share one row.
 	nav: {
-		getApp: `Get the App`,
-		moreApps: `More Apps`,
-		allApps: `All apps`,
-		allAppsTag: `Icons, platforms and details`,
-		moreOpenApps: `More Open Apps`,
-		toggleMenu: `Toggle menu`
+		getApp: `アプリを入手`,
+		moreApps: `ほかのアプリ`,
+		allApps: `すべてのアプリ`,
+		allAppsTag: `アイコン・対応環境・詳細`,
+		moreOpenApps: `ほかのオープンソースアプリ`,
+		toggleMenu: `メニューを開閉`
 	},
 
 	footer: {
-		blurb: `Free open-source floor plan editor with 2D drawing, 3D visualization, and iPhone LiDAR room scanning. No signup required.`,
+		blurb: `2Dの作図、3D表示、iPhoneのLiDARによる部屋のスキャンに対応した、無料・オープンソースの間取り図エディター。登録は不要です。`,
 		// SHORT (column headings and links)
-		product: `Product`,
-		alternatives: `Alternatives`,
-		openSource: `Open Source`,
-		contributing: `Contributing`,
-		license: `License`
+		product: `製品`,
+		alternatives: `代替ツール`,
+		openSource: `オープンソース`,
+		contributing: `開発に参加`,
+		license: `ライセンス`
 	},
 
 	// ---------------------------------------------------------------------------------------
@@ -77,59 +77,59 @@ const ja: Messages = {
 	// ---------------------------------------------------------------------------------------
 	ui: {
 		// 3D view toolbar (top right of the 3D view)
-		topDownView: `Top-Down View`,
-		wallsTransparent: `Make Walls Transparent`,
+		topDownView: `俯瞰ビュー`,
+		wallsTransparent: `壁を透明にする`,
 		// 3D view, layers menu
-		allFloorsStacked: `Show All Floors Stacked`,
-		activeFloorOnly: `Active Floor Only`,
-		otherFloors: `Other floors`,
-		solid: `Solid`,
-		translucent: `Translucent`,
+		allFloorsStacked: `すべての階を積み重ねて表示`,
+		activeFloorOnly: `現在の階のみ`,
+		otherFloors: `ほかの階`,
+		solid: `不透明`,
+		translucent: `半透明`,
 		// Floor selector at the top of the editor
 		groundFloor: `Ground Floor`,
-		emptyFloor: `Empty floor`,
-		addTopFloor: `Add Top Floor`,
-		addFloorBelow: `Add Floor Below`,
+		emptyFloor: `空の階`,
+		addTopFloor: `最上階に追加`,
+		addFloorBelow: `下に階を追加`,
 		// Name of the left-hand panel, used as "the Build panel"
-		build: `Build`,
+		build: `作図`,
 		// Build panel and its import dialog
-		importRoomPlan: `Import RoomPlan`,
-		importJson: `Import JSON`,
-		addToThisPlan: `Add to this plan`,
-		floor: `Floor`,
-		import: `Import`,
-		addStairs: `Add Stairs`,
+		importRoomPlan: `RoomPlanを読み込む`,
+		importJson: `JSONを読み込む`,
+		addToThisPlan: `この間取り図に追加`,
+		floor: `階`,
+		import: `読み込む`,
+		addStairs: `階段を追加`,
 		// Layers menu at the bottom of the 2D plan
-		layers: `Layers`,
-		floorBelow: `Floor Below`,
+		layers: `レイヤー`,
+		floorBelow: `下の階`,
 		// Selection toolbar
-		moveTo: `Move to`,
+		moveTo: `別の階へ移動`,
 		// Settings dialog
-		settings: `Settings`,
-		project: `Project`,
-		floorElevations: `Floor elevations`,
+		settings: `設定`,
+		project: `プロジェクト`,
+		floorElevations: `各階の高さ`,
 		// Properties panels
-		stairProperties: `Stair Properties`,
-		wallProperties: `Wall Properties`,
-		straight: `Straight`,
-		lShaped: `L-Shaped`,
-		uShaped: `U-Shaped`,
-		spiral: `Spiral`,
-		risers: `Risers`,
-		up: `Up`,
-		down: `Down`,
-		openToFloorBelow: `Open to floor below`
+		stairProperties: `階段のプロパティ`,
+		wallProperties: `壁のプロパティ`,
+		straight: `直階段`,
+		lShaped: `L字型`,
+		uShaped: `U字型（折り返し）`,
+		spiral: `らせん階段`,
+		risers: `段数`,
+		up: `上り`,
+		down: `下り`,
+		openToFloorBelow: `下の階まで吹き抜けにする`
 	},
 
 	// UI labels of the OpenPlan3D iPhone app, quoted as {ios.key}. Same rule: they must match what
 	// the app shows in your language; if the app is not translated into it, keep the English label.
 	ios: {
-		startScanning: `Start Scanning`,
-		finish: `Finish`,
-		sendToOpenPlan3D: `Send to OpenPlan3D`,
-		export: `Export`,
-		exportEditablePlan: `Export Editable Plan (JSON)`,
-		openToFloorBelow: `Open to floor below`
+		startScanning: `スキャンを開始`,
+		finish: `終了`,
+		sendToOpenPlan3D: `OpenPlan3Dに送信`,
+		export: `書き出す`,
+		exportEditablePlan: `編集可能な間取り図を書き出す（JSON）`,
+		openToFloorBelow: `下の階まで吹き抜けにする`
 	},
 
 	// ---------------------------------------------------------------------------------------
@@ -140,79 +140,79 @@ const ja: Messages = {
 	family: {
 		apps: {
 			stockpilescan: {
-				tagline: `Measure stockpile volumes`,
-				blurb: `Walk around gravel, sand, mulch or soil with your iPhone and get a 3D model, a measured volume and a shareable report. Free, with no ads, subscriptions or account.`,
+				tagline: `資材の山の体積を計測`,
+				blurb: `砂利や砂、ウッドチップ、土の山のまわりをiPhoneを持って歩くだけで、3Dモデルと体積の計測値、共有できるレポートが手に入ります。無料で、広告もサブスクリプションもアカウントもありません。`,
 				platform: `iPhone`
 			},
 			'3dsplatapp': {
-				tagline: `Gaussian Splatting on Mac`,
-				blurb: `Train Gaussian Splatting scenes locally on your Mac. Import photos, COLMAP or Nerfstudio projects and export PLY, SPZ, SOG and more. Free on the Mac App Store.`,
+				tagline: `MacでGaussian Splatting`,
+				blurb: `Gaussian SplattingのシーンをMac上でローカルに学習。写真やCOLMAP、Nerfstudioのプロジェクトを読み込み、PLY、SPZ、SOGなどの形式で書き出せます。Mac App Storeで無料で入手できます。`,
 				platform: `macOS`
 			},
 			openplan3d: {
-				tagline: `Floor plans in 2D & 3D`,
-				blurb: `Free, open-source floor plan editor: draw in 2D, walk through in 3D and scan rooms with iPhone LiDAR. No signup required. The engine and file format behind the other open planners.`,
-				platform: `Web · iPhone, iPad & Mac`
+				tagline: `2Dと3Dの間取り図`,
+				blurb: `無料・オープンソースの間取り図エディター。2Dで描き、3Dで歩きまわり、iPhoneのLiDARで部屋をスキャンできます。登録は不要。ほかのオープンなプランナーを支えるエンジンとファイル形式でもあります。`,
+				platform: `Web · iPhone、iPad & Mac`
 			},
 			openshape3d: {
-				tagline: `Direct-modeling CAD`,
-				blurb: `Sketch, extrude and fillet real 3D solids with your fingertip — direct-modeling CAD built on the OpenCASCADE kernel, with STEP export for printing and machining.`,
-				platform: `iPad, iPhone & Mac · Web`
+				tagline: `ダイレクトモデリングCAD`,
+				blurb: `指先でスケッチし、押し出し、フィレットをかけて、本物の3Dソリッドをつくれます。OpenCASCADEカーネルを採用したダイレクトモデリングCADで、3Dプリントや機械加工向けにSTEP形式で書き出せます。`,
+				platform: `iPad、iPhone & Mac · Web`
 			},
 			openkitchen3d: {
-				tagline: `Kitchen & cabinet planning`,
-				blurb: `Plan cabinet runs in 2D, elevation and real-time 3D with clearance checks and a bill of materials. Opens OpenPlan3D rooms and exports kitchens back as OpenPlan3D JSON.`,
-				platform: `Web · iPhone, iPad & Mac`
+				tagline: `キッチン・キャビネット設計`,
+				blurb: `キャビネットの並びを2D、立面図、リアルタイムの3Dで計画。通路幅などのクリアランスチェックと部材表も備えています。OpenPlan3Dの部屋を開き、完成したキッチンをOpenPlan3D JSONとして書き出せます。`,
+				platform: `Web · iPhone、iPad & Mac`
 			},
 			opencatio3d: {
-				tagline: `Catio design & build plans`,
-				blurb: `Design a safe, buildable catio around your home in 3D, run safety and welfare checks, and get a materials list, cut list and PDF. Reads OpenPlan3D house walls.`,
-				platform: `Web · iPhone, iPad & Mac`
+				tagline: `キャティオの設計と製作図`,
+				blurb: `家に面した、安全で実際に組み立てられるキャティオ（猫用の屋外スペース）を3Dで設計。安全性と猫の快適さをチェックし、資材リスト、カットリスト、PDFを作成できます。OpenPlan3Dの家の壁を読み込めます。`,
+				platform: `Web · iPhone、iPad & Mac`
 			},
 			opensurvey3d: {
-				tagline: `Surveying on iPhone & iPad`,
-				blurb: `Scan sites as LiDAR point clouds or photogrammetry, anchor captures to surveyed coordinates, find project assets through AR and share a project as a web map. Free, open-source GNSS fieldwork.`,
+				tagline: `iPhone・iPadで測量`,
+				blurb: `現場をLiDAR点群やフォトグラメトリでスキャンし、測量座標に合わせて配置。ARでプロジェクトの設備を探し、プロジェクトをWebマップとして共有できます。無料・オープンソースのGNSS現場作業ツールです。`,
 				platform: `iPhone & iPad`
 			},
 			openlandscape3d: {
-				tagline: `Gardens that grow in 3D`,
-				blurb: `Plan the yard around your house — regional plants, every season and ten years of growth in 3D. Imports OpenPlan3D plans as the house footprint.`,
-				platform: `Web · iPhone, iPad & Mac`
+				tagline: `3Dで育つ庭づくり`,
+				blurb: `家のまわりの庭を計画。地域に合った植物を選び、季節ごとの姿と10年間の成長を3Dで確かめられます。OpenPlan3Dの間取り図を家の外形として読み込めます。`,
+				platform: `Web · iPhone、iPad & Mac`
 			},
 			openwater: {
-				tagline: `GPS speed & foil tracker`,
-				blurb: `Open-source GPS speed and technique tracker for wingfoiling, downwinding, windsurfing, kitesurfing and sailing. Every speed category, time on foil and session replay — no account, nothing leaves your device.`,
+				tagline: `GPSスピード・フォイル記録`,
+				blurb: `ウイングフォイル、ダウンウィンド、ウインドサーフィン、カイトサーフィン、セーリングのための、オープンソースのGPSスピード・テクニック記録アプリ。あらゆるスピード項目、フォイリング時間、セッションのリプレイに対応。アカウント不要で、データが端末の外に出ることはありません。`,
 				platform: `iPhone & Apple Watch`
 			},
 			laanlabs: {
-				tagline: `The studio behind the apps`,
-				blurb: `Laan Labs builds real-world intelligence through computer vision, spatial computing and AI — working prototypes in weeks, production in months. Every app on this page comes from the studio.`,
-				platform: `Studio`
+				tagline: `アプリを手がけるスタジオ`,
+				blurb: `Laan Labsは、コンピュータービジョン、空間コンピューティング、AIを通じて、現実世界で役立つインテリジェンスをかたちにしています。動くプロトタイプは数週間で、製品化は数か月で。このページのアプリはすべてこのスタジオから生まれました。`,
+				platform: `スタジオ`
 			}
 		},
 		// Footer bar. Headings are SHORT.
 		bar: {
-			labs: `More apps from Laan Labs`,
-			open: `Open apps`,
-			madeBy: `Made by`,
-			here: `You're here`
+			labs: `Laan Labsのほかのアプリ`,
+			open: `オープンソースのアプリ`,
+			madeBy: `開発元`,
+			here: `このサイト`
 		},
 		// The /apps page
 		page: {
-			metaTitle: `More apps from Laan Labs | OpenPlan3D`,
-			metaDescription: `Every app from Laan Labs in one place: free, open-source 3D planners for homes, kitchens, gardens and catios, direct-modeling CAD on iPad, land surveying, Gaussian Splatting on Mac, stockpile measurement and a GPS tracker for watersports.`,
-			eyebrow: `From Laan Labs`,
-			title: `One studio, a family of apps`,
+			metaTitle: `Laan Labsのほかのアプリ | OpenPlan3D`,
+			metaDescription: `Laan Labsのアプリをまとめてご紹介。住まい、キッチン、庭、キャティオのための無料・オープンソースの3Dプランナー、iPad向けダイレクトモデリングCAD、土地測量、MacでのGaussian Splatting、資材の山の体積計測、ウォータースポーツ向けGPSトラッカーがそろっています。`,
+			eyebrow: `Laan Labsから`,
+			title: `ひとつのスタジオから生まれた、アプリのファミリー`,
 			// {app} is "OpenPlan3D"
-			lede: `{app} is one of the apps built by Laan Labs. The open apps are free and open source and share file formats, so a house plan, a kitchen, a garden or a catio moves between them. Every link below opens the app's own site in a new window.`,
-			openTitle: `Open apps`,
-			openSub: `Free, open source, no account. Built on a shared 3D engine and open file formats.`,
-			labsTitle: `More from Laan Labs`,
-			labsSub: `Computer vision and 3D capture tools from the same studio.`,
-			studioTitle: `The studio`,
+			lede: `{app}は、Laan Labsが開発するアプリのひとつです。オープンなアプリはどれも無料・オープンソースで、ファイル形式を共有しているため、家の間取り図、キッチン、庭、キャティオのデータをアプリ間でやり取りできます。下のリンクはいずれも、各アプリのサイトを新しいウィンドウで開きます。`,
+			openTitle: `オープンソースのアプリ`,
+			openSub: `無料、オープンソース、アカウント不要。共通の3Dエンジンとオープンなファイル形式で動いています。`,
+			labsTitle: `Laan Labsのほかのアプリ`,
+			labsSub: `同じスタジオがつくる、コンピュータービジョンと3Dキャプチャのツール。`,
+			studioTitle: `スタジオについて`,
 			// {site} is a domain name such as "openkitchen3d.com"
-			visit: `Visit {site}`,
-			here: `You're here`
+			visit: `{site}を見る`,
+			here: `このサイト`
 		}
 	},
 
@@ -222,25 +222,25 @@ const ja: Messages = {
 	// ---------------------------------------------------------------------------------------
 	compare: {
 		rows: {
-			free: `Free to use`,
-			noAccount: `No account required`,
-			noWatermark: `Watermark-free exports`,
-			drawing2d: `2D floor plan drawing`,
-			view3d: `3D visualization`,
-			lidar: `iPhone LiDAR room scan`,
-			dxf: `DXF / CAD export`,
-			openSource: `Open source`
+			free: `無料で使える`,
+			noAccount: `アカウント不要`,
+			noWatermark: `透かしなしで書き出し`,
+			drawing2d: `2D間取り図の作図`,
+			view3d: `3D表示`,
+			lidar: `iPhone LiDARで部屋をスキャン`,
+			dxf: `DXF / CAD書き出し`,
+			openSource: `オープンソース`
 		},
 		cells: {
-			trial: `Trial only`,
-			limited: `Limited`,
-			paid: `Paid`,
-			webOnly: `Web only`,
-			proOnly: `Pro only`
+			trial: `体験版のみ`,
+			limited: `制限あり`,
+			paid: `有料`,
+			webOnly: `Web版のみ`,
+			proOnly: `Pro版のみ`
 		},
 		// Tooltips of the ✓ and — cells
-		yes: `Yes`,
-		no: `No`
+		yes: `対応`,
+		no: `非対応`
 	},
 
 	// ---------------------------------------------------------------------------------------
@@ -248,165 +248,165 @@ const ja: Messages = {
 	// ---------------------------------------------------------------------------------------
 	home: {
 		meta: {
-			title: `Free Floor Plan Editor — 2D & 3D, Open Source | OpenPlan3D`,
-			description: `Free open-source floor plan editor. Draw 2D floor plans, view in 3D, furnish with 140+ models, scan rooms with iPhone LiDAR (Apple RoomPlan), and export PNG, SVG, DXF, PDF. No signup, no paywalls.`,
+			title: `無料の間取り図エディター — 2D・3D対応、オープンソース | OpenPlan3D`,
+			description: `無料・オープンソースの間取り図エディター。2Dで間取り図を描き、3Dで確認、140種類以上の家具を配置。iPhoneのLiDAR（Apple RoomPlan）で部屋をスキャンし、PNG・SVG・DXF・PDFで書き出せます。登録不要、有料機能なし。`,
 			// Shown when the page is shared in social media and chat apps
-			shareDescription: `Free open-source floor plan editor. Draw in 2D, view in 3D, scan rooms with iPhone LiDAR, and export PNG, SVG, DXF, PDF. No signup, no paywalls.`
+			shareDescription: `無料・オープンソースの間取り図エディター。2Dで描いて3Dで確認、iPhoneのLiDARで部屋をスキャンし、PNG・SVG・DXF・PDFで書き出せます。登録不要、有料機能なし。`
 		},
 		// Descriptions for search engines (structured data); not visible on the page.
 		schema: {
-			app: `Free open-source floor plan editor with 2D drawing, 3D visualization, 140+ furniture models, Apple RoomPlan LiDAR import, and PNG/SVG/DXF/PDF export.`,
-			appFeatures: `2D floor plan drawing, 3D visualization, 140+ furniture models, Apple RoomPlan import, GLB/glTF import, DXF export, PDF export`,
-			capture: `Scan rooms with iPhone LiDAR and Apple RoomPlan to create editable floor plans. Free, no account.`,
-			splat: `Turn photos and videos into photorealistic 3D scenes with Gaussian Splatting on your Mac. No LiDAR required.`,
-			survey: `Free, open-source land surveying app that turns an iPhone or iPad into a survey instrument using built-in GPS or an RTK receiver.`,
-			shape: `Free, open-source direct-modeling CAD app for iPad and iPhone — sketch, extrude, and fillet exact 3D solids on the OpenCASCADE kernel.`,
-			water: `Free, open-source GPS speed and technique tracker for wingfoiling, downwinding, windsurfing, kitesurfing, and sailing. No account, data stays on device.`
+			app: `2Dの作図、3D表示、140種類以上の家具モデル、Apple RoomPlanによるLiDARスキャンの読み込み、PNG／SVG／DXF／PDFでの書き出しに対応した、無料・オープンソースの間取り図エディター。`,
+			appFeatures: `2D間取り図の作図、3D表示、140種類以上の家具モデル、Apple RoomPlanの読み込み、GLB/glTFの読み込み、DXFの書き出し、PDFの書き出し`,
+			capture: `iPhoneのLiDARとApple RoomPlanで部屋をスキャンし、編集できる間取り図を作成。無料、アカウント不要。`,
+			splat: `Gaussian Splattingで、写真や動画をMac上でフォトリアルな3Dシーンに変換。LiDARは不要です。`,
+			survey: `内蔵GPSまたはRTK受信機を使い、iPhoneやiPadを測量機器に変える、無料・オープンソースの土地測量アプリ。`,
+			shape: `iPadとiPhone向けの無料・オープンソースのダイレクトモデリングCADアプリ。OpenCASCADEカーネルで、正確な3Dソリッドをスケッチ、押し出し、フィレット加工できます。`,
+			water: `ウイングフォイル、ダウンウィンド、ウインドサーフィン、カイトサーフィン、セーリングのための、無料・オープンソースのGPSスピード・テクニック記録アプリ。アカウント不要で、データは端末内にとどまります。`
 		},
 		hero: {
-			pill: `100% free & open source · no signup, no paywalls`,
+			pill: `完全無料・オープンソース · 登録不要、有料機能なし`,
 			// Main headline, very large type. <br> is the preferred line break.
-			title: `The free, open-source<br>floor plan editor`,
-			sub: `Draw 2D floor plans, visualize them in 3D, and furnish with 140+ models — in your browser. Import iPhone LiDAR scans from Apple RoomPlan. Export to PNG, SVG, DXF, or PDF.`,
+			title: `無料・オープンソースの<br>間取り図エディター`,
+			sub: `2Dで間取り図を描き、3Dで立体的に確認し、140種類以上の家具を配置。すべてブラウザで完結します。Apple RoomPlanで撮ったiPhoneのLiDARスキャンも読み込め、PNG・SVG・DXF・PDFで書き出せます。`,
 			// SHORT: three items on one row, each after a ✓
-			checks: [`Runs in your browser`, `No account required`, `Your data stays local`],
-			imageAlt: `OpenPlan3D 2D floor plan editor showing wall drawing with live dimensions, doors, windows, and furniture on a blueprint grid`
+			checks: [`ブラウザで動作`, `アカウント不要`, `データは手元に保存`],
+			imageAlt: `OpenPlan3Dの2D間取り図エディター。青図風のグリッド上に、リアルタイムの寸法表示つきの壁、ドア、窓、家具が描かれている`
 		},
-		answer: `<b>OpenPlan3D is a free, open-source floor plan software</b> that runs in the browser — an alternative to RoomSketcher, Floorplanner, and SketchUp for 2D floor plans and 3D home design, with no subscription, watermarks, or account.`,
+		answer: `<b>OpenPlan3Dは、ブラウザで動く無料・オープンソースの間取り図ソフトです。</b>2Dの間取り図づくりや3Dの住まいの設計に、RoomSketcher、Floorplanner、SketchUpの代わりとして使えます。サブスクリプションも透かしも、アカウントも必要ありません。`,
 		features: {
-			eyebrow: `Everything you need`,
-			title: `Draw in 2D. Walk through in 3D. Export anywhere.`,
+			eyebrow: `必要な機能がすべてそろう`,
+			title: `2Dで描き、3Dで歩き、どこへでも書き出す。`,
 			drawing: {
-				title: `2D floor plan drawing`,
-				body: `Walls, rooms, doors, and windows with precise measurements, snap-to-grid, and imperial or metric units.`
+				title: `2Dで間取り図を作図`,
+				body: `壁、部屋、ドア、窓を正確な寸法で配置。グリッドへのスナップや、ヤード・ポンド法とメートル法の切り替えにも対応しています。`
 			},
 			view3d: {
-				title: `Instant 3D visualization`,
-				body: `Switch to 3D anytime and orbit through your design. Furnish with 140+ models or import your own GLB/glTF meshes.`
+				title: `すぐに3Dで確認`,
+				body: `いつでも3Dに切り替えて、プランの中をぐるりと見てまわれます。140種類以上の家具を置いたり、手持ちのGLB/glTFモデルを読み込んだりできます。`
 			},
 			export: {
-				title: `Export to CAD & print`,
-				body: `Export floor plans to PNG, SVG, DXF, PDF, or JSON — ready for AutoCAD, print, or sharing with clients.`
+				title: `CAD向けにも印刷にも`,
+				body: `間取り図をPNG、SVG、DXF、PDF、JSONで書き出し。AutoCADでの作業にも、印刷にも、お客様との共有にもそのまま使えます。`
 			}
 		},
 		capture: {
-			eyebrow: `OpenPlan3D Capture for iPhone`,
-			title: `Scan a real room. Get an editable floor plan.`,
-			lead: `Walk the room once — iPhone LiDAR and Apple RoomPlan detect walls, doors, windows, and furniture automatically. Fine-tune on your phone, then open the plan here to keep designing.`,
+			eyebrow: `iPhone向けOpenPlan3D Capture`,
+			title: `実際の部屋をスキャンして、編集できる間取り図に。`,
+			lead: `部屋をひと回りするだけ。iPhoneのLiDARとApple RoomPlanが、壁、ドア、窓、家具を自動で検出します。スマートフォンで細かく整えたら、ここで間取り図を開いて設計を続けられます。`,
 			checks: [
-				`Scan-to-floor-plan in seconds, no manual measuring`,
-				`No account — scans stay on your device`,
-				`Free, like everything else we make`
+				`スキャンから数秒で間取り図に。手作業の採寸は不要`,
+				`アカウント不要。スキャンは端末内に保存`,
+				`私たちのほかのアプリと同じく、無料`
 			],
-			explore: `Explore the iPhone app`
+			explore: `iPhoneアプリを詳しく見る`
 		},
 		splat: {
-			imageAlt: `3D Splat App — photorealistic Gaussian Splatting scene captured on Mac`,
+			imageAlt: `3D Splat App — Macで作成した、Gaussian Splattingによるフォトリアルな3Dシーン`,
 			// SHORT: label on the video thumbnail
-			watch: `Watch: 3D Splat App in action`,
-			iconAlt: `3D Splat App icon`,
-			eyebrow: `From the makers of OpenPlan3D`,
-			title: `3D Splat App — photos into photorealistic 3D`,
-			lead: `Turn photos and videos into true-to-life 3D scenes with Gaussian Splatting, right on your Mac. No LiDAR needed — just a few photos or a short video from any camera.`,
+			watch: `動画で見る：3D Splat App`,
+			iconAlt: `3D Splat Appのアイコン`,
+			eyebrow: `OpenPlan3Dの開発チームから`,
+			title: `3D Splat App — 写真からフォトリアルな3Dへ`,
+			lead: `Gaussian Splattingで、写真や動画を実物そっくりの3Dシーンに。すべてMac上で完結します。LiDARは不要で、どんなカメラで撮った数枚の写真や短い動画でもかまいません。`,
 			checks: [
-				`Capture the real space first, then design its floor plan with real details in view`,
-				`Show clients the photorealistic "before" for remodels and staging`,
-				`Works with any camera — reconstruction runs on your Mac`
+				`まず実際の空間を記録し、細部を見ながら間取り図を設計`,
+				`リフォームやホームステージングで、フォトリアルな「ビフォー」をお客様に提示`,
+				`どんなカメラでもOK。3Dの再構成はお使いのMacで実行`
 			],
 			// SHORT: button
-			cta: `Get 3D Splat App for Mac`
+			cta: `Mac版3D Splat Appを入手`
 		},
 		moreApps: {
-			eyebrow: `From the makers of OpenPlan3D`,
-			title: `More free apps from the same makers`,
-			lead: `Same idea as OpenPlan3D — capable tools, no subscription, no account, and open source wherever we can.`,
+			eyebrow: `OpenPlan3Dの開発チームから`,
+			title: `同じチームがつくる、ほかの無料アプリ`,
+			lead: `考え方はOpenPlan3Dと同じです。本格的な機能を、サブスクリプションもアカウントもなしで。そして、できる限りオープンソースで。`,
 			// {app} is an app name such as "OpenKitchen3D"
-			visit: `Visit {app}`
+			visit: `{app}を見る`
 		},
 		useCases: {
-			eyebrow: `Who it's for`,
-			title: `One floor plan tool, many jobs`,
+			eyebrow: `こんな方に`,
+			title: `ひとつの間取り図ツールで、さまざまな用途に`,
 			items: {
 				realEstate: {
-					title: `Real estate listings`,
-					body: `Create accurate floor plans for property listings — scan with iPhone, export a clean PNG or PDF in minutes.`
+					title: `不動産の物件情報`,
+					body: `物件掲載用の正確な間取り図を作成。iPhoneでスキャンすれば、数分できれいなPNGやPDFを書き出せます。`
 				},
 				remodels: {
-					title: `Remodels & renovations`,
-					body: `Capture the existing space, then test wall changes, furniture layouts, and room configurations in 3D.`
+					title: `リフォーム・リノベーション`,
+					body: `いまの空間を記録してから、壁の変更、家具の配置、部屋の構成を3Dで試せます。`
 				},
 				interior: {
-					title: `Interior design`,
-					body: `Furnish plans with 140+ models or your own GLB meshes, and present clients a walkable 3D view.`
+					title: `インテリアデザイン`,
+					body: `140種類以上の家具や手持ちのGLBモデルで間取り図をコーディネートし、歩きまわれる3Dビューでお客様にご提案。`
 				},
 				moving: {
-					title: `Moving & furniture planning`,
-					body: `Check whether the sofa fits before moving day — plan room layouts with real measurements.`
+					title: `引っ越し・家具の配置`,
+					body: `そのソファが入るかどうか、引っ越し前に確認。実際の寸法で部屋のレイアウトを計画できます。`
 				},
 				landlords: {
-					title: `Landlords & rentals`,
-					body: `Document unit layouts and square footage with a scan instead of a tape measure.`
+					title: `賃貸オーナー・賃貸物件`,
+					body: `各部屋の間取りや床面積を、メジャーではなくスキャンで記録できます。`
 				},
 				cad: {
-					title: `CAD workflows`,
-					body: `Export DXF and continue in AutoCAD or other CAD software — OpenPlan3D is the fast first draft.`
+					title: `CADでの作業`,
+					body: `DXFで書き出して、AutoCADなどのCADソフトで作業を続行。OpenPlan3Dは、素早く最初の下図をつくるためのツールです。`
 				}
 			}
 		},
 		compare: {
-			eyebrow: `How we compare`,
-			title: `Free where the others charge`,
-			lead: `Most floor plan apps lock exports, watermarks, and CAD formats behind a subscription. OpenPlan3D gives you all of it for free — a genuine alternative to magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp.`,
-			link: `See the full comparison & alternatives`,
+			eyebrow: `ほかのツールとの比較`,
+			title: `ほかでは有料の機能も、無料で`,
+			lead: `多くの間取り図アプリでは、書き出し、透かしの除去、CAD形式がサブスクリプションの対象になっています。OpenPlan3Dなら、そのすべてが無料。magicplan、RoomSketcher、Floorplanner、Planner 5D、SketchUpの代わりとして、本格的に使えます。`,
+			link: `詳しい比較と代替ツールを見る`,
 			// {list} is a list of product names
-			more: `Also a free alternative to {list}, and more.`,
+			more: `{list}などの無料の代替ツールとしてもお使いいただけます。`,
 			// {date} is a month and year, already in your language ("July 2026")
-			note: `Based on each product's publicly listed features and pricing as of {date}. Competitors' plans change — check their sites for the latest.`
+			note: `{date}時点で各製品が公開している機能と価格に基づいています。他社のプランは変更されることがあるため、最新情報は各社のサイトでご確認ください。`
 		},
 		faq: {
-			title: `Common questions`,
-			lead: `Short, direct answers — also served as FAQPage structured data for search engines and AI assistants.`,
+			title: `よくある質問`,
+			lead: `短く、要点をまとめた回答です。検索エンジンやAIアシスタント向けに、FAQPageの構造化データとしても提供しています。`,
 			items: {
 				free: {
-					q: `Is OpenPlan3D really free?`,
-					a: `Yes. OpenPlan3D is 100% free and open source — no premium tier, no watermarks, no signup. The full source code is on GitHub.`
+					q: `OpenPlan3Dは本当に無料ですか？`,
+					a: `はい。OpenPlan3Dは完全無料のオープンソースソフトウェアです。有料プランも透かしも登録もありません。ソースコードはすべてGitHubで公開しています。`
 				},
 				scan: {
-					q: `Can I create a floor plan by scanning a room with my iPhone?`,
-					a: `Yes. The free OpenPlan3D Capture app uses iPhone LiDAR and Apple RoomPlan to turn a one-minute walkthrough into an editable floor plan.`
+					q: `iPhoneで部屋をスキャンして間取り図を作れますか？`,
+					a: `はい。無料のOpenPlan3D Captureアプリは、iPhoneのLiDARとApple RoomPlanを使い、1分ほど部屋を歩きまわるだけで編集できる間取り図に変換します。`
 				},
 				formats: {
-					q: `What formats can I export?`,
-					a: `PNG and PDF for sharing, SVG for vector graphics, DXF for AutoCAD and CAD software, and JSON for re-editing.`
+					q: `どの形式で書き出せますか？`,
+					a: `共有用のPNGとPDF、ベクター画像のSVG、AutoCADなどのCADソフト向けのDXF、そして再編集用のJSONです。`
 				},
 				floors: {
-					q: `Can OpenPlan3D model a house with several floors and stairs?`,
+					q: `OpenPlan3Dで、複数の階と階段がある家をモデリングできますか？`,
 					// {helpUrl} is the address of the Help page in your language, e.g. "openplan3d.com/de/help"
-					a: `Yes. Scan each floor on the iPhone, then combine the scans as floors of one plan in the web editor, set each floor's height (basements and split-levels included), and connect them with stairs and stairwell openings. Step-by-step answers are on the Help page at {helpUrl}.`
+					a: `はい。iPhoneで階ごとにスキャンし、Webエディターでそれらを1つの間取り図の各階としてまとめます。各階の高さを設定し（地下やスキップフロアにも対応）、階段と吹き抜けでつなげます。手順は{helpUrl}のヘルプページで詳しく説明しています。`
 				},
 				account: {
-					q: `Do I need an account?`,
-					a: `No. The editor runs in your browser and plans stay on your device. No account, login, or cloud required.`
+					q: `アカウントは必要ですか？`,
+					a: `いいえ。エディターはブラウザで動作し、間取り図はお使いの端末に保存されます。アカウントもログインもクラウドも必要ありません。`
 				},
 				compare: {
-					q: `How does OpenPlan3D compare to RoomSketcher or Floorplanner?`,
-					a: `OpenPlan3D covers 2D drawing, 3D visualization, furniture, and export without subscriptions, and is fully open source with native Apple RoomPlan import.`
+					q: `OpenPlan3DとRoomSketcherやFloorplannerとの違いは何ですか？`,
+					a: `OpenPlan3Dは、2Dの作図、3D表示、家具、書き出しをサブスクリプションなしで利用できます。また、完全なオープンソースで、Apple RoomPlanの読み込みにも標準で対応しています。`
 				},
 				alternative: {
-					q: `Is there a free alternative to magicplan, RoomSketcher, or Floorplanner?`,
-					a: `Yes. OpenPlan3D is a free, open-source alternative to paid floor plan apps like magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp — with no subscription, no watermarks, and no account. It covers 2D drawing, 3D visualization, iPhone LiDAR scanning, and DXF export for free.`
+					q: `magicplan、RoomSketcher、Floorplannerの無料の代替ツールはありますか？`,
+					a: `はい。OpenPlan3Dは、magicplan、RoomSketcher、Floorplanner、Planner 5D、SketchUpといった有料の間取り図アプリに代わる、無料・オープンソースのツールです。サブスクリプションも透かしもアカウントもありません。2Dの作図、3D表示、iPhoneのLiDARスキャン、DXFの書き出しを無料で利用できます。`
 				},
 				family: {
-					q: `Does OpenPlan3D work with OpenKitchen3D, OpenLandscape3D, and OpenCatio3D?`,
+					q: `OpenPlan3Dは、OpenKitchen3D、OpenLandscape3D、OpenCatio3Dと連携できますか？`,
 					// "Open in OpenPlan3D" is a button in OpenLandscape3D and OpenCatio3D: keep it in
 					// English unless those apps show it in your language.
-					a: `Yes. They are free web planners from the same makers that share the OpenPlan3D JSON format. Each exports OpenPlan3D JSON that you open in the OpenPlan3D editor with {ui.importJson}, and OpenLandscape3D and OpenCatio3D can also send a design straight to the editor with "Open in OpenPlan3D". The other way round, an OpenPlan3D plan opens in each of them: its walls become the room for a kitchen, the house footprint for a garden, or the host walls for a catio.`
+					a: `はい。これらは同じチームがつくる無料のWebプランナーで、OpenPlan3D JSON形式を共通で使っています。いずれもOpenPlan3D JSONを書き出せ、そのファイルはOpenPlan3Dエディターの「{ui.importJson}」で開けます。OpenLandscape3DとOpenCatio3Dでは、「Open in OpenPlan3D」でデザインを直接エディターに送ることもできます。逆に、OpenPlan3Dの間取り図はそれぞれのアプリで開けます。その壁が、キッチンでは部屋に、庭では家の外形に、キャティオでは取り付け先の壁になります。`
 				}
 			}
 		},
 		cta: {
-			title: `Ready to design your space?`,
-			body: `Free, open source, no signup. Start in your browser right now.`
+			title: `さっそく、住まいをデザインしてみませんか？`,
+			body: `無料、オープンソース、登録不要。いますぐブラウザで始められます。`
 		}
 	},
 
@@ -415,127 +415,127 @@ const ja: Messages = {
 	// ---------------------------------------------------------------------------------------
 	features: {
 		meta: {
-			title: `Features | Free 2D/3D Floor Plan Software - OpenPlan3D`,
-			description: `Explore OpenPlan3D features: draw walls, place doors & windows, furnish rooms with 140+ 3D models, import Apple RoomPlan scans, switch between 2D & 3D views, export to multiple formats. 100% free.`
+			title: `機能 | 無料の2D/3D間取り図ソフト - OpenPlan3D`,
+			description: `OpenPlan3Dの機能をご紹介。壁を描き、ドアや窓を配置し、140種類以上の3D家具で部屋をコーディネート。Apple RoomPlanのスキャン読み込み、2D・3D表示の切り替え、多彩な形式での書き出しに対応。完全無料です。`
 		},
 		hero: {
-			pill: `100% Free — No Premium Tier, No Paywalls`,
+			pill: `完全無料 — 有料プランも課金の壁もありません`,
 			// <hl> is shown in the accent colour
-			title: `Powerful features,<br><hl>zero cost</hl>`,
+			title: `充実の機能、<br><hl>費用はゼロ</hl>`,
 			// <github> links to the source code
-			sub: `Everything you need to design, visualize, and share professional floor plans — all in your browser, completely free and <github>open source</github>.`
+			sub: `本格的な間取り図の設計、可視化、共有に必要なものがすべてそろっています。すべてブラウザで動き、完全無料で、<github>オープンソース</github>です。`
 		},
 		shots: {
-			floorplanAlt: `OpenPlan3D 2D floor plan editor showing a detailed room layout with walls, doors, windows, furniture, and imperial dimension labels`,
-			floorplanCaption: `2D floor plan with furniture and dimensions`,
-			view3dAlt: `OpenPlan3D 3D visualization showing the same floor plan rendered with realistic textures, furniture, and lighting`,
-			view3dCaption: `3D rendered view with textures and furniture`
+			floorplanAlt: `OpenPlan3Dの2D間取り図エディター。壁、ドア、窓、家具と、ヤード・ポンド法の寸法ラベルが入った詳細な部屋のレイアウト`,
+			floorplanCaption: `家具と寸法の入った2D間取り図`,
+			view3dAlt: `OpenPlan3Dの3D表示。同じ間取り図を、リアルなテクスチャ、家具、照明でレンダリングしたもの`,
+			view3dCaption: `テクスチャと家具を反映した3Dビュー`
 		},
 		groups: {
 			drawing: {
-				title: `2D Floor Plan Drawing`,
-				desc: `Draw precise floor plans with an intuitive click-and-drag interface. Create complex multi-room layouts in minutes.`,
-				alt: `2D floor plan drawing interface with walls, rooms, doors, windows, and dimension labels in imperial units`,
+				title: `2D間取り図の作図`,
+				desc: `クリックとドラッグの直感的な操作で、正確な間取り図を作図。複数の部屋がある複雑なレイアウトも数分で完成します。`,
+				alt: `2D間取り図の作図画面。壁、部屋、ドア、窓と、ヤード・ポンド法の寸法ラベル`,
 				bullets: [
-					`Click to place walls with automatic corner snapping`,
-					`Add doors and windows with configurable sizes`,
-					`Orthogonal and freeform drawing modes`,
-					`Undo/redo with full history`,
-					`Snap-to-grid for pixel-perfect layouts`
+					`クリックで壁を配置し、角は自動でスナップ`,
+					`サイズを自由に設定できるドアと窓`,
+					`直交モードとフリーハンドモード`,
+					`履歴をさかのぼれる取り消し・やり直し`,
+					`グリッドへのスナップで、ぴったりそろうレイアウト`
 				]
 			},
 			view3d: {
-				title: `3D Visualization`,
-				desc: `See your floor plan come to life in a real-time 3D view. Navigate your design with intuitive orbit controls.`,
-				alt: `3D rendered visualization of a floor plan with furniture, textures, and realistic lighting`,
+				title: `3D表示`,
+				desc: `間取り図がリアルタイムの3Dビューで立体的に。直感的な回転操作で、プランの中を自在に見てまわれます。`,
+				alt: `家具、テクスチャ、リアルな照明を反映した間取り図の3Dレンダリング`,
 				bullets: [
-					`Instant 2D to 3D conversion`,
-					`Orbit, pan, and zoom camera controls`,
-					`Real photo-realistic wall and floor textures`,
-					`Dynamic lighting and shadows`,
-					`Toggle between 2D and 3D with one click`
+					`2Dから3Dへ瞬時に変換`,
+					`カメラの回転、パン、ズーム操作`,
+					`本物の写真をもとにした、フォトリアルな壁と床のテクスチャ`,
+					`ダイナミックな照明と影`,
+					`ワンクリックで2Dと3Dを切り替え`
 				]
 			},
 			furniture: {
-				title: `140+ Furniture Models`,
-				desc: `Furnish your space with a growing library of 3D furniture models organized by room type.`,
+				title: `140種類以上の家具モデル`,
+				desc: `部屋の種類ごとに整理された、増え続ける3D家具ライブラリで空間をコーディネート。`,
 				bullets: [
-					`Living room, bedroom, kitchen, bathroom, office furniture`,
-					`Drag and drop placement`,
-					`Resize and rotate freely`,
-					`Accurate real-world dimensions`,
-					`Models render in both 2D and 3D views`
+					`リビング、寝室、キッチン、バスルーム、書斎の家具`,
+					`ドラッグ＆ドロップで配置`,
+					`サイズ変更も回転も自由自在`,
+					`実物どおりの正確な寸法`,
+					`2Dビューと3Dビューの両方に表示`
 				]
 			},
 			roomplan: {
-				title: `Apple RoomPlan & LiDAR Import`,
-				desc: `Scan your real room with Apple RoomPlan on iPhone or iPad and import the result directly into the editor. Use your device's LiDAR sensor for precise room capture.`,
+				title: `Apple RoomPlan・LiDARの読み込み`,
+				desc: `iPhoneやiPadのApple RoomPlanで実際の部屋をスキャンし、その結果をエディターに直接読み込めます。端末のLiDARセンサーで、部屋を正確に記録できます。`,
 				bullets: [
-					`Import RoomPlan JSON files directly`,
-					`Automatic wall, door, and window detection`,
-					`Edit scanned rooms like any other plan`,
-					`LiDAR-powered precision from your iPhone or iPad`,
-					`No manual measuring needed`
+					`RoomPlanのJSONファイルを直接読み込み`,
+					`壁、ドア、窓を自動で検出`,
+					`スキャンした部屋もほかの間取り図と同じように編集`,
+					`iPhoneやiPadのLiDARによる高い精度`,
+					`手作業での採寸は不要`
 				]
 			},
 			mesh: {
-				title: `GLB/glTF 3D Mesh Import`,
-				desc: `Import your own 3D models in GLB or glTF format. Add custom furniture, architectural elements, or any 3D object to your plans.`,
+				title: `GLB/glTF 3Dモデルの読み込み`,
+				desc: `GLBまたはglTF形式の3Dモデルを読み込めます。オリジナルの家具や建築要素など、どんな3Dオブジェクトでも間取り図に追加できます。`,
 				bullets: [
-					`Standard GLB and glTF format support`,
-					`Import custom furniture and fixtures`,
-					`Place, rotate, and scale imported models`,
-					`Models appear in both 2D and 3D views`
+					`標準的なGLB・glTF形式に対応`,
+					`オリジナルの家具や設備を読み込み`,
+					`読み込んだモデルの配置、回転、拡大縮小`,
+					`2Dビューと3Dビューの両方に表示`
 				]
 			},
 			units: {
-				title: `Imperial & Metric Units`,
-				desc: `Work in the measurement system you prefer. All dimensions update in real-time when switching.`,
+				title: `ヤード・ポンド法とメートル法`,
+				desc: `使い慣れた単位で作業できます。切り替えると、すべての寸法がリアルタイムで更新されます。`,
 				bullets: [
-					`Feet/inches and meters/centimeters`,
-					`Live dimension labels on walls`,
-					`Switch units at any time`,
-					`Consistent precision across formats`
+					`フィート/インチとメートル/センチメートル`,
+					`壁にリアルタイムの寸法ラベルを表示`,
+					`単位はいつでも切り替え可能`,
+					`どの形式でも変わらない精度`
 				]
 			},
 			export: {
-				title: `Multi-Format Export`,
-				desc: `Export your plans in the format you need — for printing, sharing, or further editing in CAD tools.`,
+				title: `多彩な形式で書き出し`,
+				desc: `印刷、共有、CADツールでの編集など、用途に合わせた形式で間取り図を書き出せます。`,
 				bullets: [
-					`PNG — high-resolution raster images`,
-					`SVG — scalable vector graphics`,
-					`DXF — AutoCAD-compatible format`,
-					`PDF — print-ready documents`,
-					`JSON — full plan data for backup or sharing`
+					`PNG — 高解像度のラスター画像`,
+					`SVG — 拡大しても劣化しないベクター画像`,
+					`DXF — AutoCAD互換の形式`,
+					`PDF — そのまま印刷できる書類`,
+					`JSON — バックアップや共有に使える間取り図の全データ`
 				]
 			},
 			floors: {
-				title: `Multi-Floor Support`,
-				desc: `Design multi-story buildings with independent floor plans that share a common footprint.`,
-				bullets: [`Add and manage multiple floors`, `Copy floor layouts between levels`, `Switch floors instantly`]
+				title: `複数階に対応`,
+				desc: `共通の外形をもとに、階ごとに独立した間取り図で複数階建ての建物を設計できます。`,
+				bullets: [`複数の階を追加・管理`, `階どうしで間取りをコピー`, `階をすばやく切り替え`]
 			},
 			textures: {
-				title: `Real Photo Textures`,
-				desc: `Apply realistic materials to walls, floors, and surfaces. Choose from wood, tile, carpet, concrete, and more.`,
-				bullets: [`Curated texture library`, `Apply per-room or per-surface`, `Realistic rendering in 3D view`]
+				title: `本物の写真テクスチャ`,
+				desc: `壁や床などの面に、リアルな素材を適用。木材、タイル、カーペット、コンクリートなどから選べます。`,
+				bullets: [`厳選したテクスチャライブラリ`, `部屋ごと、面ごとに適用`, `3Dビューでリアルにレンダリング`]
 			},
 			free: {
-				title: `Free & Open Source Forever`,
-				desc: `OpenPlan3D is completely free with no premium tier, no paywalls, and no signup required. The source code is open on GitHub.`,
+				title: `ずっと無料、ずっとオープンソース`,
+				desc: `OpenPlan3Dは完全無料で、有料プランも課金の壁もなく、登録も必要ありません。ソースコードはGitHubで公開しています。`,
 				bullets: [
-					`No hidden costs or premium features`,
-					`No account or signup required`,
-					`Open source on GitHub — inspect and contribute`,
-					`Community-driven development`
+					`隠れた費用や有料機能はなし`,
+					`アカウントも登録も不要`,
+					`GitHubでオープンソース公開。コードの確認も開発への参加も自由`,
+					`コミュニティとともに進める開発`
 				]
 			}
 		},
 		cta: {
-			title: `See it in action`,
-			body: `Try every feature for free — no account required. It's open source.`,
+			title: `実際に使ってみる`,
+			body: `すべての機能を無料でお試しください。アカウントは不要、オープンソースです。`,
 			// SHORT: buttons
-			editor: `Open Free Editor`,
-			source: `View Source on GitHub`
+			editor: `無料のエディターを開く`,
+			source: `GitHubでソースを見る`
 		}
 	},
 
@@ -546,108 +546,108 @@ const ja: Messages = {
 	// ---------------------------------------------------------------------------------------
 	capture: {
 		meta: {
-			title: `iPhone LiDAR Floor Plan Scanner App — Free | OpenPlan3D Capture`,
-			description: `OpenPlan3D Capture is a free, open-source iPhone app that scans rooms with LiDAR (Apple RoomPlan) and turns them into editable floor plans. Fine-tune walls, view in 3D, and export to PNG, SVG, DXF, PDF, or USDZ — no account, scans stay on your device.`,
-			shareTitle: `OpenPlan3D Capture — Scan Floor Plans with iPhone LiDAR`,
-			shareDescription: `Free, open-source iPhone app that scans rooms with LiDAR and turns them into editable floor plans. No account — your scans stay on your device.`
+			title: `iPhone LiDAR間取りスキャンアプリ（無料） | OpenPlan3D Capture`,
+			description: `OpenPlan3D Captureは、LiDAR（Apple RoomPlan）で部屋をスキャンし、編集できる間取り図に変える無料・オープンソースのiPhoneアプリです。壁の微調整、3D表示、PNG・SVG・DXF・PDF・USDZでの書き出しに対応。アカウント不要で、スキャンは端末内に保存されます。`,
+			shareTitle: `OpenPlan3D Capture — iPhoneのLiDARで間取り図をスキャン`,
+			shareDescription: `LiDARで部屋をスキャンし、編集できる間取り図に変える無料・オープンソースのiPhoneアプリ。アカウント不要で、スキャンは端末内に保存されます。`
 		},
 		hero: {
-			title: `Scan a room.<br>Get a <hl>floor plan.</hl>`,
-			sub: `Point your iPhone at a room and OpenPlan3D Capture builds an editable floor plan in seconds — walls, doors, windows, and furniture detected automatically with LiDAR. Free, open source, no account. Your scans stay on your device.`,
+			title: `部屋をスキャン。<br>すぐに<hl>間取り図。</hl>`,
+			sub: `iPhoneを部屋に向けるだけで、OpenPlan3D Captureが数秒で編集できる間取り図をつくります。壁、ドア、窓、家具はLiDARで自動検出。無料、オープンソース、アカウント不要。スキャンは端末内に保存されます。`,
 			// SHORT: button
-			github: `View on GitHub`,
-			requires: `Requires an iPhone or iPad Pro with a LiDAR sensor. Powered by Apple RoomPlan.`,
-			imageAlt: `OpenPlan3D Capture app home screen showing a Start Scanning button and recent room scans as floor plan thumbnails`
+			github: `GitHubで見る`,
+			requires: `LiDARセンサーを搭載したiPhoneまたはiPad Proが必要です。Apple RoomPlanを使用しています。`,
+			imageAlt: `OpenPlan3D Captureアプリのホーム画面。Start Scanningボタンと、最近スキャンした部屋の間取り図サムネイル`
 		},
 		gallery: {
-			title: `Capture to floor plan, in a few taps`,
-			lead: `Scan, refine, and export — all on your phone. Then open the full plan in OpenPlan3D when you want more room to work.`,
+			title: `数回タップするだけで、スキャンから間取り図まで`,
+			lead: `スキャン、調整、書き出しまで、すべてスマートフォンで。もっと広い画面で作業したくなったら、OpenPlan3Dで間取り図全体を開けます。`,
 			alts: {
-				welcome: `OpenPlan3D Capture welcome screen: Free, open source, no account, with a Start Scanning button`,
-				home: `OpenPlan3D Capture home screen with recent room scans shown as floor plan thumbnails`,
-				editor: `Editing a floor plan in OpenPlan3D Capture — dragging a wall handle with a live 2.10 m dimension label`,
-				view3d: `OpenPlan3D Capture 3D view of a scanned apartment with rooms, walls, and furniture`,
-				export: `OpenPlan3D Capture export screen offering PNG, SVG, DXF, PDF, and USDZ, plus Open in OpenPlan3D`
+				welcome: `OpenPlan3D Captureのウェルカム画面。無料、オープンソース、アカウント不要の案内と、Start Scanningボタン`,
+				home: `OpenPlan3D Captureのホーム画面。最近スキャンした部屋が間取り図のサムネイルで並んでいる`,
+				editor: `OpenPlan3D Captureで間取り図を編集中。壁のハンドルをドラッグすると、2.10 mの寸法ラベルがリアルタイムで表示される`,
+				view3d: `OpenPlan3D Captureの3Dビュー。スキャンしたアパートの部屋、壁、家具`,
+				export: `OpenPlan3D Captureの書き出し画面。PNG、SVG、DXF、PDF、USDZと、Open in OpenPlan3Dの選択肢`
 			}
 		},
 		groups: {
 			scan: {
-				title: `LiDAR room capture, powered by RoomPlan`,
-				desc: `Walk around a room with your iPhone and OpenPlan3D Capture builds the plan as you go. Apple RoomPlan detects walls, doors, windows, and furniture automatically — no manual measuring.`,
-				alt: `OpenPlan3D Capture home screen showing Start Scanning and recent scans: Living Room, Kitchen, Office`,
+				title: `RoomPlanを活用したLiDARでの部屋のスキャン`,
+				desc: `iPhoneを持って部屋を歩くと、OpenPlan3D Captureがその場で間取り図をつくっていきます。壁、ドア、窓、家具はApple RoomPlanが自動で検出するので、手作業の採寸は必要ありません。`,
+				alt: `OpenPlan3D Captureのホーム画面。Start Scanningと、最近のスキャン（Living Room、Kitchen、Office）`,
 				bullets: [
-					`Automatic wall, door, and window detection`,
-					`Furniture recognized and placed for you`,
-					`Accurate real-world dimensions from LiDAR`,
-					`Keep a library of every room you scan`
+					`壁、ドア、窓を自動で検出`,
+					`家具も自動で認識して配置`,
+					`LiDARによる実物どおりの正確な寸法`,
+					`スキャンしたすべての部屋をライブラリに保存`
 				]
 			},
 			edit: {
-				title: `Fine-tune every wall`,
-				desc: `Scans are a starting point, not the finish line. Drag wall handles with live dimensions, split walls, and place doors and windows exactly where you want them.`,
-				alt: `Wall editing in OpenPlan3D Capture with a highlighted interior wall and a 2.10 m dimension label`,
+				title: `壁を1本ずつ微調整`,
+				desc: `スキャンはゴールではなく、出発点です。寸法を見ながら壁のハンドルをドラッグしたり、壁を分割したり、ドアや窓を思いどおりの位置に置いたりできます。`,
+				alt: `OpenPlan3D Captureでの壁の編集。ハイライトされた間仕切り壁と、2.10 mの寸法ラベル`,
 				bullets: [
-					`Drag handles with live, on-screen dimensions`,
-					`Add and edit walls, doors, and windows`,
-					`Split or delete walls with a tap`,
-					`Undo and redo as you refine`
+					`画面上の寸法をリアルタイムで見ながらハンドルをドラッグ`,
+					`壁、ドア、窓の追加と編集`,
+					`タップで壁を分割・削除`,
+					`調整中はいつでも取り消し・やり直し`
 				]
 			},
 			view3d: {
-				title: `See it in 3D, instantly`,
-				desc: `Flip from floor plan to a real-time 3D model of the space. Walls, doors, windows, and furniture appear automatically — rotate to view it from any angle.`,
-				alt: `OpenPlan3D Capture 3D view of a sample apartment with labeled living room and bedroom areas`,
+				title: `すぐに3Dで確認`,
+				desc: `間取り図から、空間のリアルタイム3Dモデルにすぐ切り替え。壁、ドア、窓、家具が自動で表示され、回転させてあらゆる角度から眺められます。`,
+				alt: `OpenPlan3D Captureの3Dビュー。リビングと寝室にラベルが付いたサンプルのアパート`,
 				bullets: [
-					`One tap between 2D floor plan and 3D`,
-					`Furniture and fixtures shown in 3D`,
-					`Drag to rotate and explore the space`,
-					`Per-room areas calculated for you`
+					`タップひとつで2D間取り図と3Dを切り替え`,
+					`家具や設備も3Dで表示`,
+					`ドラッグで回転させて空間を見てまわる`,
+					`部屋ごとの面積を自動で計算`
 				]
 			},
 			export: {
-				title: `Open in OpenPlan3D, or export anywhere`,
-				desc: `Send your scan straight to the OpenPlan3D web editor to keep designing, or export a file to use anywhere — no account needed.`,
-				alt: `Export options in OpenPlan3D Capture: PNG, SVG, DXF, PDF, USDZ, and Open in OpenPlan3D`,
+				title: `OpenPlan3Dで開くことも、自由に書き出すことも`,
+				desc: `スキャンをOpenPlan3DのWebエディターに直接送って設計を続けることも、どこでも使えるファイルとして書き出すこともできます。アカウントは不要です。`,
+				alt: `OpenPlan3D Captureの書き出しオプション：PNG、SVG、DXF、PDF、USDZ、Open in OpenPlan3D`,
 				bullets: [
-					`One-tap handoff to the OpenPlan3D web editor`,
-					`Export to PNG, SVG, DXF, PDF, or USDZ`,
-					`USDZ for AR and Apple Quick Look`,
-					`Files save directly to your device`
+					`タップひとつでOpenPlan3DのWebエディターへ`,
+					`PNG、SVG、DXF、PDF、USDZで書き出し`,
+					`ARやApple Quick Lookに使えるUSDZ`,
+					`ファイルは端末に直接保存`
 				]
 			},
 			privacy: {
-				title: `Free, open source, and private`,
-				desc: `Everything happens on your phone. There is no account to create and no cloud upload — your scans stay on your device unless you choose to export or share them.`,
-				alt: `OpenPlan3D Capture intro screen emphasizing free, open source, and no account`,
+				title: `無料、オープンソース、プライバシーも安心`,
+				desc: `すべての処理はスマートフォンの中で完結します。アカウントの作成もクラウドへのアップロードもなく、書き出したり共有したりしない限り、スキャンは端末から出ません。`,
+				alt: `OpenPlan3D Captureの紹介画面。無料、オープンソース、アカウント不要であることを紹介している`,
 				bullets: [
-					`No signup and no paywall — completely free`,
-					`Scans stay on your device by default`,
-					`Open source, like the rest of OpenPlan3D`,
-					`No ads and no tracking of your designs`
+					`登録も課金もなし。完全無料`,
+					`スキャンは初期設定で端末内に保存`,
+					`OpenPlan3Dのほかの部分と同じくオープンソース`,
+					`広告なし、デザインの追跡もなし`
 				]
 			}
 		},
 		steps: {
-			title: `Three steps, no measuring tape`,
+			title: `3ステップ、メジャーは不要`,
 			scan: {
-				title: `Scan`,
-				desc: `Walk around the room with your iPhone. LiDAR captures the walls, openings, and furniture automatically.`
+				title: `スキャン`,
+				desc: `iPhoneを持って部屋を歩きます。壁、開口部、家具はLiDARが自動で記録します。`
 			},
 			refine: {
-				title: `Refine`,
-				desc: `Adjust walls with live dimensions, tweak doors and windows, and check the layout in 2D or 3D.`
+				title: `調整`,
+				desc: `寸法を見ながら壁を調整し、ドアや窓を微調整して、2Dや3Dでレイアウトを確認します。`
 			},
 			export: {
-				title: `Export or open`,
-				desc: `Send it to the OpenPlan3D editor to keep designing, or export to PNG, SVG, DXF, PDF, or USDZ.`
+				title: `書き出す・開く`,
+				desc: `OpenPlan3Dエディターに送って設計を続けるか、PNG、SVG、DXF、PDF、USDZで書き出します。`
 			}
 		},
 		cta: {
-			title: `Start your next floor plan on iPhone`,
-			body: `Get OpenPlan3D on the App Store to scan and refine your rooms, or start designing in the free web editor.`,
+			title: `次の間取り図は、iPhoneから`,
+			body: `App StoreでOpenPlan3Dを入手して部屋をスキャン・調整するか、無料のWebエディターで設計を始めましょう。`,
 			// SHORT: buttons
-			editor: `Open the Web Editor`,
-			github: `View on GitHub`
+			editor: `Webエディターを開く`,
+			github: `GitHubで見る`
 		}
 	},
 
@@ -657,78 +657,78 @@ const ja: Messages = {
 	// ---------------------------------------------------------------------------------------
 	alternatives: {
 		meta: {
-			title: `Free Floor Plan Software — Alternatives to magicplan, RoomSketcher & More | OpenPlan3D`,
-			description: `OpenPlan3D is a free, open-source alternative to paid floor plan apps like magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp. Compare features, pricing, watermarks, iPhone LiDAR scanning, and DXF export.`,
-			shareTitle: `Free Alternative to magicplan, RoomSketcher, Floorplanner & SketchUp | OpenPlan3D`,
-			shareDescription: `A free, open-source floor plan editor with no subscription, no watermarks, and no account. Compare OpenPlan3D to the popular paid apps.`,
-			twitterTitle: `Free Alternative to magicplan, RoomSketcher, Floorplanner & SketchUp`,
-			twitterDescription: `A free, open-source floor plan editor with no subscription, no watermarks, and no account.`
+			title: `無料の間取り図ソフト — magicplan・RoomSketcherなどの代替 | OpenPlan3D`,
+			description: `OpenPlan3Dは、magicplan、RoomSketcher、Floorplanner、Planner 5D、SketchUpといった有料の間取り図アプリに代わる、無料・オープンソースのツールです。機能、価格、透かし、iPhoneのLiDARスキャン、DXFの書き出しを比較できます。`,
+			shareTitle: `magicplan、RoomSketcher、Floorplanner、SketchUpの無料の代替ツール | OpenPlan3D`,
+			shareDescription: `サブスクリプションも透かしもアカウントも不要な、無料・オープンソースの間取り図エディター。人気の有料アプリとOpenPlan3Dを比較してみましょう。`,
+			twitterTitle: `magicplan、RoomSketcher、Floorplanner、SketchUpの無料の代替ツール`,
+			twitterDescription: `サブスクリプションも透かしもアカウントも不要な、無料・オープンソースの間取り図エディター。`
 		},
 		hero: {
-			pill: `Free & open source · no subscription, no watermarks`,
-			title: `The free alternative to paid floor plan apps`,
-			sub: `magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp all put exports, watermark removal, or CAD formats behind a subscription. OpenPlan3D gives you 2D drawing, 3D visualization, iPhone LiDAR scanning, and DXF export — free and open source.`
+			pill: `無料・オープンソース · サブスクリプションなし、透かしなし`,
+			title: `有料の間取り図アプリに代わる、無料の選択肢`,
+			sub: `magicplan、RoomSketcher、Floorplanner、Planner 5D、SketchUpは、いずれも書き出し、透かしの除去、CAD形式のいずれかをサブスクリプションの対象にしています。OpenPlan3Dなら、2Dの作図、3D表示、iPhoneのLiDARスキャン、DXFの書き出しを無料・オープンソースで利用できます。`
 		},
 		table: {
-			eyebrow: `Side by side`,
-			title: `How OpenPlan3D compares`,
+			eyebrow: `機能を並べて比較`,
+			title: `OpenPlan3Dとの比較`,
 			// {date} is a month and year, already in your language ("July 2026")
-			note: `Based on each product's publicly listed features and pricing as of {date}. Competitors' plans and features change — check their own sites for the latest details.`
+			note: `{date}時点で各製品が公開している機能と価格に基づいています。他社のプランや機能は変更されることがあるため、最新の詳細は各社のサイトでご確認ください。`
 		},
 		more: {
-			title: `Also an alternative to`,
-			body: `Shopping around? OpenPlan3D is a free, open-source alternative people also weigh against other floor plan and home design tools, including:`
+			title: `こんなツールの代わりにも`,
+			body: `ほかのツールと比べていますか？ OpenPlan3Dは無料・オープンソースの代替ツールとして、ほかの間取り図ツールや住宅設計ツールとも比較検討されています。たとえば次のようなツールです。`
 		},
 		vs: {
-			eyebrow: `Alternatives, one by one`,
-			title: `What you get free with OpenPlan3D`,
+			eyebrow: `代替ツールを1つずつ比較`,
+			title: `OpenPlan3Dなら無料で使えるもの`,
 			// {name} is a competitor's product name
-			heading: `OpenPlan3D vs {name}`,
+			heading: `OpenPlan3Dと{name}の比較`,
 			items: {
 				magicplan: {
-					what: `A paid, per-project field app popular for LiDAR/AR room scanning on iPhone.`,
-					angle: `OpenPlan3D Capture also scans rooms with iPhone LiDAR and Apple RoomPlan — free, with no per-project fees and no account. Open the scan in the editor and export DXF, PDF, or SVG at no cost.`
+					what: `プロジェクトごとに課金される有料の現場向けアプリで、iPhoneでのLiDAR/ARによる部屋のスキャンで人気があります。`,
+					angle: `OpenPlan3D Captureも、iPhoneのLiDARとApple RoomPlanで部屋をスキャンできます。無料で、プロジェクトごとの料金もアカウントもありません。スキャンをエディターで開き、DXF、PDF、SVGで無料で書き出せます。`
 				},
 				roomsketcher: {
-					what: `A freemium 2D/3D floor plan tool where the free tier watermarks 3D output and charges per floor-plan render.`,
-					angle: `OpenPlan3D exports 2D and 3D for free with no watermarks and no per-render fees, and the whole editor is open source.`
+					what: `フリーミアム型の2D/3D間取り図ツールで、無料版では3D出力に透かしが入り、間取り図のレンダリングごとに料金がかかります。`,
+					angle: `OpenPlan3Dでは、2Dも3Dも透かしなし、レンダリングごとの料金なしで無料で書き出せます。エディター全体がオープンソースです。`
 				},
 				floorplanner: {
-					what: `A freemium planner whose free plan caps projects and exports low-resolution, watermarked images with no DXF or DWG.`,
-					angle: `OpenPlan3D gives you unlimited plans, full-resolution exports, and free DXF for CAD — no credits or subscription.`
+					what: `フリーミアム型のプランナーで、無料プランではプロジェクト数に上限があり、書き出せるのは透かし入りの低解像度画像のみで、DXFやDWGには対応していません。`,
+					angle: `OpenPlan3Dなら、間取り図は無制限、フル解像度で書き出せ、CAD向けのDXFも無料。クレジットもサブスクリプションも不要です。`
 				},
 				planner5d: {
-					what: `A freemium home-design app that watermarks free renders and limits the furniture catalog.`,
-					angle: `OpenPlan3D has no watermarks, 140+ free furniture models plus GLB/glTF import, and open-source code.`
+					what: `フリーミアム型の住宅設計アプリで、無料のレンダリングには透かしが入り、家具カタログも制限されています。`,
+					angle: `OpenPlan3Dは透かしなし。140種類以上の家具モデルを無料で使え、GLB/glTFの読み込みにも対応し、コードはオープンソースです。`
 				},
 				sketchup: {
-					what: `A general-purpose 3D modeler; the free web version blocks CAD (DWG/DXF) import/export and commercial use, and SketchUp Pro is a paid subscription.`,
-					angle: `OpenPlan3D is purpose-built for floor plans, runs free in the browser, and exports DXF for CAD without a Pro plan.`
+					what: `汎用の3Dモデリングソフトです。無料のWeb版ではCAD（DWG/DXF）の読み込み・書き出しと商用利用ができず、SketchUp Proは有料のサブスクリプションです。`,
+					angle: `OpenPlan3Dは間取り図のために設計されたツールで、ブラウザで無料で動作し、ProプランなしでCAD向けのDXFを書き出せます。`
 				}
 			}
 		},
 		faq: {
-			title: `Free alternative questions`,
+			title: `無料の代替ツールに関する質問`,
 			items: {
 				magicplan: {
-					q: `What is the best free alternative to magicplan?`,
-					a: `OpenPlan3D is a free, open-source alternative to magicplan. Its companion app, OpenPlan3D Capture, scans rooms with iPhone LiDAR and Apple RoomPlan — like magicplan — but with no per-project fees, no subscription, and no account.`
+					q: `magicplanの無料の代替ツールで、いちばんおすすめは？`,
+					a: `OpenPlan3Dは、magicplanに代わる無料・オープンソースのツールです。連携アプリのOpenPlan3D Captureは、magicplanと同じようにiPhoneのLiDARとApple RoomPlanで部屋をスキャンしますが、プロジェクトごとの料金もサブスクリプションもアカウントもありません。`
 				},
 				watermarks: {
-					q: `Is there a free floor plan tool without watermarks?`,
-					a: `Yes. OpenPlan3D exports floor plans as PNG, SVG, DXF, and PDF with no watermarks and no paid tier, unlike the free plans of RoomSketcher, Floorplanner, and Planner 5D.`
+					q: `透かしが入らない無料の間取り図ツールはありますか？`,
+					a: `はい。OpenPlan3Dは、間取り図をPNG、SVG、DXF、PDFで透かしなしで書き出せ、有料プランもありません。RoomSketcher、Floorplanner、Planner 5Dの無料プランとは異なります。`
 				},
 				dxf: {
-					q: `Which free floor plan software can export DXF for AutoCAD?`,
-					a: `OpenPlan3D exports DXF for free. Most alternatives — including Floorplanner and SketchUp — only offer DXF or DWG export on a paid plan.`
+					q: `AutoCAD用のDXFを書き出せる無料の間取り図ソフトは？`,
+					a: `OpenPlan3DはDXFを無料で書き出せます。FloorplannerやSketchUpをはじめ、ほとんどの代替ツールでは、DXFやDWGの書き出しは有料プランでのみ提供されています。`
 				}
 			}
 		},
 		cta: {
-			title: `Switch to free — no account needed`,
-			body: `Open the editor in your browser and start designing right now.`,
+			title: `無料のツールに乗り換えよう。アカウントは不要`,
+			body: `ブラウザでエディターを開いて、いますぐ設計を始めましょう。`,
 			// SHORT: button
-			features: `See all features`
+			features: `すべての機能を見る`
 		}
 	},
 
@@ -746,195 +746,195 @@ const ja: Messages = {
 	// ---------------------------------------------------------------------------------------
 	help: {
 		meta: {
-			title: `Help: Floors, Stairs & 3D View | OpenPlan3D`,
-			description: `How to see inside your rooms in 3D, scan and combine several floors, set floor heights for basements and split-levels, and add stairs, landings and stairwell openings in OpenPlan3D.`,
-			shareTitle: `OpenPlan3D Help: Floors, Stairs & 3D View`,
-			shareDescription: `Step-by-step answers for multi-floor houses, basements, split-levels, stairs and the 3D view.`
+			title: `ヘルプ：階・階段・3Dビュー | OpenPlan3D`,
+			description: `OpenPlan3Dで、3Dで部屋の中をのぞく方法、複数の階をスキャンしてまとめる方法、地下やスキップフロアの床高の設定、階段・踊り場・吹き抜けの追加方法を説明します。`,
+			shareTitle: `OpenPlan3Dヘルプ：階・階段・3Dビュー`,
+			shareDescription: `複数階の家、地下、スキップフロア、階段、3Dビューについての手順つきの回答。`
 		},
 		hero: {
-			pill: `Help & FAQ`,
-			title: `Floors, stairs and the 3D view`,
-			sub: `Step-by-step answers for seeing inside your rooms in 3D, putting several floors in one plan, and connecting them with stairs.`
+			pill: `ヘルプとよくある質問`,
+			title: `階、階段、3Dビュー`,
+			sub: `3Dで部屋の中をのぞく方法、複数の階を1つの間取り図にまとめる方法、階段で階をつなぐ方法を、手順を追って説明します。`
 		},
 		// Accessible name of the table of contents
-		toc: `On this page`,
+		toc: `このページの内容`,
 		sections: {
-			'3d-view': `Seeing inside your rooms in 3D`,
-			floors: `Houses with more than one floor`,
-			stairs: `Stairs`
+			'3d-view': `3Dで部屋の中をのぞく`,
+			floors: `2階建て以上の家`,
+			stairs: `階段`
 		},
 		answers: {
 			ceiling: {
-				q: `Why is a ceiling blocking my view in 3D?`,
-				a: `OpenPlan3D scans and 3D views have no ceiling: rooms are open at the top like a dollhouse, so you can look straight down into them. If a ceiling covers your rooms, you are most likely looking at a 3D mesh from another scanning app, or another floor is drawn on top of the one you want.`,
+				q: `3Dで天井が邪魔をして部屋が見えないのはなぜですか？`,
+				a: `OpenPlan3Dのスキャンと3Dビューには天井がありません。部屋はドールハウスのように上が開いていて、真上からのぞき込めます。部屋が天井でふさがれている場合は、ほかのスキャンアプリで作成した3Dメッシュを見ているか、目的の階の上に別の階が描画されている可能性が高いです。`,
 				body: [
 					{
-						p: `Scans made with the OpenPlan3D iPhone app record walls, doors, windows and furniture, not the ceiling. Both 3D views show your rooms open at the top like a dollhouse:`
+						p: `OpenPlan3DのiPhoneアプリでスキャンすると、壁、ドア、窓、家具が記録されますが、天井は記録されません。どちらの3Dビューでも、部屋はドールハウスのように上が開いた状態で表示されます。`
 					},
 					{
 						ul: [
-							`<b>On iPhone:</b> on the scan's review screen, switch to 3D and drag upward to tilt the view and look down into the rooms.`,
-							`<b>In the web editor:</b> click <b>3D</b> at the top, then drag to orbit and scroll to zoom. <b>{ui.topDownView}</b> (top right of the 3D view) looks straight down, and <b>{ui.wallsTransparent}</b> lets you see through the walls.`
+							`<b>iPhoneの場合：</b>スキャンの確認画面で3Dに切り替え、上方向にドラッグして視点を傾けると、部屋の中を見下ろせます。`,
+							`<b>Webエディターの場合：</b>上部の<b>3D</b>をクリックし、ドラッグで回転、スクロールでズームします。3Dビュー右上の<b>「{ui.topDownView}」</b>を使うと真上から見下ろせ、<b>「{ui.wallsTransparent}」</b>を使うと壁の向こうが透けて見えます。`
 						]
 					},
-					{ p: `If something still covers your rooms, it's usually one of these:` },
+					{ p: `それでも何かが部屋を覆っている場合、原因はたいてい次のいずれかです。` },
 					{
 						ul: [
-							`<b>Another floor is on top.</b> With <b>{ui.allFloorsStacked}</b> on, the floors above the one you're editing are drawn too, and with <b>{ui.otherFloors}</b> set to <b>{ui.solid}</b> they hide it. Set {ui.otherFloors} to <b>{ui.translucent}</b>, or switch back to <b>{ui.activeFloorOnly}</b>.`,
-							`<b>It's a mesh scan from another app.</b> Apps that capture a textured 3D mesh record everything the camera saw, including the ceiling, and OpenPlan3D can't cut a ceiling out of an imported 3D model. Scan the rooms with the OpenPlan3D app's <b>{ios.startScanning}</b> instead, or trim the ceiling off in the app that made the mesh.`,
-							`<b>The camera is inside a room.</b> If you zoom in until the camera is below ceiling height, you see the room's ceiling from underneath. Zoom out, or use {ui.topDownView}.`
+							`<b>別の階が上に重なっている。</b><b>「{ui.allFloorsStacked}」</b>がオンのときは、編集中の階より上の階も描画されます。さらに<b>「{ui.otherFloors}」</b>が<b>「{ui.solid}」</b>になっていると、上の階で隠れてしまいます。「{ui.otherFloors}」を<b>「{ui.translucent}」</b>にするか、<b>「{ui.activeFloorOnly}」</b>に戻してください。`,
+							`<b>ほかのアプリで作成したメッシュスキャンである。</b>テクスチャ付きの3Dメッシュを記録するアプリは、天井も含めてカメラに写ったものをすべて記録します。OpenPlan3Dでは、読み込んだ3Dモデルから天井を切り取ることはできません。OpenPlan3Dアプリの<b>「{ios.startScanning}」</b>で部屋をスキャンし直すか、メッシュを作成したアプリで天井を取り除いてください。`,
+							`<b>カメラが部屋の中に入っている。</b>カメラが天井より低い位置に来るまでズームインすると、部屋の天井を下から見ることになります。ズームアウトするか、「{ui.topDownView}」を使ってください。`
 						]
 					}
 				]
 			},
 			'scan-floors': {
-				q: `Can I scan a house with several floors, or do I need separate projects?`,
-				a: `Scan each floor as its own scan on the iPhone. Each scan makes a 2D floor plan by itself; to see the whole house in 3D, combine the scans as floors of one plan in the web editor.`,
+				q: `複数の階がある家をスキャンできますか？ それとも階ごとに別のプロジェクトが必要ですか？`,
+				a: `iPhoneでは、階ごとに別々のスキャンを行います。スキャン1つで、その階の2D間取り図ができます。家全体を3Dで見るには、Webエディターでそれらのスキャンを1つの間取り図の各階としてまとめます。`,
 				body: [
 					{
-						p: `The iPhone app scans one floor at a time: walk one floor, tap {ios.finish}, then start a new scan for the next floor. You don't need to scan the stairs.`
+						p: `iPhoneアプリでは、一度に1つの階をスキャンします。1つの階を歩いてまわったら「{ios.finish}」をタップし、次の階は新しいスキャンを始めます。階段をスキャンする必要はありません。`
 					},
 					{
 						ul: [
-							`<b>Separate scans</b> are all you need for a 2D floor plan of each level.`,
-							`<b>One plan with several floors</b> gives you a 3D model of the whole house, with each floor at its real height and stairs between them. Build it in the web editor, as described in the next answer.`
+							`<b>別々のスキャン</b>だけで、各階の2D間取り図は作成できます。`,
+							`<b>複数の階を1つの間取り図にまとめる</b>と、各階が実際の高さに置かれ、階段でつながった家全体の3Dモデルになります。作成はWebエディターで行います。手順は次の回答で説明します。`
 						]
 					}
 				]
 			},
 			'combine-scans': {
-				q: `How do I combine scans of different floors into one plan?`,
-				a: `Open one floor’s scan in the web editor, add a floor above or below it for each other level, then import each other scan onto its floor with {ui.importRoomPlan} → {ui.addToThisPlan}.`,
+				q: `異なる階のスキャンを1つの間取り図にまとめるには？`,
+				a: `いずれか1つの階のスキャンをWebエディターで開き、ほかの階の数だけ上または下に階を追加します。続いて、ほかのスキャンをそれぞれ「{ui.importRoomPlan}」→「{ui.addToThisPlan}」で該当する階に読み込みます。`,
 				body: [
 					{
 						ol: [
-							`<b>Open one floor's scan</b>, such as the main level, in the web editor with <b>{ios.sendToOpenPlan3D}</b> on the iPhone. It becomes the plan's {ui.groundFloor}.`,
-							`<b>Add the other floors.</b> Click <b>+</b> next to the floor name at the top of the editor. Choose <b>{ui.emptyFloor}</b> under <b>{ui.addTopFloor}</b> for each level above, or under <b>{ui.addFloorBelow}</b> for each level underneath, such as a basement. To give a floor your own name, click the pencil next to the floor name.`,
-							`<b>Export the other scans from the iPhone.</b> For each other floor's scan, tap <b>{ios.export}</b> on its review screen, choose <b>{ios.exportEditablePlan}</b>, and save or AirDrop the file to your computer.`,
-							`<b>Import each scan onto its floor.</b> In the editor's {ui.build} panel, click <b>{ui.importRoomPlan}</b> and choose the file. Select <b>{ui.addToThisPlan}</b>, pick the floor it belongs on under <b>{ui.floor}</b>, and click <b>{ui.import}</b>.`,
-							`<b>Line it up.</b> The scan arrives selected, so drag or rotate it into place. To see the floor below as a guide while you do, open <b>{ui.layers}</b> at the bottom of the 2D plan and turn on <b>{ui.floorBelow}</b>.`,
-							`<b>Set each floor's height</b>, as described in the next answer.`
+							`<b>1つの階のスキャンを開きます。</b>メインの階などのスキャンを、iPhoneの<b>「{ios.sendToOpenPlan3D}」</b>を使ってWebエディターで開きます。これが間取り図の最初の階「{ui.groundFloor}」になります。`,
+							`<b>ほかの階を追加します。</b>エディター上部の階の名前の横にある<b>+</b>をクリックします。上の階は<b>「{ui.addTopFloor}」</b>から、地下など下の階は<b>「{ui.addFloorBelow}」</b>から、それぞれ1階分ずつ<b>「{ui.emptyFloor}」</b>を選びます。階に好きな名前を付けるには、階の名前の横にある鉛筆アイコンをクリックします。`,
+							`<b>ほかのスキャンをiPhoneから書き出します。</b>ほかの階のスキャンごとに、確認画面で<b>「{ios.export}」</b>をタップし、<b>「{ios.exportEditablePlan}」</b>を選んで、ファイルを保存するかAirDropでパソコンに送ります。`,
+							`<b>各スキャンを該当する階に読み込みます。</b>エディターの「{ui.build}」パネルで<b>「{ui.importRoomPlan}」</b>をクリックし、ファイルを選びます。<b>「{ui.addToThisPlan}」</b>を選択し、<b>「{ui.floor}」</b>で読み込み先の階を選んで、<b>「{ui.import}」</b>をクリックします。`,
+							`<b>位置を合わせます。</b>読み込んだスキャンは選択された状態になっているので、ドラッグや回転で正しい位置に合わせます。下の階を目安として表示するには、2D間取り図の下部にある<b>「{ui.layers}」</b>を開き、<b>「{ui.floorBelow}」</b>をオンにします。`,
+							`<b>各階の高さを設定します。</b>手順は下の回答で説明します。`
 						]
 					},
 					{
-						p: `If a scan ends up on the wrong floor, <link-move-to-floor>move it</link-move-to-floor> instead of importing it again.`
+						p: `スキャンが違う階に入ってしまった場合は、読み込み直さずに<link-move-to-floor>別の階へ移動</link-move-to-floor>できます。`
 					}
 				]
 			},
 			'move-to-floor': {
-				q: `How do I move walls or furniture to another floor?`,
-				a: `Select what you want to move, click the layers button in the toolbar above the selection, and choose {ui.moveTo} and the floor. Everything keeps its position, and walls take their doors and windows with them.`,
+				q: `壁や家具を別の階に移すには？`,
+				a: `移したいものを選択し、選択範囲の上のツールバーにあるレイヤーボタン（{ui.moveTo}）をクリックして、移動先の階を選びます。位置はそのまま保たれ、壁はドアや窓ごと移動します。`,
 				body: [
 					{
 						ol: [
-							`<b>Select it:</b> click an item, drag a box around several, or press Ctrl+A (⌘A on a Mac) to select everything on the floor. A scan you just imported is already selected.`,
-							`<b>Move it:</b> click the layers button in the toolbar above the selection and choose <b>{ui.moveTo}</b> the floor you want. The editor switches to that floor with the moved items still selected.`
+							`<b>選択します：</b>アイテムをクリックするか、ドラッグで複数を囲むか、Ctrl+A（Macでは⌘A）でその階のすべてを選択します。読み込んだばかりのスキャンは、すでに選択された状態です。`,
+							`<b>移動します：</b>選択範囲の上のツールバーにあるレイヤーボタン<b>「{ui.moveTo}」</b>をクリックし、メニューから「（階の名前）へ移動」で移動先の階を選びます。エディターがその階に切り替わり、移動したアイテムは選択されたままになります。`
 						]
 					},
 					{
-						p: `Everything keeps its exact position, so walls stay lined up with the floors above and below:`
+						p: `すべてが元の位置をそのまま保つので、壁は上下の階とずれません。`
 					},
 					{
 						ul: [
-							`<b>Walls</b> take their doors and windows with them.`,
-							`<b>A named room</b> moves when all of its walls do.`,
-							`<b>Undo</b> puts everything back in one step.`
+							`<b>壁</b>は、ドアや窓ごと移動します。`,
+							`<b>名前の付いた部屋</b>は、その壁がすべて移動すると一緒に移動します。`,
+							`<b>取り消し</b>を使えば、1回の操作ですべて元に戻ります。`
 						]
 					},
-					{ p: `The button only appears when the plan has more than one floor.` }
+					{ p: `このボタンは、間取り図に2つ以上の階があるときだけ表示されます。` }
 				]
 			},
 			'floor-heights': {
-				q: `How do I set floor heights, or add a basement?`,
-				a: `Open {ui.settings}, then the {ui.project} tab, and enter each floor’s elevation in centimetres under {ui.floorElevations}. Negative values place a floor below ground.`,
+				q: `各階の高さを設定したり、地下を追加したりするには？`,
+				a: `「{ui.settings}」を開いて「{ui.project}」タブを選び、「{ui.floorElevations}」で各階の高さをセンチメートル単位で入力します。マイナスの値を入れると、その階は地面より下になります。`,
 				body: [
 					{
-						p: `Click the gear icon at the top of the editor to open <b>{ui.settings}</b>, then the <b>{ui.project}</b> tab. Under <b>{ui.floorElevations}</b>, enter each floor's height above ground in centimetres (1 ft ≈ 30.5 cm). Floors start 300 cm apart.`
+						p: `エディター上部の歯車アイコンをクリックして<b>「{ui.settings}」</b>を開き、<b>「{ui.project}」</b>タブを選びます。<b>「{ui.floorElevations}」</b>で、各階の地面からの高さをセンチメートル単位で入力します（1 ft ≈ 30.5 cm）。初期設定では、各階は300 cm間隔で配置されます。`
 					},
 					{
 						ul: [
-							`<b>A basement</b> added with <b>{ui.addFloorBelow}</b> starts 300 cm under the lowest floor, so at −300 under a ground floor at 0. Change it to your real depth, for example −280.`,
-							`<b>Floors keep their order:</b> {ui.addFloorBelow} goes under the lowest floor and {ui.addTopFloor} goes above the highest. Keep each floor's elevation higher than the one below it.`,
-							`<b>A good way to measure:</b> count the steps between two floors and multiply by the step height. That's usually about 18 cm (7 in), so 15 steps is about 270 cm.`
+							`<b>地下：</b><b>「{ui.addFloorBelow}」</b>で追加した階は、いちばん下の階の300 cm下に置かれます。つまり、1階が0なら−300です。実際の深さ、たとえば−280などに変更してください。`,
+							`<b>階の順序は保たれます：</b>「{ui.addFloorBelow}」はいちばん下の階のさらに下に、「{ui.addTopFloor}」はいちばん上の階のさらに上に追加されます。各階の高さは、すぐ下の階より高くしてください。`,
+							`<b>測り方のコツ：</b>2つの階の間の段数を数え、1段の高さを掛けます。1段はふつう約18 cm（7 in）なので、15段なら約270 cmです。`
 						]
 					}
 				]
 			},
 			'split-level': {
-				q: `How do I model a split-level house, or an entry between two floors?`,
-				a: `Make the in-between level its own floor, with an elevation between the floors above and below it, then add a stair up and a stair down from it.`,
+				q: `スキップフロアの家や、2つの階の間にある玄関はどうモデリングしますか？`,
+				a: `中間の階を独立した階にし、その高さを上下の階の間に設定します。そこから上りの階段と下りの階段を1つずつ追加します。`,
 				body: [
 					{
-						p: `Treat each level you can stand on as its own floor, and name each one with the pencil next to the floor name. For example, a daylight basement, a front entry halfway up, and an upstairs living area become three floors:`
+						p: `立つことのできる高さごとに、それぞれを独立した階として扱い、階の名前の横にある鉛筆アイコンで名前を付けます。たとえば、半地下の階、半階上がった正面玄関、上階の居住スペースは、次の3つの階になります。`
 					},
 					{
 						ul: [
-							`<b>Basement:</b> at elevation 0.`,
-							`<b>Entry:</b> at about 140 cm, or wherever your steps say.`,
-							`<b>Upstairs:</b> at about 280 cm.`
+							`<b>地下：</b>高さ0。`,
+							`<b>玄関：</b>約140 cm、または階段の段数から求めた高さ。`,
+							`<b>上階：</b>約280 cm。`
 						]
 					},
 					{
-						p: `A small level like an entry can be just its own walls. On the entry floor, add one stair going <b>{ui.up}</b> to the living area and one going <b>{ui.down}</b> to the basement. Each stair automatically reaches the floor it leads to (see the next section).`
+						p: `玄関のような小さな階は、その階の壁だけで構いません。玄関の階に、居住スペースへの<b>「{ui.up}」</b>の階段と、地下への<b>「{ui.down}」</b>の階段を1つずつ追加します。それぞれの階段は、行き先の階まで自動で届きます（次のセクションを参照）。`
 					}
 				]
 			},
 			'add-stairs': {
-				q: `How do I add stairs between floors?`,
-				a: `In the {ui.build} panel choose {ui.addStairs} and click the plan. In {ui.stairProperties}, pick the shape, number of risers and direction. An {ui.up} stair climbs to the floor above and a {ui.down} stair descends to the floor below, at whatever height those floors are.`,
+				q: `階と階の間に階段を追加するには？`,
+				a: `「{ui.build}」パネルで「{ui.addStairs}」を選び、間取り図をクリックします。「{ui.stairProperties}」で形状、段数、方向を選びます。「{ui.up}」の階段は上の階へ、「{ui.down}」の階段は下の階へ、それらの階がどの高さにあってもつながります。`,
 				body: [
 					{
 						ol: [
-							`<b>Place it:</b> in the {ui.build} panel, choose <b>{ui.addStairs}</b> and click the plan where the stairs start.`,
-							`<b>Set it up:</b> select the stairs to open <b>{ui.stairProperties}</b>. Choose the shape (<b>{ui.straight}</b>, <b>{ui.lShaped}</b>, <b>{ui.uShaped}</b> or <b>{ui.spiral}</b>) and the number of <b>{ui.risers}</b>, then drag and rotate the stairs into place.`,
-							`<b>Pick a direction:</b> an <b>{ui.up}</b> stair climbs from its floor to the next floor above. A <b>{ui.down}</b> stair descends from its floor to the floor below. You don't set a height: the stairs span the gap between the two floors' elevations.`
+							`<b>配置します：</b>「{ui.build}」パネルで<b>「{ui.addStairs}」</b>を選び、間取り図上で階段を始めたい位置をクリックします。`,
+							`<b>設定します：</b>階段を選択すると<b>「{ui.stairProperties}」</b>が開きます。形状（<b>「{ui.straight}」</b>、<b>「{ui.lShaped}」</b>、<b>「{ui.uShaped}」</b>、<b>「{ui.spiral}」</b>）と<b>「{ui.risers}」</b>を選んだら、ドラッグや回転で階段を正しい位置に合わせます。`,
+							`<b>方向を選びます：</b><b>「{ui.up}」</b>の階段は、その階からすぐ上の階へ上がります。<b>「{ui.down}」</b>の階段は、その階からすぐ下の階へ下ります。高さを設定する必要はありません。階段は2つの階の高さの差を自動でつなぎます。`
 						]
 					},
 					{
-						p: `You only need each flight once, on the floor at either end. If your plans show it on both floors ({ui.up} below, {ui.down} above, in the same spot), the two line up as one flight in 3D.`
+						p: `階段は、両端のどちらかの階に1回だけ配置すれば十分です。両方の階に配置した場合（下の階に「{ui.up}」、上の階に「{ui.down}」を同じ位置に）、3Dでは2つが重なって1本の階段になります。`
 					}
 				]
 			},
 			landings: {
-				q: `Can stairs have a landing?`,
-				a: `L-shaped and U-shaped stairs include a landing where they turn. For a landing you can walk off, like a split-level entry, make that level its own floor.`,
+				q: `階段に踊り場を付けられますか？`,
+				a: `L字型とU字型の階段には、曲がる位置に踊り場が含まれます。スキップフロアの玄関のように、そこから歩いて出られる踊り場をつくるには、その高さを独立した階にします。`,
 				body: [
 					{
 						ul: [
-							`<b>A landing where the stairs turn:</b> choose <b>{ui.lShaped}</b> or <b>{ui.uShaped}</b> in {ui.stairProperties}. The landing is part of the stair.`,
-							`<b>A landing you can walk off</b>, such as an entry or a half-level between two floors: make it its own floor at its own elevation. Then add a stair from it up to the floor above and one down to the floor below, as in <link-split-level>split-level houses</link-split-level>.`
+							`<b>階段が曲がる位置の踊り場：</b>「{ui.stairProperties}」で<b>「{ui.lShaped}」</b>または<b>「{ui.uShaped}」</b>を選びます。踊り場は階段の一部になります。`,
+							`<b>そこから歩いて出られる踊り場</b>（玄関や、2つの階の間の中間階など）：独自の高さをもつ独立した階にします。そのうえで、<link-split-level>スキップフロアの家</link-split-level>と同じように、そこから上の階への階段と、下の階への階段を1つずつ追加します。`
 						]
 					}
 				]
 			},
 			stairwell: {
-				q: `How do I make a stairwell opening and see the stairs between floors in 3D?`,
-				a: `On the upper floor, enclose the opening with walls, select that room and turn on {ui.openToFloorBelow}. In 3D, {ui.allFloorsStacked} shows the stairs running between floors, and {ui.activeFloorOnly} shows the stair below through the opening.`,
+				q: `吹き抜けをつくり、階と階の間の階段を3Dで見るには？`,
+				a: `上の階で開口部を壁で囲み、その部屋を選択して「{ui.openToFloorBelow}」をオンにします。3Dでは、「{ui.allFloorsStacked}」で階の間を通る階段が表示され、「{ui.activeFloorOnly}」では開口部から下の階の階段が見えます。`,
 				body: [
 					{
 						ol: [
-							`<b>Enclose the opening:</b> on the upper floor, draw walls around the opening over the stairs. Lower their height in {ui.wallProperties} if you want railings instead of full walls.`,
-							`<b>Remove the floor:</b> click inside that space to select the room, then turn on <b>{ui.openToFloorBelow}</b>. This removes the floor there and leaves it out of the floor area.`,
+							`<b>開口部を囲みます：</b>上の階で、階段の上にあたる開口部のまわりに壁を描きます。壁ではなく手すりにしたい場合は、「{ui.wallProperties}」で壁の高さを低くします。`,
+							`<b>床を取り除きます：</b>その空間の内側をクリックして部屋を選択し、<b>「{ui.openToFloorBelow}」</b>をオンにします。その部分の床がなくなり、床面積からも除外されます。`,
 							{
-								text: `<b>Check it in 3D:</b> click the layers button at the top right of the 3D view.`,
+								text: `<b>3Dで確認します：</b>3Dビュー右上のレイヤーボタンをクリックします。`,
 								ul: [
-									`<b>{ui.allFloorsStacked}</b> draws every floor at its height, with the stairs between them.`,
-									`<b>{ui.activeFloorOnly}</b> shows the floor you're on, and you can still look down through the opening at the stairs below.`
+									`<b>「{ui.allFloorsStacked}」</b>では、すべての階がそれぞれの高さに描画され、その間に階段が表示されます。`,
+									`<b>「{ui.activeFloorOnly}」</b>では、表示中の階だけが表示されますが、開口部から下の階段を見下ろすこともできます。`
 								]
 							}
 						]
 					},
 					{
-						p: `On iPhone, the same setting is in the room's properties: <b>{ios.openToFloorBelow}</b>.`
+						p: `iPhoneでは、同じ設定が部屋のプロパティにあります：<b>「{ios.openToFloorBelow}」</b>。`
 					}
 				]
 			}
 		},
 		// <github> links to the issue tracker, <faq> to the FAQ on the home page
-		more: `Still stuck? Ask on <github>GitHub</github>, or see the <faq>general FAQ</faq>.`,
+		more: `解決しない場合は、<github>GitHub</github>で質問するか、<faq>よくある質問</faq>をご覧ください。`,
 		cta: {
-			title: `Try it in your browser`,
-			body: `Free, open source, no signup.`
+			title: `ブラウザで試してみる`,
+			body: `無料、オープンソース、登録不要。`
 		}
 	},
 
@@ -943,44 +943,44 @@ const ja: Messages = {
 	// ---------------------------------------------------------------------------------------
 	about: {
 		meta: {
-			title: `About OpenPlan3D | Free Open Source Home Design Tool`,
-			description: `OpenPlan3D is a free, open source floor plan editor built by Laan Labs. Design homes in 2D and 3D with LiDAR room scanning support. No account required, no paywalls.`
+			title: `OpenPlan3Dについて | 無料・オープンソースの住宅設計ツール`,
+			description: `OpenPlan3Dは、Laan Labsが開発する無料・オープンソースの間取り図エディターです。LiDARによる部屋のスキャンにも対応し、2Dと3Dで住まいを設計できます。アカウント不要、有料機能もありません。`
 		},
 		hero: {
 			// <hl> is shown in the accent colour
-			title: `About <hl>OpenPlan3D</hl>`,
-			sub: `Floor planning tools should be free, fast, and work everywhere.`
+			title: `<hl>OpenPlan3D</hl>について`,
+			sub: `間取り図づくりのツールは、無料で、速く、どこでも使えるべきだと考えています。`
 		},
 		vision: {
-			title: `The Vision`,
-			p1: `OpenPlan3D started from a simple idea: everyone should have access to a powerful, easy-to-use floor plan editor — without paying for expensive software or creating yet another account.`,
-			p2: `Whether you're rearranging your living room, planning a renovation, or designing a new home from scratch, OpenPlan3D gives you professional-grade tools right in your browser. Draw in 2D, visualize in 3D, furnish with real models, and export in any format you need.`
+			title: `私たちのビジョン`,
+			p1: `OpenPlan3Dの出発点は、シンプルな考えでした。高価なソフトにお金を払うことも、またひとつアカウントを増やすこともなく、誰もが本格的で使いやすい間取り図エディターを使えるようにしたい、ということです。`,
+			p2: `リビングの模様替えでも、リフォームの計画でも、新しい家をゼロから設計する場合でも、OpenPlan3Dはプロ並みのツールをブラウザでそのまま提供します。2Dで描き、3Dで確かめ、実物の家具モデルを置き、必要な形式で書き出せます。`
 		},
 		free: {
-			title: `Completely Free, No Catches`,
-			p1: `OpenPlan3D is <b>100% free</b>. There's no premium tier, no paywalls, no feature gating, and no signup required. Every feature is available to everyone, always.`,
-			p2: `We believe design tools should be accessible to everyone — whether you're a homeowner sketching ideas, a student learning interior design, or a professional creating client presentations.`
+			title: `完全無料、条件なし`,
+			p1: `OpenPlan3Dは<b>完全無料</b>です。有料プランも、課金の壁も、機能の制限もなく、登録も必要ありません。すべての機能を、誰でも、いつでも使えます。`,
+			p2: `アイデアをスケッチする住まい手の方にも、インテリアデザインを学ぶ学生にも、お客様向けのプレゼンテーションをつくるプロにも、設計ツールは誰にでも開かれているべきだと私たちは考えています。`
 		},
 		openSource: {
-			title: `Open Source`,
-			body: `The floor plan editor is fully open source and available on GitHub. We welcome contributions, feedback, and feature requests from the community. Inspect the code, fork it, build on it.`,
+			title: `オープンソース`,
+			body: `間取り図エディターは完全なオープンソースで、GitHubで公開しています。コミュニティからの貢献、フィードバック、機能のリクエストを歓迎します。コードを読むのも、フォークするのも、それをもとに開発するのも自由です。`,
 			// {repo} is the repository name "theLodgeBots/open3dFloorplan"
-			link: `View on GitHub — {repo}`
+			link: `GitHubで見る — {repo}`
 		},
 		builtBy: {
-			title: `Built by Laan Labs`,
-			p1: `Laan Labs is a small, independent studio focused on building useful tools for creative people. We believe in open-source software and making powerful tools accessible to everyone.`,
-			p2: `OpenPlan3D is built with modern web technologies — SvelteKit, Three.js, and a lot of care for the details that matter.`
+			title: `開発：Laan Labs`,
+			p1: `Laan Labsは、クリエイティブな人のための役立つツールづくりに取り組む、小さな独立系スタジオです。私たちはオープンソースソフトウェアの力を信じ、本格的なツールを誰もが使えるようにすることを目指しています。`,
+			p2: `OpenPlan3Dは、SvelteKitやThree.jsといったモダンなWeb技術を使い、大切な細部に心を配ってつくられています。`
 		},
 		otherApps: {
-			title: `Our Other Apps`,
-			body: `OpenPlan3D is part of a family of free tools we build on the same principles — no subscription, no account, and open source wherever we can. OpenKitchen3D, OpenLandscape3D and OpenCatio3D exchange plans with OpenPlan3D directly.`
+			title: `ほかのアプリ`,
+			body: `OpenPlan3Dは、同じ考え方でつくっている無料ツールのファミリーの一員です。サブスクリプションもアカウントもなく、できる限りオープンソースで提供しています。OpenKitchen3D、OpenLandscape3D、OpenCatio3Dは、OpenPlan3Dと間取り図を直接やり取りできます。`
 		},
 		cta: {
-			title: `Start planning today`,
-			body: `Free, open source, no signup. Just open and start designing.`,
+			title: `さっそく計画を始めましょう`,
+			body: `無料、オープンソース、登録不要。開いてすぐにデザインを始められます。`,
 			// SHORT: button
-			source: `View Source Code`
+			source: `ソースコードを見る`
 		}
 	},
 
@@ -990,91 +990,91 @@ const ja: Messages = {
 	// ---------------------------------------------------------------------------------------
 	privacy: {
 		meta: {
-			title: `Privacy Policy | OpenPlan3D`,
-			description: `OpenPlan3D privacy policy. Learn what data we collect (almost none), how we use it, and your rights. No accounts, no selling data, no tracking you across the web.`,
-			shareDescription: `OpenPlan3D privacy policy. Learn what data we collect (almost none), how we use it, and your rights.`
+			title: `プライバシーポリシー | OpenPlan3D`,
+			description: `OpenPlan3Dのプライバシーポリシー。当社が収集するデータ（ほとんどありません）、その利用方法、お客様の権利について説明します。アカウントなし、データの販売なし、Web上でのお客様の追跡もありません。`,
+			shareDescription: `OpenPlan3Dのプライバシーポリシー。当社が収集するデータ（ほとんどありません）、その利用方法、お客様の権利について説明します。`
 		},
 		// Shown only on the translated versions, not in English. <english> links to the English policy.
-		authoritative: `This translation is provided for convenience. The <english>English version</english> of this policy is the authoritative one.`,
+		authoritative: `この翻訳は便宜上提供するものです。本ポリシーは<english>英語版</english>を正本とします。`,
 		hero: {
 			// <hl> is shown in the accent colour
-			title: `Privacy <hl>Policy</hl>`,
-			sub: `We collect as little as possible, never sell your data, and don't require an account. Here are the details.`,
+			title: `プライバシー<hl>ポリシー</hl>`,
+			sub: `当社は収集する情報を最小限にとどめ、お客様のデータを販売することはなく、アカウントも必要としません。詳細は以下のとおりです。`,
 			// {date} is a full date, already in your language ("July 16, 2026")
-			updated: `Last updated: {date}`
+			updated: `最終更新日：{date}`
 		},
 		short: {
-			title: `The Short Version`,
+			title: `概要`,
 			items: [
-				`You don't need an account to use OpenPlan3D, and we don't ask for personal information.`,
-				`Floor plans you create in the editor are stored in your own browser, not on our servers.`,
-				`We use privacy-respecting analytics to understand aggregate traffic — never to build a profile of you.`,
-				`We never sell your data or share it for advertising.`
+				`OpenPlan3Dの利用にアカウントは不要であり、当社が個人情報の提供を求めることはありません。`,
+				`エディターで作成した間取り図は、当社のサーバーではなく、お客様ご自身のブラウザに保存されます。`,
+				`当社は、全体的なトラフィックを把握するためにプライバシーに配慮したアクセス解析を使用しています。お客様個人のプロファイルを作成するために使用することはありません。`,
+				`当社がお客様のデータを販売すること、または広告目的で共有することはありません。`
 			]
 		},
 		who: {
-			title: `Who We Are`,
+			title: `運営者`,
 			// <email> is a link to the address; keep the address as it is
-			body: `This website (<b>openplan3d.com</b>) and the OpenPlan3D floor plan editor are operated by Laan Labs ("we", "us", or "our"). This policy explains how we handle information when you visit this site and use our tools. If you have questions, contact us at <email>labs@laan.com</email>.`
+			body: `本ウェブサイト（<b>openplan3d.com</b>）およびOpenPlan3D間取り図エディターは、Laan Labs（以下「当社」といいます）が運営しています。本ポリシーは、お客様が本サイトにアクセスし、当社のツールを利用する際に、当社が情報をどのように取り扱うかを説明するものです。ご質問がある場合は、<email>labs@laan.com</email>までご連絡ください。`
 		},
 		collect: {
-			title: `Information We Collect`,
-			intro: `OpenPlan3D is designed to work without collecting personal information. Specifically:`,
-			providedTitle: `Information you provide`,
-			provided: `We do not require an account and do not operate signup, login, or contact forms on this site. If you email us directly, we receive your email address and whatever you choose to include in your message, and we use it only to respond to you.`,
-			usageTitle: `Usage and device data`,
-			usage: `When you visit the site, our hosting provider and analytics automatically process standard technical information such as your IP address, browser type, device type, referring page, and the pages you view. We use this to keep the site secure and to understand aggregate usage. We do not use it to identify you individually.`,
-			plansTitle: `Floor plan data`,
-			plans: `Designs, rooms, and furniture you create in the editor are saved locally in your browser (for example, in local storage) and are not uploaded to our servers. Exported files (PNG, SVG, DXF, PDF) are generated in your browser and saved directly to your device.`
+			title: `当社が収集する情報`,
+			intro: `OpenPlan3Dは、個人情報を収集せずに動作するよう設計されています。具体的には次のとおりです。`,
+			providedTitle: `お客様が提供する情報`,
+			provided: `当社はアカウントを必要とせず、本サイトでは登録、ログイン、お問い合わせのフォームを運用していません。お客様が当社に直接メールを送信された場合、当社はお客様のメールアドレスと、お客様がメッセージに含めることを選択した内容を受け取り、それらをお客様への返信のためにのみ使用します。`,
+			usageTitle: `利用状況および端末に関するデータ`,
+			usage: `お客様が本サイトにアクセスすると、当社のホスティングプロバイダーおよびアクセス解析ツールが、IPアドレス、ブラウザの種類、端末の種類、参照元ページ、閲覧したページなどの標準的な技術情報を自動的に処理します。当社はこれらの情報を、本サイトの安全を維持し、全体的な利用状況を把握するために使用します。お客様個人を特定するために使用することはありません。`,
+			plansTitle: `間取り図のデータ`,
+			plans: `お客様がエディターで作成したデザイン、部屋、家具は、お客様のブラウザ内（たとえばローカルストレージ）にローカルに保存され、当社のサーバーにアップロードされることはありません。書き出したファイル（PNG、SVG、DXF、PDF）はお客様のブラウザ内で生成され、お客様の端末に直接保存されます。`
 		},
 		use: {
-			title: `How We Use Information`,
-			intro: `We use the limited information described above to:`,
+			title: `情報の利用方法`,
+			intro: `当社は、上記の限られた情報を次の目的で使用します。`,
 			items: [
-				`Operate, maintain, and secure the website;`,
-				`Understand aggregate traffic and improve the product;`,
-				`Diagnose technical problems and prevent abuse;`,
-				`Respond to messages you send us.`
+				`本ウェブサイトの運営、保守および安全確保`,
+				`全体的なトラフィックの把握および製品の改善`,
+				`技術的な問題の診断および不正利用の防止`,
+				`お客様から当社に送信されたメッセージへの返信`
 			],
-			notSold: `We do <b>not</b> sell your personal information, and we do not use it for third-party advertising or cross-site tracking.`
+			notSold: `当社は、お客様の個人情報を販売<b>しません</b>。また、第三者の広告やクロスサイトトラッキングのために使用することもありません。`
 		},
 		cookies: {
-			title: `Cookies & Analytics`,
-			p1: `We aim to keep tracking minimal. The editor may use browser storage (such as local storage) to remember your work and preferences on your own device — this stays in your browser.`,
-			p2: `We may use privacy-respecting analytics to measure aggregate, anonymized traffic (for example, how many people visit a page). Any analytics we use is configured to avoid building an advertising profile of you. Most browsers let you block or delete cookies and local storage through their settings; doing so will not prevent you from using OpenPlan3D.`
+			title: `Cookieおよびアクセス解析`,
+			p1: `当社は、トラッキングを最小限にとどめるよう努めています。エディターは、お客様の作業内容や設定をお客様ご自身の端末に記憶するため、ブラウザのストレージ（ローカルストレージなど）を使用することがあります。これらはお客様のブラウザ内にとどまります。`,
+			p2: `当社は、全体的かつ匿名化されたトラフィック（たとえば、あるページを訪れた人数）を計測するため、プライバシーに配慮したアクセス解析を使用することがあります。当社が使用するアクセス解析は、お客様の広告プロファイルを作成しないよう設定されています。ほとんどのブラウザでは、設定からCookieやローカルストレージをブロックまたは削除できます。そうした場合でも、OpenPlan3Dの利用が妨げられることはありません。`
 		},
 		thirdParty: {
-			title: `Third-Party Services`,
-			intro: `We rely on a small number of trusted providers to run OpenPlan3D:`,
+			title: `第三者のサービス`,
+			intro: `当社は、OpenPlan3Dを運営するために、少数の信頼できるプロバイダーを利用しています。`,
 			items: [
-				`<b>Hosting infrastructure</b> (Google Firebase / Google Cloud) to serve this website and process standard server logs.`,
-				`<b>Analytics</b>, where enabled, to measure aggregate site usage.`
+				`<b>ホスティング基盤</b>（Google Firebase／Google Cloud）：本ウェブサイトの配信および標準的なサーバーログの処理のため。`,
+				`<b>アクセス解析</b>（有効にしている場合）：本サイトの全体的な利用状況の計測のため。`
 			],
-			outro: `These providers process data on our behalf under their own privacy and security terms. This site may also link to external sites (such as GitHub or 3D Splat App); their privacy practices are governed by their own policies.`
+			outro: `これらのプロバイダーは、各社のプライバシーおよびセキュリティに関する規約に基づき、当社に代わってデータを処理します。また、本サイトには外部サイト（GitHubや3D Splat Appなど）へのリンクが含まれる場合があります。それらのサイトにおけるプライバシーの取り扱いは、各サイトのポリシーに従います。`
 		},
 		retention: {
-			title: `Data Retention`,
-			body: `Because your designs live in your own browser, you control them — clearing your browser data removes them. Server logs and aggregate analytics are retained only as long as needed for security and operational purposes, then discarded or anonymized.`
+			title: `データの保持`,
+			body: `お客様のデザインはお客様ご自身のブラウザ内に保存されるため、その管理はお客様に委ねられています。ブラウザのデータを消去すると、デザインも削除されます。サーバーログおよび全体的なアクセス解析データは、セキュリティおよび運用上の目的に必要な期間に限り保持され、その後、破棄または匿名化されます。`
 		},
 		rights: {
-			title: `Your Rights`,
-			body: `Depending on where you live (for example, under the EU/UK GDPR or the California CCPA/CPRA), you may have rights to access, correct, delete, or restrict the processing of personal data we hold about you, and to object to certain processing. Since we don't maintain accounts and collect very little personal information, in most cases there is little to no personal data tied to you. To make a request or ask a question, email us at <email>labs@laan.com</email> and we'll respond within a reasonable timeframe.`
+			title: `お客様の権利`,
+			body: `お客様の居住地によっては（たとえば、EU／英国のGDPRや米国カリフォルニア州のCCPA/CPRAに基づき）、当社が保有するお客様の個人データについて、アクセス、訂正、削除、処理の制限を求める権利や、特定の処理に異議を申し立てる権利を有する場合があります。当社はアカウントを管理しておらず、収集する個人情報もごくわずかであるため、ほとんどの場合、お客様に結び付く個人データはほとんど、またはまったくありません。ご請求やご質問は、<email>labs@laan.com</email>までメールでお送りください。合理的な期間内に回答いたします。`
 		},
 		children: {
-			title: `Children's Privacy`,
-			body: `OpenPlan3D is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided us with personal information, please contact us and we will delete it.`
+			title: `子どものプライバシー`,
+			body: `OpenPlan3Dは13歳未満の子どもを対象としたものではなく、当社が13歳未満の子どもから故意に個人情報を収集することはありません。子どもが当社に個人情報を提供したとお考えの場合は、当社までご連絡ください。当該情報を削除いたします。`
 		},
 		changes: {
-			title: `Changes to This Policy`,
-			body: `We may update this policy from time to time. When we do, we'll revise the "Last updated" date above. Significant changes will be reflected on this page, so we encourage you to review it periodically.`
+			title: `本ポリシーの変更`,
+			body: `当社は、本ポリシーを随時更新することがあります。更新した場合は、上記の「最終更新日」を改めます。重要な変更は本ページに反映されますので、定期的にご確認いただくことをおすすめします。`
 		},
 		contact: {
-			title: `Contact`,
-			body: `Questions about this privacy policy or your data? Reach us at <email>labs@laan.com</email>.`
+			title: `お問い合わせ`,
+			body: `本プライバシーポリシーまたはお客様のデータに関するご質問は、<email>labs@laan.com</email>までご連絡ください。`
 		},
 		cta: {
-			title: `Start planning today`,
-			body: `Free, open source, no signup. Your designs stay in your browser.`
+			title: `さっそく計画を始めましょう`,
+			body: `無料、オープンソース、登録不要。デザインはお客様のブラウザ内にとどまります。`
 		}
 	}
 };
