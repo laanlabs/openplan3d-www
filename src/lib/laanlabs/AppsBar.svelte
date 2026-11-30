@@ -3,6 +3,8 @@
 	CANONICAL COPY — identical in every *-www repo; edit all copies together (see apps.ts).
 
 	Usage: <AppsBar current="openplan3d" />   inside the host site's content container.
+	Translated sites also pass `apps` / `studio` (the lists from apps.ts with tagline translated)
+	and `labels` (the headings); all three are optional and default to English.
 	Every link opens in a new window; the full catalogue with blurbs is AppsPage.svelte (/apps).
 	Theming: the host sets CSS variables on `.lab-bar` in app.css —
 	  --lab-fg, --lab-muted, --lab-line, --lab-tile-bg (hover / current tile), --lab-accent.
@@ -13,22 +15,39 @@
 	import { LAAN_APPS, STUDIO } from './apps';
 	import { track } from '$lib/analytics';
 
-	let { current, theme = 'light' }: { current: string; theme?: 'light' | 'dark' } = $props();
+	type Tile = { slug: string; name: string; url: string; tagline: string };
+	type Labels = { labs: string; open: string; madeBy: string; here: string };
+	const ENGLISH: Labels = { labs: 'More apps from Laan Labs', open: 'Open apps', madeBy: 'Made by', here: "You're here" };
 
-	const labs = LAAN_APPS.filter((a) => a.group === 'labs');
-	const open = LAAN_APPS.filter((a) => a.group === 'open');
+	let {
+		current,
+		theme = 'light',
+		apps = LAAN_APPS,
+		studio = STUDIO,
+		labels = {}
+	}: {
+		current: string;
+		theme?: 'light' | 'dark';
+		apps?: (Tile & { group: 'labs' | 'open' })[];
+		studio?: Tile;
+		labels?: Partial<Labels>;
+	} = $props();
+
+	const text = $derived({ ...ENGLISH, ...labels });
+	const labs = $derived(apps.filter((a) => a.group === 'labs'));
+	const open = $derived(apps.filter((a) => a.group === 'open'));
 
 	const onClick = (slug: string, url: string) =>
 		track('app_bar_click', { app: slug, link_url: url, placement: 'footer_bar', site: current });
 </script>
 
-{#snippet tile(app: { slug: string; name: string; url: string; tagline: string })}
+{#snippet tile(app: Tile)}
 	{#if app.slug === current}
 		<li class="lab-tile is-current" aria-current="page">
 			<img class="lab-icon" src="/apps/{app.slug}.webp" width="44" height="44" alt="" />
 			<span class="lab-text">
 				<span class="lab-name">{app.name}</span>
-				<span class="lab-tag">You're here</span>
+				<span class="lab-tag">{text.here}</span>
 			</span>
 		</li>
 	{:else}
@@ -44,23 +63,23 @@
 	{/if}
 {/snippet}
 
-<section class="lab-bar" class:dark={theme === 'dark'} aria-label="More apps from Laan Labs">
+<section class="lab-bar" class:dark={theme === 'dark'} aria-label={text.labs}>
 	<div class="lab-group">
-		<h2 class="lab-h">More apps from Laan Labs</h2>
+		<h2 class="lab-h">{text.labs}</h2>
 		<ul class="lab-list">
 			{#each labs as app (app.slug)}{@render tile(app)}{/each}
 		</ul>
 	</div>
 	<div class="lab-group">
-		<h2 class="lab-h">Open apps</h2>
+		<h2 class="lab-h">{text.open}</h2>
 		<ul class="lab-list">
 			{#each open as app (app.slug)}{@render tile(app)}{/each}
 		</ul>
 	</div>
 	<div class="lab-group">
-		<h2 class="lab-h">Made by</h2>
+		<h2 class="lab-h">{text.madeBy}</h2>
 		<ul class="lab-list">
-			{@render tile(STUDIO)}
+			{@render tile(studio)}
 		</ul>
 	</div>
 </section>

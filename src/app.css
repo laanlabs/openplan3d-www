@@ -5,6 +5,9 @@ html, body {
   padding: 0;
   height: 100%;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, sans-serif;
+  /* A word longer than its line (long compounds in translated text) breaks instead of
+     widening the page. */
+  overflow-wrap: break-word;
 }
 
 /* OpenPlan3D blueprint brand tokens */

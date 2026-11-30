@@ -1,0 +1,4 @@
+# Values that are rightly identical to English
+# The editor names the first floor "Ground Floor" in every language (data default, not translated)
+family.apps.stockpilescan.platform
+family.apps.3dsplatapp.platform

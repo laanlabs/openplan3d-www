@@ -1,19 +1,24 @@
-<script>
+<script lang="ts">
 	import '../app.css';
 	import { trackOutbound } from '$lib/analytics';
-	import { OPENPLAN_APP_STORE, SIBLING_APPS } from '$lib/apps';
+	import { OPENPLAN_APP_STORE, localizedFamily } from '$lib/apps';
 	import AppsBar from '$lib/laanlabs/AppsBar.svelte';
-	import { STUDIO } from '$lib/laanlabs/apps';
+	import LanguageSuggestion from '$lib/LanguageSuggestion.svelte';
+	import LanguageSwitcher from '$lib/LanguageSwitcher.svelte';
+	import { LOCALES } from '$lib/i18n/config';
 	import { afterNavigate } from '$app/navigation';
 
-	let { children } = $props();
+	let { data, children } = $props();
 	let mobileMenuOpen = $state(false);
+
+	const m = $derived(data.m);
+	const family = $derived(localizedFamily(data.m));
 
 	// Send a GA4 page_view on initial load and every client-side navigation.
 	// gtag.js is loaded in app.html with send_page_view disabled so these are
 	// the single source of page views (no double-counting).
 	afterNavigate(() => {
-		const w = /** @type {any} */ (window);
+		const w = window as any;
 		if (typeof w.gtag !== 'function') return;
 		w.gtag('event', 'page_view', {
 			page_title: document.title,
@@ -22,72 +27,82 @@
 		});
 	});
 
+	// <html lang> is set by the server (hooks.server.ts). Language links reload the page, so this
+	// only matters if a client-side navigation ever crosses languages.
+	$effect(() => {
+		document.documentElement.lang = LOCALES[data.lang].htmlLang;
+	});
+
 	const GITHUB = 'https://github.com/theLodgeBots/open3dFloorplan';
 	const EDITOR = 'https://app.openplan3d.com';
 </script>
 
 <!-- Nav -->
 <nav class="nav">
-	<a class="brand" href="/" onclick={() => (mobileMenuOpen = false)}>
+	<a class="brand" href={data.href('/')} onclick={() => (mobileMenuOpen = false)}>
 		<span class="brand-mark" aria-hidden="true">❐</span>
 		<span class="brand-name">OpenPlan3D</span>
 	</a>
 
-	<div class="nav-links">
-		<a href="/features">Features</a>
-		<a href={OPENPLAN_APP_STORE} onclick={() => trackOutbound('nav_app_store', OPENPLAN_APP_STORE)}>Get the App</a>
-		<div class="nav-apps">
-			<a class="nav-apps-trigger" href="/apps" aria-haspopup="true">
-				More Apps
-				<svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
-					<path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-				</svg>
-			</a>
-			<div class="nav-apps-menu">
-				{#each SIBLING_APPS as app}
-					<a
-						href={app.url}
-						target="_blank"
-						rel="noopener"
-						onclick={() => trackOutbound(`nav_${app.slug}`, app.url)}
-					>
-						<span class="nav-apps-name">{app.name}</span>
-						<span class="nav-apps-tag">{app.tagline}</span>
-					</a>
-				{/each}
-				<a href="/apps">
-					<span class="nav-apps-name">All apps →</span>
-					<span class="nav-apps-tag">Icons, platforms and details</span>
+	<div class="nav-right">
+		<div class="nav-links">
+			<a href={data.href('/features')}>{m.common.features}</a>
+			<a href={OPENPLAN_APP_STORE} onclick={() => trackOutbound('nav_app_store', OPENPLAN_APP_STORE)}>{m.nav.getApp}</a>
+			<div class="nav-apps">
+				<a class="nav-apps-trigger" href={data.href('/apps')} aria-haspopup="true">
+					{m.nav.moreApps}
+					<svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+						<path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+					</svg>
 				</a>
+				<div class="nav-apps-menu">
+					{#each family.siblings as app}
+						<a
+							href={app.url}
+							target="_blank"
+							rel="noopener"
+							onclick={() => trackOutbound(`nav_${app.slug}`, app.url)}
+						>
+							<span class="nav-apps-name">{app.name}</span>
+							<span class="nav-apps-tag">{app.tagline}</span>
+						</a>
+					{/each}
+					<a href={data.href('/apps')}>
+						<span class="nav-apps-name">{m.nav.allApps} →</span>
+						<span class="nav-apps-tag">{m.nav.allAppsTag}</span>
+					</a>
+				</div>
 			</div>
+			<a href={data.href('/help')}>{m.common.help}</a>
+			<a href={GITHUB} target="_blank" rel="noopener">GitHub</a>
+			<a class="btn-navy" href={EDITOR}>{m.common.openEditor}</a>
 		</div>
-		<a href="/help">Help</a>
-		<a href={GITHUB} target="_blank" rel="noopener">GitHub</a>
-		<a class="btn-navy" href={EDITOR}>Open Editor</a>
-	</div>
 
-	<button class="hamburger" aria-label="Toggle menu" onclick={() => (mobileMenuOpen = !mobileMenuOpen)}>
-		<svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-			{#if mobileMenuOpen}
-				<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-			{:else}
-				<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-			{/if}
-		</svg>
-	</button>
+		<LanguageSwitcher />
+
+		<button class="hamburger" aria-label={m.nav.toggleMenu} onclick={() => (mobileMenuOpen = !mobileMenuOpen)}>
+			<svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+				{#if mobileMenuOpen}
+					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+				{:else}
+					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+				{/if}
+			</svg>
+		</button>
+	</div>
 </nav>
 
 {#if mobileMenuOpen}
 	<div class="mobile-menu">
-		<a href="/features" onclick={() => (mobileMenuOpen = false)}>Features</a>
-		<a href="/capture" onclick={() => (mobileMenuOpen = false)}>iPhone App</a>
-		<a href={OPENPLAN_APP_STORE} onclick={() => { trackOutbound('mobile_app_store', OPENPLAN_APP_STORE); mobileMenuOpen = false; }}>Download on the App Store</a>
-		<a href="/help" onclick={() => (mobileMenuOpen = false)}>Help</a>
-		<a href="/#faq" onclick={() => (mobileMenuOpen = false)}>FAQ</a>
+		<a href={data.href('/features')} onclick={() => (mobileMenuOpen = false)}>{m.common.features}</a>
+		<a href={data.href('/capture')} onclick={() => (mobileMenuOpen = false)}>{m.common.iphoneApp}</a>
+		<a href={OPENPLAN_APP_STORE} onclick={() => { trackOutbound('mobile_app_store', OPENPLAN_APP_STORE); mobileMenuOpen = false; }}>{m.common.appStore}</a>
+		<a href={data.href('/help')} onclick={() => (mobileMenuOpen = false)}>{m.common.help}</a>
+		<a href={data.href('/#faq')} onclick={() => (mobileMenuOpen = false)}>{m.common.faq}</a>
 		<a href={GITHUB} target="_blank" rel="noopener" onclick={() => (mobileMenuOpen = false)}>GitHub</a>
-		<div class="mobile-apps-h">More Open Apps</div>
-		<a href="/apps" onclick={() => (mobileMenuOpen = false)}>All apps →</a>
-		{#each SIBLING_APPS as app}
+		<div class="mobile-apps-h">{m.nav.moreOpenApps}</div>
+		<a href={data.href('/apps')} onclick={() => (mobileMenuOpen = false)}>{m.nav.allApps} →</a>
+		{#each family.siblings as app}
 			<a
 				href={app.url}
 				target="_blank"
@@ -100,7 +115,7 @@
 				{app.name} <span class="mobile-apps-tag">— {app.tagline}</span>
 			</a>
 		{/each}
-		<a class="btn-navy" href={EDITOR}>Open Editor</a>
+		<a class="btn-navy" href={EDITOR}>{m.common.openEditor}</a>
 	</div>
 {/if}
 
@@ -111,34 +126,41 @@
 <footer class="footer">
 	<div class="footer-inner">
 		<div class="footer-brand">
-			<a class="brand" href="/">
+			<a class="brand" href={data.href('/')}>
 				<span class="brand-mark brand-mark-sm" aria-hidden="true">❐</span>
 				<span class="brand-name">OpenPlan3D</span>
 			</a>
-			<p>Free open-source floor plan editor with 2D drawing, 3D visualization, and iPhone LiDAR room scanning. No signup required.</p>
+			<p>{m.footer.blurb}</p>
 		</div>
 		<div class="footer-cols">
 			<div class="footer-col">
-				<div class="footer-h">Product</div>
-				<a href={EDITOR}>Open Editor</a>
-				<a href="/capture">iPhone App</a>
-				<a href={OPENPLAN_APP_STORE} onclick={() => trackOutbound('footer_app_store', OPENPLAN_APP_STORE)}>Download on the App Store</a>
-				<a href="/features">Features</a>
-				<a href="/alternatives">Alternatives</a>
-				<a href="/#faq">FAQ</a>
-				<a href="/help">Help</a>
+				<div class="footer-h">{m.footer.product}</div>
+				<a href={EDITOR}>{m.common.openEditor}</a>
+				<a href={data.href('/capture')}>{m.common.iphoneApp}</a>
+				<a href={OPENPLAN_APP_STORE} onclick={() => trackOutbound('footer_app_store', OPENPLAN_APP_STORE)}>{m.common.appStore}</a>
+				<a href={data.href('/features')}>{m.common.features}</a>
+				<a href={data.href('/alternatives')}>{m.footer.alternatives}</a>
+				<a href={data.href('/#faq')}>{m.common.faq}</a>
+				<a href={data.href('/help')}>{m.common.help}</a>
 			</div>
 			<div class="footer-col">
-				<div class="footer-h">Open Source</div>
+				<div class="footer-h">{m.footer.openSource}</div>
 				<a href={GITHUB} target="_blank" rel="noopener">GitHub</a>
-				<a href={`${GITHUB}#contributing`} target="_blank" rel="noopener">Contributing</a>
-				<a href={`${GITHUB}/blob/main/LICENSE`} target="_blank" rel="noopener">License</a>
+				<a href={`${GITHUB}#contributing`} target="_blank" rel="noopener">{m.footer.contributing}</a>
+				<a href={`${GITHUB}/blob/main/LICENSE`} target="_blank" rel="noopener">{m.footer.license}</a>
 			</div>
 		</div>
 	</div>
-	<div class="footer-apps"><AppsBar current="openplan3d" /></div>
-	<div class="footer-legal">© {new Date().getFullYear()} <a href={STUDIO.url} target="_blank" rel="noopener">Laan Labs</a> · <a href="/privacy">Privacy Policy</a></div>
+	<div class="footer-apps">
+		<AppsBar current="openplan3d" apps={family.apps} studio={family.studio} labels={m.family.bar} />
+	</div>
+	<div class="footer-legal">
+		<div>© {new Date().getFullYear()} <a href={family.studio.url} target="_blank" rel="noopener">Laan Labs</a> · <a href={data.href('/privacy')}>{m.common.privacyPolicy}</a></div>
+		<LanguageSwitcher variant="list" />
+	</div>
 </footer>
+
+<LanguageSuggestion />
 
 <style>
 	/* ---- Nav ---- */
@@ -149,6 +171,7 @@
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
+		gap: 24px;
 		padding: 18px var(--edge);
 		background: rgba(255, 255, 255, 0.92);
 		backdrop-filter: blur(12px);
@@ -182,6 +205,11 @@
 		font-weight: 700;
 		color: var(--navy);
 		letter-spacing: -0.2px;
+	}
+	.nav-right {
+		display: flex;
+		align-items: center;
+		gap: 22px;
 	}
 	.nav-links {
 		display: flex;
@@ -340,6 +368,10 @@
 		margin-bottom: 28px;
 	}
 	.footer-legal {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		gap: 12px 32px;
 		padding: 0 var(--edge) 32px;
 		font-size: 13px;
 		color: #a9acb6;
@@ -351,48 +383,78 @@
 		color: var(--indigo);
 	}
 
+	/* ---- Mobile menu (rendered only while open; shown wherever the hamburger is) ---- */
+	.mobile-menu {
+		flex-direction: column;
+		gap: 4px;
+		padding: 8px 22px 18px;
+		background: #fff;
+		border-bottom: 0.5px solid var(--border-soft);
+	}
+	.mobile-menu a {
+		padding: 10px 0;
+		font-size: 16px;
+		color: var(--text-body-dark);
+	}
+	.mobile-menu .btn-navy {
+		width: fit-content;
+		margin-top: 6px;
+		padding: 0 22px;
+	}
+	.mobile-apps-h {
+		margin-top: 12px;
+		padding-top: 12px;
+		border-top: 0.5px solid var(--border-soft);
+		font-size: 12px;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 1px;
+		color: var(--navy);
+	}
+	.mobile-apps-tag {
+		color: var(--text-muted);
+		font-size: 14px;
+	}
+
 	/* ---- Responsive ---- */
+	/* Narrow desktop: tighten the row so the links and the language switcher (which shows only
+	   its globe at these widths, see LanguageSwitcher.svelte) still fit on one line. */
+	@media (max-width: 1000px) {
+		.nav {
+			padding-left: 40px;
+			padding-right: 40px;
+		}
+		.nav-links {
+			gap: 20px;
+		}
+		.nav-right {
+			gap: 16px;
+		}
+	}
+	/* Translated labels run longer than English, so the other languages switch to the menu
+	   button earlier (English does at 860px, below). */
+	@media (max-width: 1120px) {
+		.nav:not(:lang(en)) .nav-links {
+			display: none;
+		}
+		.nav:not(:lang(en)) .hamburger,
+		.mobile-menu:not(:lang(en)) {
+			display: flex;
+		}
+	}
 	@media (max-width: 860px) {
 		.nav {
 			padding: 14px 22px;
 		}
+		.nav-right {
+			gap: 12px;
+		}
 		.nav-links {
 			display: none;
 		}
-		.hamburger {
-			display: flex;
-		}
+		.hamburger,
 		.mobile-menu {
 			display: flex;
-			flex-direction: column;
-			gap: 4px;
-			padding: 8px 22px 18px;
-			background: #fff;
-			border-bottom: 0.5px solid var(--border-soft);
-		}
-		.mobile-menu a {
-			padding: 10px 0;
-			font-size: 16px;
-			color: var(--text-body-dark);
-		}
-		.mobile-menu .btn-navy {
-			width: fit-content;
-			margin-top: 6px;
-			padding: 0 22px;
-		}
-		.mobile-apps-h {
-			margin-top: 12px;
-			padding-top: 12px;
-			border-top: 0.5px solid var(--border-soft);
-			font-size: 12px;
-			font-weight: 700;
-			text-transform: uppercase;
-			letter-spacing: 1px;
-			color: var(--navy);
-		}
-		.mobile-apps-tag {
-			color: var(--text-muted);
-			font-size: 14px;
 		}
 		.footer-inner {
 			flex-direction: column;

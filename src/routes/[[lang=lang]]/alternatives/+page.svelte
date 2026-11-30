@@ -1,63 +1,67 @@
-<script>
+<script lang="ts">
 	import { competitors, otherAlternatives, LAST_REVIEWED } from '$lib/competitors';
 	import ComparisonTable from '$lib/ComparisonTable.svelte';
+	import Seo from '$lib/Seo.svelte';
+	import { formatMonth } from '$lib/i18n/config';
+
+	let { data } = $props();
+	const m = $derived(data.m);
+	const t = $derived(data.m.alternatives);
 
 	const EDITOR = 'https://app.openplan3d.com';
 
-	const faqs = [
-		{ q: 'What is the best free alternative to magicplan?', a: 'OpenPlan3D is a free, open-source alternative to magicplan. Its companion app, OpenPlan3D Capture, scans rooms with iPhone LiDAR and Apple RoomPlan — like magicplan — but with no per-project fees, no subscription, and no account.' },
-		{ q: 'Is there a free floor plan tool without watermarks?', a: 'Yes. OpenPlan3D exports floor plans as PNG, SVG, DXF, and PDF with no watermarks and no paid tier, unlike the free plans of RoomSketcher, Floorplanner, and Planner 5D.' },
-		{ q: 'Which free floor plan software can export DXF for AutoCAD?', a: 'OpenPlan3D exports DXF for free. Most alternatives — including Floorplanner and SketchUp — only offer DXF or DWG export on a paid plan.' }
-	];
+	// Order of the FAQ entries; the texts are in the message files.
+	const FAQS = ['magicplan', 'watermarks', 'dxf'] as const;
+	const faqs = $derived(FAQS.map((key) => t.faq.items[key]));
 
-	const jsonLd = `<script type="application/ld+json">${JSON.stringify({
-		'@context': 'https://schema.org',
-		'@type': 'FAQPage',
-		mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
-	})}<\/script>`;
+	const jsonLd = $derived(
+		`<script type="application/ld+json">${JSON.stringify({
+			'@context': 'https://schema.org',
+			'@type': 'FAQPage',
+			mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
+		}).replace(/</g, '\\u003c')}<\/script>`
+	);
 </script>
 
+<Seo
+	path="/alternatives"
+	title={t.meta.title}
+	description={t.meta.description}
+	shareTitle={t.meta.shareTitle}
+	shareDescription={t.meta.shareDescription}
+	twitterTitle={t.meta.twitterTitle}
+	twitterDescription={t.meta.twitterDescription}
+/>
 <svelte:head>
-	<title>Free Floor Plan Software — Alternatives to magicplan, RoomSketcher &amp; More | OpenPlan3D</title>
-	<meta name="description" content="OpenPlan3D is a free, open-source alternative to paid floor plan apps like magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp. Compare features, pricing, watermarks, iPhone LiDAR scanning, and DXF export." />
-	<link rel="canonical" href="https://openplan3d.com/alternatives" />
-	<meta property="og:url" content="https://openplan3d.com/alternatives" />
-	<meta property="og:title" content="Free Alternative to magicplan, RoomSketcher, Floorplanner &amp; SketchUp | OpenPlan3D" />
-	<meta property="og:description" content="A free, open-source floor plan editor with no subscription, no watermarks, and no account. Compare OpenPlan3D to the popular paid apps." />
-	<meta property="og:image" content="https://openplan3d.com/screenshots/og-2d-floorplan.jpg" />
-	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content="Free Alternative to magicplan, RoomSketcher, Floorplanner &amp; SketchUp" />
-	<meta name="twitter:description" content="A free, open-source floor plan editor with no subscription, no watermarks, and no account." />
-	<meta name="twitter:image" content="https://openplan3d.com/screenshots/og-2d-floorplan.jpg" />
 	{@html jsonLd}
 </svelte:head>
 
 <div class="page">
 	<!-- Hero -->
 	<section class="hero">
-		<div class="eyebrow-pill">Free &amp; open source · no subscription, no watermarks</div>
-		<h1>The free alternative to paid floor plan apps</h1>
-		<p class="hero-sub">magicplan, RoomSketcher, Floorplanner, Planner 5D, and SketchUp all put exports, watermark removal, or CAD formats behind a subscription. OpenPlan3D gives you 2D drawing, 3D visualization, iPhone LiDAR scanning, and DXF export — free and open source.</p>
+		<div class="eyebrow-pill">{t.hero.pill}</div>
+		<h1>{t.hero.title}</h1>
+		<p class="hero-sub">{t.hero.sub}</p>
 		<div class="hero-btns">
-			<a class="btn btn-white" href={EDITOR}>Start Designing — Free</a>
-			<a class="btn btn-ghost" href="/capture">Get the iPhone App</a>
+			<a class="btn btn-white" href={EDITOR}>{m.common.startDesigning}</a>
+			<a class="btn btn-ghost" href={data.href('/capture')}>{m.common.getIphoneApp}</a>
 		</div>
 	</section>
 
 	<!-- Comparison table -->
 	<section class="section">
 		<div class="section-head">
-			<div class="eyebrow">Side by side</div>
-			<h2>How OpenPlan3D compares</h2>
+			<div class="eyebrow">{t.table.eyebrow}</div>
+			<h2>{t.table.title}</h2>
 		</div>
 		<div class="compare-wrap">
 			<ComparisonTable />
 		</div>
-		<p class="compare-note">Based on each product's publicly listed features and pricing as of {LAST_REVIEWED}. Competitors' plans and features change — check their own sites for the latest details.</p>
+		<p class="compare-note">{data.fmt(t.table.note, { date: formatMonth(LAST_REVIEWED, data.lang) })}</p>
 
 		<div class="more-alts">
-			<h3>Also an alternative to</h3>
-			<p>Shopping around? OpenPlan3D is a free, open-source alternative people also weigh against other floor plan and home design tools, including:</p>
+			<h3>{t.more.title}</h3>
+			<p>{t.more.body}</p>
 			<ul class="alt-pills">
 				{#each otherAlternatives as name}
 					<li>{name}</li>
@@ -69,15 +73,15 @@
 	<!-- Per-competitor -->
 	<section class="section section-alt">
 		<div class="section-head">
-			<div class="eyebrow">Alternatives, one by one</div>
-			<h2>What you get free with OpenPlan3D</h2>
+			<div class="eyebrow">{t.vs.eyebrow}</div>
+			<h2>{t.vs.title}</h2>
 		</div>
 		<div class="vs-grid">
 			{#each competitors as c}
 				<article class="vs-card">
-					<h3>OpenPlan3D vs {c.name}</h3>
-					<p class="vs-what">{c.what}</p>
-					<p class="vs-angle">{c.angle}</p>
+					<h3>{data.fmt(t.vs.heading, { name: c.name })}</h3>
+					<p class="vs-what">{t.vs.items[c.key].what}</p>
+					<p class="vs-angle">{t.vs.items[c.key].angle}</p>
 				</article>
 			{/each}
 		</div>
@@ -86,8 +90,8 @@
 	<!-- FAQ -->
 	<section class="section faq">
 		<div class="faq-intro">
-			<div class="eyebrow">FAQ</div>
-			<h2>Free alternative questions</h2>
+			<div class="eyebrow">{m.common.faq}</div>
+			<h2>{t.faq.title}</h2>
 		</div>
 		<div class="faq-list">
 			{#each faqs as f}
@@ -101,11 +105,11 @@
 
 	<!-- CTA -->
 	<section class="cta">
-		<h2>Switch to free — no account needed</h2>
-		<p>Open the editor in your browser and start designing right now.</p>
+		<h2>{t.cta.title}</h2>
+		<p>{t.cta.body}</p>
 		<div class="hero-btns">
-			<a class="btn btn-white" href={EDITOR}>Launch Editor</a>
-			<a class="btn btn-ghost" href="/features">See all features</a>
+			<a class="btn btn-white" href={EDITOR}>{m.common.launchEditor}</a>
+			<a class="btn btn-ghost" href={data.href('/features')}>{t.cta.features}</a>
 		</div>
 	</section>
 </div>
@@ -361,6 +365,12 @@
 	}
 
 	@media (max-width: 960px) {
+		/* Long button labels (other languages) wrap instead of overflowing a narrow phone. */
+		.btn {
+			white-space: normal;
+			text-align: center;
+			line-height: 1.2;
+		}
 		.hero {
 			padding: 56px 22px;
 		}

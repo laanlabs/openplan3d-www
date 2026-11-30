@@ -1,0 +1,6 @@
+# Values that are correctly identical to English in French
+common.faq
+footer.alternatives
+family.apps.laanlabs.platform
+compare.rows.openSource
+privacy.contact.title

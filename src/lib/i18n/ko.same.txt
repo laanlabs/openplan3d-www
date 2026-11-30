@@ -1,0 +1,4 @@
+# Values that are rightly identical to English
+# The editor names the first floor "Ground Floor" in every language (data default, not translated)
+# Short eyebrow label; "FAQ" is the usual Korean site label
+common.faq

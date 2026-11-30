@@ -7,22 +7,63 @@
 	footer bar, set on `.lab-page` in app.css (--lab-fg, --lab-muted, --lab-line, --lab-tile-bg,
 	--lab-accent, --lab-card-bg). Every link opens in a new window and fires `app_page_click`
 	through the site's `track()` with { app, link_url, placement: 'apps_page', site }.
+	Translated sites also pass `apps` / `studio` (the lists from apps.ts with blurb and platform
+	translated) and `labels` (every other text; `lede` already complete, `visit` with a {site}
+	placeholder); all three are optional and default to English.
 -->
 <script lang="ts">
 	import { LAAN_APPS, STUDIO } from './apps';
 	import { track } from '$lib/analytics';
 
-	let { current }: { current: string } = $props();
+	type Card = { slug: string; name: string; url: string; blurb: string; platform: string };
+	type Labels = {
+		eyebrow: string;
+		title: string;
+		lede: string;
+		openTitle: string;
+		openSub: string;
+		labsTitle: string;
+		labsSub: string;
+		studioTitle: string;
+		visit: string;
+		here: string;
+	};
 
-	const open = LAAN_APPS.filter((a) => a.group === 'open');
-	const labs = LAAN_APPS.filter((a) => a.group === 'labs');
-	const here = LAAN_APPS.find((a) => a.slug === current);
+	let {
+		current,
+		apps = LAAN_APPS,
+		studio = STUDIO,
+		labels = {}
+	}: {
+		current: string;
+		apps?: (Card & { group: 'labs' | 'open' })[];
+		studio?: Card;
+		labels?: Partial<Labels>;
+	} = $props();
+
+	const open = $derived(apps.filter((a) => a.group === 'open'));
+	const labs = $derived(apps.filter((a) => a.group === 'labs'));
+	const here = $derived(apps.find((a) => a.slug === current));
+
+	const text = $derived<Labels>({
+		eyebrow: 'From Laan Labs',
+		title: 'One studio, a family of apps',
+		lede: `${here ? `${here.name} is one of ` : 'These are '}the apps built by Laan Labs. The open apps are free and open source and share file formats, so a house plan, a kitchen, a garden or a catio moves between them. Every link below opens the app's own site in a new window.`,
+		openTitle: 'Open apps',
+		openSub: 'Free, open source, no account. Built on a shared 3D engine and open file formats.',
+		labsTitle: 'More from Laan Labs',
+		labsSub: 'Computer vision and 3D capture tools from the same studio.',
+		studioTitle: 'The studio',
+		visit: 'Visit {site}',
+		here: "You're here",
+		...labels
+	});
 
 	const onClick = (slug: string, url: string) =>
 		track('app_page_click', { app: slug, link_url: url, placement: 'apps_page', site: current });
 </script>
 
-{#snippet card(app: { slug: string; name: string; url: string; blurb: string; platform: string })}
+{#snippet card(app: Card)}
 	{#if app.slug === current}
 		<li class="lab-card is-current" aria-current="page">
 			<img class="lab-card-icon" src="/apps/{app.slug}.webp" width="64" height="64" alt="" />
@@ -32,7 +73,7 @@
 					<span class="lab-card-platform">{app.platform}</span>
 				</div>
 				<p class="lab-card-blurb">{app.blurb}</p>
-				<span class="lab-card-cta">You're here</span>
+				<span class="lab-card-cta">{text.here}</span>
 			</div>
 		</li>
 	{:else}
@@ -45,7 +86,7 @@
 						<span class="lab-card-platform">{app.platform}</span>
 					</div>
 					<p class="lab-card-blurb">{app.blurb}</p>
-					<span class="lab-card-cta">Visit {app.url.replace(/^https?:\/\//, '').replace(/\/$/, '')} ↗</span>
+					<span class="lab-card-cta">{text.visit.replace('{site}', app.url.replace(/^https?:\/\//, '').replace(/\/$/, ''))} ↗</span>
 				</div>
 			</a>
 		</li>
@@ -54,33 +95,33 @@
 
 <div class="lab-page">
 	<header class="lab-hero">
-		<p class="lab-eyebrow">From Laan Labs</p>
-		<h1 class="lab-title">One studio, a family of apps</h1>
+		<p class="lab-eyebrow">{text.eyebrow}</p>
+		<h1 class="lab-title">{text.title}</h1>
 		<p class="lab-lede">
-			{here ? `${here.name} is one of ` : 'These are '}the apps built by Laan Labs. The open apps are free and open source and share file formats, so a house plan, a kitchen, a garden or a catio moves between them. Every link below opens the app's own site in a new window.
+			{text.lede}
 		</p>
 	</header>
 
 	<section class="lab-section" aria-labelledby="lab-open">
-		<h2 id="lab-open" class="lab-h2">Open apps</h2>
-		<p class="lab-sub">Free, open source, no account. Built on a shared 3D engine and open file formats.</p>
+		<h2 id="lab-open" class="lab-h2">{text.openTitle}</h2>
+		<p class="lab-sub">{text.openSub}</p>
 		<ul class="lab-grid">
 			{#each open as app (app.slug)}{@render card(app)}{/each}
 		</ul>
 	</section>
 
 	<section class="lab-section" aria-labelledby="lab-labs">
-		<h2 id="lab-labs" class="lab-h2">More from Laan Labs</h2>
-		<p class="lab-sub">Computer vision and 3D capture tools from the same studio.</p>
+		<h2 id="lab-labs" class="lab-h2">{text.labsTitle}</h2>
+		<p class="lab-sub">{text.labsSub}</p>
 		<ul class="lab-grid">
 			{#each labs as app (app.slug)}{@render card(app)}{/each}
 		</ul>
 	</section>
 
 	<section class="lab-section" aria-labelledby="lab-studio">
-		<h2 id="lab-studio" class="lab-h2">The studio</h2>
+		<h2 id="lab-studio" class="lab-h2">{text.studioTitle}</h2>
 		<ul class="lab-grid lab-grid-one">
-			{@render card(STUDIO)}
+			{@render card(studio)}
 		</ul>
 	</section>
 </div>
