@@ -1007,7 +1007,7 @@ const de: Messages = {
 			title: `Kurzfassung`,
 			items: [
 				`Sie benötigen kein Konto, um OpenPlan3D zu nutzen, und wir fragen keine personenbezogenen Daten ab.`,
-				`Grundrisse, die Sie im Editor erstellen, werden in Ihrem eigenen Browser gespeichert, nicht auf unseren Servern.`,
+				`Grundrisse, die Sie im Editor erstellen, werden in Ihrem eigenen Browser gespeichert, nicht auf unseren Servern. Eine Kopie wird nur hochgeladen, wenn Sie einen Plan teilen, und nur für begrenzte Zeit aufbewahrt.`,
 				`Wir verwenden datenschutzfreundliche Analysewerkzeuge, um den Datenverkehr in aggregierter Form zu verstehen – niemals, um ein Profil von Ihnen zu erstellen.`,
 				`Wir verkaufen Ihre Daten niemals und geben sie nicht zu Werbezwecken weiter.`
 			]
@@ -1025,7 +1025,14 @@ const de: Messages = {
 			usageTitle: `Nutzungs- und Gerätedaten`,
 			usage: `Wenn Sie die Website besuchen, verarbeiten unser Hosting-Anbieter und unsere Analysewerkzeuge automatisch übliche technische Informationen wie Ihre IP-Adresse, den Browsertyp, den Gerätetyp, die verweisende Seite und die von Ihnen aufgerufenen Seiten. Wir verwenden diese Informationen, um die Sicherheit der Website zu gewährleisten und die Nutzung in aggregierter Form zu verstehen. Wir verwenden sie nicht, um Sie persönlich zu identifizieren.`,
 			plansTitle: `Grundrissdaten`,
-			plans: `Entwürfe, Räume und Möbel, die Sie im Editor erstellen, werden lokal in Ihrem Browser gespeichert (zum Beispiel im lokalen Speicher, „Local Storage“) und nicht auf unsere Server hochgeladen. Exportierte Dateien (PNG, SVG, DXF, PDF) werden in Ihrem Browser erzeugt und direkt auf Ihrem Gerät gespeichert.`
+			plans: `Entwürfe, Räume und Möbel, die Sie im Editor erstellen, werden lokal in Ihrem Browser gespeichert (zum Beispiel im lokalen Speicher, „Local Storage“) und nicht auf unsere Server hochgeladen, es sei denn, Sie teilen sie wie unten beschrieben. Exportierte Dateien (PNG, SVG, DXF, PDF) werden in Ihrem Browser erzeugt und direkt auf Ihrem Gerät gespeichert.`,
+			sharedTitle: `Pläne, die Sie teilen`,
+			sharedIntro: `Zwei Funktionen laden eine Kopie eines Plans auf unsere Server hoch. Keine davon läuft, ohne dass Sie sie starten:`,
+			sharedItems: [
+				`<b>Ein Link aus unseren Apps.</b> Wenn Sie in einer unserer Apps einen Link oder QR-Code anfordern, der einen Plan im Web-Editor öffnet, lädt die App den Plan ohne seine Fotos hoch. Jeder, der den Link hat, kann diese Kopie öffnen. Sie wird nach etwa einem Tag gelöscht.`,
+				`<b>Mit Assistenten teilen.</b> Dabei werden der Plan, seine Notizen und, sofern Sie sie nicht abwählen, seine Fotos hochgeladen. Die Kopie lässt sich nur mit dem Freigabecode und dem Geheimnis lesen, die Ihnen angezeigt werden. Sie wird nach sieben Tagen gelöscht oder sofort, wenn Sie die Freigabe entfernen.`
+			],
+			sharedOutro: `Wenn Sie Freigabecode und Geheimnis einem KI-Assistenten geben, erhält dessen Anbieter den Plan gemäß seinen eigenen Datenschutzbestimmungen. Nach dem Löschen kann unser Speicheranbieter eine Kopie noch bis zu sieben weitere Tage wiederherstellbar aufbewahren, bevor sie endgültig entfernt wird.`
 		},
 		use: {
 			title: `Wie wir Informationen verwenden`,
@@ -1047,14 +1054,14 @@ const de: Messages = {
 			title: `Dienste Dritter`,
 			intro: `Für den Betrieb von OpenPlan3D nutzen wir eine kleine Zahl vertrauenswürdiger Anbieter:`,
 			items: [
-				`<b>Hosting-Infrastruktur</b> (Google Firebase / Google Cloud), um diese Website bereitzustellen und übliche Serverprotokolle zu verarbeiten.`,
+				`<b>Hosting-Infrastruktur</b> (Google Firebase / Google Cloud), um diese Website bereitzustellen, die von Ihnen geteilten Pläne zu speichern und übliche Serverprotokolle zu verarbeiten.`,
 				`<b>Analysewerkzeuge</b>, sofern aktiviert, um die Nutzung der Website in aggregierter Form zu messen.`
 			],
 			outro: `Diese Anbieter verarbeiten Daten in unserem Auftrag gemäß ihren eigenen Datenschutz- und Sicherheitsbestimmungen. Diese Website kann außerdem auf externe Websites verlinken (etwa GitHub oder 3D Splat App); für deren Datenschutzpraktiken gelten deren eigene Richtlinien.`
 		},
 		retention: {
 			title: `Speicherdauer`,
-			body: `Da Ihre Entwürfe in Ihrem eigenen Browser gespeichert sind, haben Sie die Kontrolle über sie – wenn Sie Ihre Browserdaten löschen, werden sie entfernt. Serverprotokolle und aggregierte Analysedaten werden nur so lange aufbewahrt, wie es für Sicherheits- und Betriebszwecke erforderlich ist, und danach gelöscht oder anonymisiert.`
+			body: `Da Ihre Entwürfe in Ihrem eigenen Browser gespeichert sind, haben Sie die Kontrolle über sie – wenn Sie Ihre Browserdaten löschen, werden sie entfernt. Kopien, die Sie durch Teilen hochladen, werden wie unter „Pläne, die Sie teilen“ beschrieben gelöscht. Serverprotokolle und aggregierte Analysedaten werden nur so lange aufbewahrt, wie es für Sicherheits- und Betriebszwecke erforderlich ist, und danach gelöscht oder anonymisiert.`
 		},
 		rights: {
 			title: `Ihre Rechte`,
