@@ -1006,7 +1006,7 @@ const en = {
 			title: `The Short Version`,
 			items: [
 				`You don't need an account to use OpenPlan3D, and we don't ask for personal information.`,
-				`Floor plans you create in the editor are stored in your own browser, not on our servers.`,
+				`Floor plans you create in the editor are stored in your own browser, not on our servers. A copy is uploaded only when you choose to share a plan, and it is kept for a limited time.`,
 				`We use privacy-respecting analytics to understand aggregate traffic — never to build a profile of you.`,
 				`We never sell your data or share it for advertising.`
 			]
@@ -1024,7 +1024,15 @@ const en = {
 			usageTitle: `Usage and device data`,
 			usage: `When you visit the site, our hosting provider and analytics automatically process standard technical information such as your IP address, browser type, device type, referring page, and the pages you view. We use this to keep the site secure and to understand aggregate usage. We do not use it to identify you individually.`,
 			plansTitle: `Floor plan data`,
-			plans: `Designs, rooms, and furniture you create in the editor are saved locally in your browser (for example, in local storage) and are not uploaded to our servers. Exported files (PNG, SVG, DXF, PDF) are generated in your browser and saved directly to your device.`
+			plans: `Designs, rooms, and furniture you create in the editor are saved locally in your browser (for example, in local storage) and are not uploaded to our servers unless you choose to share them, as described below. Exported files (PNG, SVG, DXF, PDF) are generated in your browser and saved directly to your device.`,
+			sharedTitle: `Plans you choose to share`,
+			sharedIntro: `Two features upload a copy of a plan to our servers. Neither runs unless you start it:`,
+			// <b> marks the name of the feature
+			sharedItems: [
+				`<b>A link from our apps.</b> When you ask one of our apps for a link or QR code that opens a plan in the web editor, the app uploads the plan without its photos. Anyone who has the link can open that copy. It is deleted after about one day.`,
+				`<b>Share with Assistant.</b> This uploads the plan, its notes and, if you leave them included, its photos. The copy can be read only with the share code and secret you are shown. It is deleted after seven days, or at once when you remove the share.`
+			],
+			sharedOutro: `If you give a share code and secret to an AI assistant, that assistant's provider receives the plan under its own privacy terms. After a copy is deleted, our storage provider can keep it recoverable for up to seven more days before it is gone for good.`
 		},
 		use: {
 			title: `How We Use Information`,
@@ -1046,14 +1054,14 @@ const en = {
 			title: `Third-Party Services`,
 			intro: `We rely on a small number of trusted providers to run OpenPlan3D:`,
 			items: [
-				`<b>Hosting infrastructure</b> (Google Firebase / Google Cloud) to serve this website and process standard server logs.`,
+				`<b>Hosting infrastructure</b> (Google Firebase / Google Cloud) to serve this website, store the plans you choose to share, and process standard server logs.`,
 				`<b>Analytics</b>, where enabled, to measure aggregate site usage.`
 			],
 			outro: `These providers process data on our behalf under their own privacy and security terms. This site may also link to external sites (such as GitHub or 3D Splat App); their privacy practices are governed by their own policies.`
 		},
 		retention: {
 			title: `Data Retention`,
-			body: `Because your designs live in your own browser, you control them — clearing your browser data removes them. Server logs and aggregate analytics are retained only as long as needed for security and operational purposes, then discarded or anonymized.`
+			body: `Because your designs live in your own browser, you control them — clearing your browser data removes them. Copies you upload by sharing are deleted as described under “Plans you choose to share”. Server logs and aggregate analytics are retained only as long as needed for security and operational purposes, then discarded or anonymized.`
 		},
 		rights: {
 			title: `Your Rights`,

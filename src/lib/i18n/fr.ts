@@ -1007,7 +1007,7 @@ const fr: Messages = {
 			title: `En résumé`,
 			items: [
 				`Vous n’avez pas besoin de compte pour utiliser OpenPlan3D, et nous ne vous demandons aucune information personnelle.`,
-				`Les plans que vous créez dans l’éditeur sont stockés dans votre propre navigateur, et non sur nos serveurs.`,
+				`Les plans que vous créez dans l’éditeur sont stockés dans votre propre navigateur, et non sur nos serveurs. Une copie n’est envoyée que lorsque vous choisissez de partager un plan, et elle n’est conservée que pour une durée limitée.`,
 				`Nous utilisons des outils d’analyse respectueux de la vie privée pour comprendre la fréquentation globale, jamais pour établir votre profil.`,
 				`Nous ne vendons jamais vos données et ne les partageons jamais à des fins publicitaires.`
 			]
@@ -1025,7 +1025,14 @@ const fr: Messages = {
 			usageTitle: `Données d’utilisation et relatives à l’appareil`,
 			usage: `Lorsque vous consultez le site, notre hébergeur et nos outils d’analyse traitent automatiquement des informations techniques standard, telles que votre adresse IP, le type de navigateur, le type d’appareil, la page de provenance et les pages que vous consultez. Nous les utilisons pour assurer la sécurité du site et comprendre son utilisation globale. Nous ne les utilisons pas pour vous identifier individuellement.`,
 			plansTitle: `Données des plans`,
-			plans: `Les projets, pièces et meubles que vous créez dans l’éditeur sont enregistrés localement dans votre navigateur (par exemple, dans le stockage local) et ne sont pas envoyés sur nos serveurs. Les fichiers exportés (PNG, SVG, DXF, PDF) sont générés dans votre navigateur et enregistrés directement sur votre appareil.`
+			plans: `Les projets, pièces et meubles que vous créez dans l’éditeur sont enregistrés localement dans votre navigateur (par exemple, dans le stockage local) et ne sont pas envoyés sur nos serveurs, sauf si vous choisissez de les partager, comme décrit ci-dessous. Les fichiers exportés (PNG, SVG, DXF, PDF) sont générés dans votre navigateur et enregistrés directement sur votre appareil.`,
+			sharedTitle: `Les plans que vous choisissez de partager`,
+			sharedIntro: `Deux fonctions envoient une copie d’un plan sur nos serveurs. Aucune ne s’exécute sans que vous la lanciez :`,
+			sharedItems: [
+				`<b>Un lien depuis nos applications.</b> Lorsque vous demandez à l’une de nos applications un lien ou un code QR qui ouvre un plan dans l’éditeur web, l’application envoie le plan sans ses photos. Toute personne disposant du lien peut ouvrir cette copie. Elle est supprimée au bout d’environ un jour.`,
+				`<b>Partager avec un assistant.</b> Cette fonction envoie le plan, ses notes et, si vous les laissez incluses, ses photos. La copie ne peut être lue qu’avec le code de partage et le secret qui vous sont affichés. Elle est supprimée au bout de sept jours, ou immédiatement lorsque vous retirez le partage.`
+			],
+			sharedOutro: `Si vous donnez un code de partage et son secret à un assistant IA, le fournisseur de cet assistant reçoit le plan, selon ses propres conditions de confidentialité. Après la suppression d’une copie, notre fournisseur de stockage peut la garder récupérable jusqu’à sept jours de plus avant sa disparition définitive.`
 		},
 		use: {
 			title: `Utilisation des informations`,
@@ -1047,14 +1054,14 @@ const fr: Messages = {
 			title: `Services tiers`,
 			intro: `Nous faisons appel à un petit nombre de prestataires de confiance pour faire fonctionner OpenPlan3D :`,
 			items: [
-				`<b>Infrastructure d’hébergement</b> (Google Firebase / Google Cloud), pour diffuser ce site web et traiter les journaux de serveur standard.`,
+				`<b>Infrastructure d’hébergement</b> (Google Firebase / Google Cloud), pour diffuser ce site web, stocker les plans que vous choisissez de partager et traiter les journaux de serveur standard.`,
 				`<b>Outils d’analyse</b>, lorsqu’ils sont activés, pour mesurer l’utilisation globale du site.`
 			],
 			outro: `Ces prestataires traitent les données pour notre compte, conformément à leurs propres conditions en matière de confidentialité et de sécurité. Ce site peut également contenir des liens vers des sites externes (comme GitHub ou 3D Splat App) ; leurs pratiques en matière de confidentialité sont régies par leurs propres politiques.`
 		},
 		retention: {
 			title: `Conservation des données`,
-			body: `Vos projets étant stockés dans votre propre navigateur, vous en gardez la maîtrise : effacer les données de votre navigateur les supprime. Les journaux de serveur et les statistiques d’analyse globales ne sont conservés que le temps nécessaire à des fins de sécurité et d’exploitation, puis supprimés ou anonymisés.`
+			body: `Vos projets étant stockés dans votre propre navigateur, vous en gardez la maîtrise : effacer les données de votre navigateur les supprime. Les copies que vous envoyez en partageant sont supprimées comme indiqué dans « Les plans que vous choisissez de partager ». Les journaux de serveur et les statistiques d’analyse globales ne sont conservés que le temps nécessaire à des fins de sécurité et d’exploitation, puis supprimés ou anonymisés.`
 		},
 		rights: {
 			title: `Vos droits`,

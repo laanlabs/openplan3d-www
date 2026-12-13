@@ -1007,7 +1007,7 @@ const es: Messages = {
 			title: `En resumen`,
 			items: [
 				`No necesitas una cuenta para usar OpenPlan3D y no te pedimos información personal.`,
-				`Los planos que creas en el editor se almacenan en tu propio navegador, no en nuestros servidores.`,
+				`Los planos que creas en el editor se almacenan en tu propio navegador, no en nuestros servidores. Solo se sube una copia cuando decides compartir un plano, y se conserva durante un tiempo limitado.`,
 				`Usamos herramientas de analítica respetuosas con la privacidad para conocer el tráfico agregado, nunca para crear un perfil sobre ti.`,
 				`Nunca vendemos tus datos ni los compartimos con fines publicitarios.`
 			]
@@ -1025,7 +1025,14 @@ const es: Messages = {
 			usageTitle: `Datos de uso y del dispositivo`,
 			usage: `Cuando visitas el sitio, nuestro proveedor de alojamiento y nuestras herramientas de analítica procesan automáticamente información técnica estándar, como tu dirección IP, el tipo de navegador, el tipo de dispositivo, la página de referencia y las páginas que visitas. Usamos esta información para mantener la seguridad del sitio y conocer su uso agregado. No la usamos para identificarte individualmente.`,
 			plansTitle: `Datos de los planos`,
-			plans: `Los diseños, las habitaciones y los muebles que creas en el editor se guardan localmente en tu navegador (por ejemplo, en el almacenamiento local) y no se suben a nuestros servidores. Los archivos exportados (PNG, SVG, DXF, PDF) se generan en tu navegador y se guardan directamente en tu dispositivo.`
+			plans: `Los diseños, las habitaciones y los muebles que creas en el editor se guardan localmente en tu navegador (por ejemplo, en el almacenamiento local) y no se suben a nuestros servidores salvo que decidas compartirlos, como se describe más abajo. Los archivos exportados (PNG, SVG, DXF, PDF) se generan en tu navegador y se guardan directamente en tu dispositivo.`,
+			sharedTitle: `Planos que decides compartir`,
+			sharedIntro: `Dos funciones suben una copia de un plano a nuestros servidores. Ninguna se ejecuta si no la inicias tú:`,
+			sharedItems: [
+				`<b>Un enlace desde nuestras apps.</b> Cuando pides a una de nuestras apps un enlace o un código QR que abre un plano en el editor web, la app sube el plano sin sus fotos. Cualquier persona que tenga el enlace puede abrir esa copia. Se elimina al cabo de aproximadamente un día.`,
+				`<b>Compartir con un asistente.</b> Sube el plano, sus notas y, si las dejas incluidas, sus fotos. La copia solo puede leerse con el código y el secreto que se te muestran. Se elimina a los siete días, o de inmediato cuando quitas el recurso compartido.`
+			],
+			sharedOutro: `Si das el código y el secreto a un asistente de IA, el proveedor de ese asistente recibe el plano conforme a sus propias condiciones de privacidad. Después de eliminar una copia, nuestro proveedor de almacenamiento puede mantenerla recuperable hasta siete días más antes de que desaparezca definitivamente.`
 		},
 		use: {
 			title: `Cómo usamos la información`,
@@ -1047,14 +1054,14 @@ const es: Messages = {
 			title: `Servicios de terceros`,
 			intro: `Recurrimos a un pequeño número de proveedores de confianza para el funcionamiento de OpenPlan3D:`,
 			items: [
-				`<b>Infraestructura de alojamiento</b> (Google Firebase / Google Cloud), para servir este sitio web y procesar los registros estándar del servidor.`,
+				`<b>Infraestructura de alojamiento</b> (Google Firebase / Google Cloud), para servir este sitio web, almacenar los planos que decides compartir y procesar los registros estándar del servidor.`,
 				`<b>Analítica</b>, cuando está activada, para medir el uso agregado del sitio.`
 			],
 			outro: `Estos proveedores tratan los datos en nuestro nombre conforme a sus propias condiciones de privacidad y seguridad. Este sitio también puede contener enlaces a sitios externos (como GitHub o 3D Splat App), cuyas prácticas de privacidad se rigen por sus propias políticas.`
 		},
 		retention: {
 			title: `Conservación de los datos`,
-			body: `Como tus diseños se guardan en tu propio navegador, tú tienes el control sobre ellos: al borrar los datos del navegador, se eliminan. Los registros del servidor y los datos agregados de analítica se conservan solo durante el tiempo necesario por motivos de seguridad y operativos, y después se descartan o se anonimizan.`
+			body: `Como tus diseños se guardan en tu propio navegador, tú tienes el control sobre ellos: al borrar los datos del navegador, se eliminan. Las copias que subes al compartir se eliminan como se indica en «Planos que decides compartir». Los registros del servidor y los datos agregados de analítica se conservan solo durante el tiempo necesario por motivos de seguridad y operativos, y después se descartan o se anonimizan.`
 		},
 		rights: {
 			title: `Tus derechos`,

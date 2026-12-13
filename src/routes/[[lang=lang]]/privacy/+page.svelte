@@ -7,7 +7,7 @@
 	const t = $derived(data.m.privacy);
 
 	// ISO date of the last change to the policy; shown in the page's language.
-	const LAST_UPDATED = '2026-07-16';
+	const LAST_UPDATED = '2026-12-13';
 
 	const email = { href: 'mailto:labs@laan.com', class: 'text-blue-500 hover:text-blue-600 font-medium' };
 </script>
@@ -67,8 +67,20 @@
 				{t.collect.usage}
 			</p>
 			<h3 class="text-lg font-semibold text-slate-900 mb-2">{t.collect.plansTitle}</h3>
-			<p class="text-slate-600 leading-relaxed">
+			<p class="text-slate-600 leading-relaxed mb-4">
 				{t.collect.plans}
+			</p>
+			<h3 class="text-lg font-semibold text-slate-900 mb-2">{t.collect.sharedTitle}</h3>
+			<p class="text-slate-600 leading-relaxed mb-4">
+				{t.collect.sharedIntro}
+			</p>
+			<ul class="text-slate-600 leading-relaxed space-y-2 list-disc pl-5">
+				{#each t.collect.sharedItems as item}
+					<li><T msg={item} /></li>
+				{/each}
+			</ul>
+			<p class="text-slate-600 leading-relaxed mt-4">
+				{t.collect.sharedOutro}
 			</p>
 		</section>
 
